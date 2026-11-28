@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T21:30:01.225475+00:00",
+  "generated_at": "2026-11-28T22:00:01.371714+00:00",
   "article_count": 110,
   "fetch_errors": [],
   "stories": [
     {
       "key": "futbol local villa diaz velez estacion definen primer finalista",
       "title": "Fútbol local: Villa Díaz Vélez y Estación definen al primer finalista",
-      "score": 1.666,
+      "score": 1.25,
       "sources_count": 2,
       "first_seen": "2026-11-28T19:10:42+00:00",
       "image": "https://cdnartic.ar/GnphEZ3X4o-k1CaUDe0y6_VH-Gs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/liga_necochea_de_futbol_28.webp",
@@ -35,190 +35,277 @@
           "Deportes locales Añadir como fuente en Fútbol local: Villa Díaz Vélez y Estación definen al primer finalista El \"Naranja\" buscará sellar su pase a la final del Torneo Sergio Portugal, mientras que el \"Verde\" va por la remontada 28 de noviembre de 2026 | 16:10 Villa Díaz Vélez y Estación Quequén, uno será finalista del Torneo Sergio \"Giuseppe\" Portugal 2026 Ads Villa Díaz Vélez y Estación Quequén se enfrentan en el encuentro de vuelta de las semifinales de la Liga Necochea de Fútbol ( LNF ), y definen en el Estadio Jorge “Vasco” Iparraguirre al primer finalista del Torneo Sergio “Giuseppe” Portugal 2026 .",
           "Ads Cabe destacar que, en la ida, el “ Naranja ” se impuso por 2-0 como visitante en el Estadio Carlos Cuomo con los goles de Lautaro Ruiz Martínez y Fernando Montes , por lo que ahora busca sellar su clasificación en condición de local."
         ],
-        "generated": "2026-11-28T21:30:38.422336+00:00"
+        "generated": "2026-11-28T22:00:43.588332+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.703
+      "apariciones": 3,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.55
     },
     {
-      "key": "cada vez dificil intendentes miramar expuso dificultades sostener servicios municipales",
-      "title": "Cada vez más difícil para los intendentes: Miramar expuso las dificultades para sostener los servicios municipales",
+      "key": "correcaminata concientizar cancer mama",
+      "title": "Correcaminata para concientizar sobre el cáncer de mama",
+      "score": 1.234,
+      "sources_count": 1,
+      "first_seen": "2026-11-28T21:22:31+00:00",
+      "image": "https://cdnartic.ar/7tYOBtJMj8Sir-UxwSOW6Z0-dX8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/correcaminata.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Correcaminata para concientizar sobre el cáncer de mama",
+          "url": "https://elecos.com.ar/correcaminata-para-concientizar-sobre-el-cancer-de-mama-1",
+          "published_at": "2026-11-28T21:22:31+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/7tYOBtJMj8Sir-UxwSOW6Z0-dX8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/correcaminata.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La ciudad Añadir como fuente en Correcaminata para concientizar sobre el cáncer de mama Este domingo, a las 17, desde la plaza 3 Agosto, en Quequén 28 de noviembre de 2026 | 18:22 Correcaminata. Se realiza todos los años en Quequén Ads Con la organización del Hospital Municipal “José Irurzun” , se realizará este domingo la Correcaminata Rosa , una iniciativa gratuita y no competitiva que invita a toda la comunidad a sumarse para concientizar sobre la prevención del cáncer de mama.",
+          "Ads La actividad se desarrollará desde las 17, en la Plaza 3 de Agosto , con dos alternativas de recorrido, de 3 y 6 kilómetros, para que cada participante pueda elegir si desea correr o caminar, de acuerdo con sus posibilidades."
+        ],
+        "generated": "2026-11-28T22:00:44.093855+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
+    },
+    {
+      "key": "jubilados pensionados necochea quequen confirmaron montos finales diciembre aumento aguinaldo",
+      "title": "Jubilados y pensionados de Necochea y Quequén: confirmaron los montos finales de diciembre con aumento y aguinaldo",
+      "score": 1.192,
+      "sources_count": 1,
+      "first_seen": "2026-11-28T21:55:01+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/11/Anses-Creditos.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Jubilados y pensionados de Necochea y Quequén: confirmaron los montos finales de diciembre con aumento y aguinaldo",
+          "url": "https://tsnnecochea.com.ar/locales/jubilados-y-pensionados-de-necochea-y-quequen-confirmaron-los-montos-finales-de-diciembre-con-aumento-y-aguinaldo-243546/",
+          "published_at": "2026-11-28T21:55:01+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
+          "category": "Aguinaldo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/11/Anses-Creditos.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Aguinaldo | Prestaciones ANSES Jubilados y pensionados de Necochea y Quequén: confirmaron los montos finales de diciembre con aumento y aguinaldo El haber mínimo pasará a $453.796,70 este mes. De mantenerse el bono de $70.000, los beneficiarios de la zona percibirán un ingreso final que rondará los $730.000 netos al sumar el medio aguinaldo. Conocé el cronograma completo de cobro de ANSES.",
+          "Por Redacción TSN 28/11/2026 · 06:55 PM La ANSES renueva el bono y paga noviembre Agregar TSN Necochea en La Administración Nacional de la Seguridad Social ( ANSES ) dio a conocer los montos oficiales y el calendario de pagos correspondiente a diciembre para jubilados y pensionados. Tras la aplicación de la fórmula de movilidad (Decreto 274/2024), la jubilación mínima registrará un incremento del 2,17% , ubicando el piso salarial previsional en $453.796,70 . Jubilados-ANSES ​¿Cuánto cobran los beneficiarios en diciembre?"
+        ],
+        "generated": "2026-11-28T22:00:45.325276+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
+    },
+    {
+      "key": "cita imperdible pescadores viene concurso defensores puerto quequen",
+      "title": "Una cita imperdible para los pescadores: se viene el Concurso de Defensores de Puerto Quequén",
+      "score": 1.152,
+      "sources_count": 1,
+      "first_seen": "2026-11-28T21:30:40+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/Screenshot_20261128_1432022.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Una cita imperdible para los pescadores: se viene el Concurso de Defensores de Puerto Quequén",
+          "url": "https://tsnnecochea.com.ar/deportes/una-cita-imperdible-para-los-pescadores-se-viene-el-concurso-de-defensores-de-puerto-quequen-243530/",
+          "published_at": "2026-11-28T21:30:40+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
+          "category": "concurso",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/Screenshot_20261128_1432022.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Deportes | concurso | Este domingo Una cita imperdible para los pescadores: se viene el Concurso de Defensores de Puerto Quequén Será la 21ra edición y volverá a reunir a cientos de cañas de diferentes puntos. Por Redacción TSN 28/11/2026 · 06:30 PM Agregar TSN Necochea en Después de la postergación de la semana anterior por cuestiones climáticas, finalmente llegó este fin de semana con condiciones ideales y este domingo 29 de noviembre se llevará a cabo la 21ra edición del tradicional Concurso de Pesca de Defensores de Puerto Quequén , a la pieza de mayor peso. La jornada de competencia irá desde las 10 hasta las 16 hs .",
+          "sobre la margen quequenense del Río Quequén, extendiéndose desde Teresa de Calcuta, en 566 y 521, hasta el predio de la Sociedad Española, sobre calle 15 de Necochea. Como de costumbre, habrá muy buenos premios y sorteos."
+        ],
+        "generated": "2026-11-28T22:00:46.101802+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
+    },
+    {
+      "key": "femicidio antonella alvarez piden elevacion juicio rechazan prision domiciliaria principal acusado",
+      "title": "Femicidio de Antonella Álvarez: piden la elevación a juicio y rechazan la prisión domiciliaria para el principal acusado",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/22f4dfd9839ce331094523bccff9c246de7882f4.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261127173756_whatsapp-image-2026-11-27-at-17-35-54.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Cada vez más difícil para los intendentes: Miramar expuso las dificultades para sostener los servicios municipales",
-          "url": "https://necocheadigital.com/nota/120316/cada-vez-mas-dificil-para-los-intendentes-miramar-expuso-las-dificultades-para-sostener-los-servicios-municipales/",
+          "title": "Femicidio de Antonella Álvarez: piden la elevación a juicio y rechazan la prisión domiciliaria para el principal acusado",
+          "url": "https://necocheadigital.com/nota/120314/femicidio-de-antonella-alvarez-piden-la-elevacion-a-juicio-y-rechazan-la-prision-domiciliaria-para-el-principal-acusado/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La situación económica de los municipios comienza a convertirse en uno de los principales desafíos para los intendentes bonaerenses. Con presupuestos cada vez más ajustados, mayores costos de funcionamiento y recursos que no acompañan el ritmo de los gastos, sostener los servicios cotidianos representa una tarea cada vez más complicada. Una muestra de este escenario fue el mensaje que difundió el intendente de General Alvarado, Sebastián Ianantuony, a través de sus redes sociales, donde explicó las dificultades que enfrenta su administración para mantener el funcionamiento del municipio.",
-          "El jefe comunal reconoció que existen reclamos de los vecinos por el estado de las calles, las demoras en la reparación del alumbrado público, la recolección de residuos y el mantenimiento de los espacios verdes. Incluso admitió que la situación actual del distrito está lejos de los estándares de calidad que pretende para su gestión."
+          "La causa por el femicidio de Antonella Álvarez, la joven de 28 años hallada sin vida el pasado 2 de marzo en el barrio Norte de Necochea, registró este jueves 26 de noviembre dos avances judiciales clave. Por un lado, el fiscal Guillermo Sabatini cerró la etapa de instrucción y solicitó la elevación a juicio del expediente. Por otro, la jueza de Garantías Aída Lhez rechazó el pedido de prisión domiciliaria presentado en favor de Ricardo Omar Brandi, expareja de la víctima y principal imputado.",
+          "La medida se resolvió tras una audiencia en la que tanto la Fiscalía como la querella se opusieron al beneficio. En su fallo, la magistrada ordenó solicitar cupo para alojar a Brandi en la Unidad Penal N° 15 de Batán y dispuso gestionar una evaluación médica actualizada en el Instituto Nacional de Rehabilitación Psicofísica del Sur (INAREPS). Tras la notificación, la defensa técnica del acusado presentó una apelación."
         ],
-        "generated": "2026-11-28T21:30:47.376831+00:00"
+        "generated": "2026-11-28T22:00:48.044015+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
-      "key": "rojas fortalece gestiones puerto quequen provincia iluminacion inversiones plan mejorar calles",
-      "title": "Rojas fortalece las gestiones con Puerto Quequén y Provincia: más iluminación, inversiones y un plan para mejorar las calles",
+      "key": "senado sanciono ley prevenir ludopatia infantil fuertes prohibiciones publicidad juego",
+      "title": "El Senado sancionó la ley para prevenir la ludopatía infantil con fuertes prohibiciones a la publicidad del juego",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/e3a9040350ec40e0148f53ea4e1ce8ba8a1801c2.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261127171443_whatsapp-image-2026-11-27-at-17-14-31.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Rojas fortalece las gestiones con Puerto Quequén y Provincia: más iluminación, inversiones y un plan para mejorar las calles",
-          "url": "https://necocheadigital.com/nota/120304/rojas-fortalece-las-gestiones-con-puerto-quequen-y-provincia-mas-iluminacion-inversiones-y-un-plan-para-mejorar-las-calles/",
+          "title": "El Senado sancionó la ley para prevenir la ludopatía infantil con fuertes prohibiciones a la publicidad del juego",
+          "url": "https://necocheadigital.com/nota/120309/el-senado-sanciono-la-ley-para-prevenir-la-ludopatia-infantil-con-fuertes-prohibiciones-a-la-publicidad-del-juego/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El intendente Arturo Rojas trazó un panorama de las principales inversiones y proyectos que se encuentran en marcha en Necochea y Quequén, con especial énfasis en la necesidad de gestionar, coordinar esfuerzos y generar acuerdos entre los distintos niveles del Estado y el sector privado.",
-          "Durante una entrevista en el programa Voces de la Tarde , que conduce Jorge Gómez por Radio Noticias Necochea 97.3 FM , el jefe comunal abordó el avance del programa de iluminación pública, la recuperación de la maquinaria municipal, las dificultades que presentan las calles de tierra, el futuro del complejo Casino y las perspectivas para la próxima temporada turística."
+          "Tras idas y vueltas del oficialismo y aliados en las últimas 48 horas, y una oposición que sumó un refuerzo clave de la iglesia católica -feroz lobby de empresas y religiosos, enfrentados-, el Senado sancionó por unanimidad la ley que previene la ludopatía infantil, con fuertes prohibiciones a la publicidad del juego . Luego se aprobó un texto complementario empujado por la jefa libertaria, Patricia Bullrich , para atacar con mayor ahínco a lo ilegal. La iniciativa, que impide el patrocinio en equipos deportivos, de influencers y famosos, entre otras cuestiones, obtuvo 72 votos.",
+          "Es decir, el pleno con presencia total. Restará la reglamentación del Ejecutivo, que tendrá 120 días para hacerlo . Además, los sitios y aplicaciones deberán implementar verificaciones biométricas para impedir el ingreso a menores de edad."
         ],
-        "generated": "2026-11-28T21:30:48.598010+00:00"
+        "generated": "2026-11-28T22:00:49.270229+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
-      "key": "pablo juliano llega necochea mensaje renovacion politica etiquetas nos trajeron aca no nos van ayudar entender donde queremos ir",
-      "title": "Pablo Juliano llega a Necochea con un mensaje de renovación política: “Las etiquetas que nos trajeron hasta acá no nos van a ayudar a entender hacia dónde queremos ir”",
+      "key": "martes encenderan arbol navidad plaza",
+      "title": "El martes 8 encenderán el Árbol de Navidad en la plaza",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/c103d08e72e949fd583b57ccd9e5bc41bb4dd821.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261127171641_10-12-foto-arbolito2.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Pablo Juliano llega a Necochea con un mensaje de renovación política: “Las etiquetas que nos trajeron hasta acá no nos van a ayudar a entender hacia dónde queremos ir”",
-          "url": "https://necocheadigital.com/nota/120305/pablo-juliano-llega-a-necochea-con-un-mensaje-de-renovacion-politica-las-etiquetas-que-nos-trajeron-hasta-aca-no-nos-van-a-ayudar-a-entender-hacia-donde-queremos-ir/",
+          "title": "El martes 8 encenderán el Árbol de Navidad en la plaza",
+          "url": "https://necocheadigital.com/nota/120310/el-martes-8-encenderan-el-arbol-de-navidad-en-la-plaza/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El diputado nacional Pablo Juliano, nacido en Necochea y actual presidente del bloque Provincias Unidas en la Cámara de Diputados, regresará este sábado 28 de noviembre a su ciudad natal para protagonizar un encuentro abierto con la comunidad. La actividad, titulada “La Argentina que vivimos” , se realizará a las 19 en el Teatro Toledo y buscará generar un espacio de intercambio sobre la realidad social, económica y política del país.",
-          "La visita fue anticipada durante una entrevista realizada este miércoles en el programa Voces de la Tarde , que conduce Jorge Gómez por Radio Noticias Necochea 97.3 FM , en la que también participó el dirigente radical local Damián Unibaso. Durante la conversación, Juliano planteó la necesidad de abandonar las discusiones políticas encerradas en las identidades partidarias y volver a escuchar las preocupaciones concretas de los ciudadanos."
+          "La cuenta regresiva para la Navidad ya comienza a sentirse en Necochea y uno de los momentos más esperados por las familias de la ciudad empieza a tomar forma: el armado del tradicional Árbol de Navidad y el Pesebre en la Plaza Dardo Rocha, sobre calle 56 y avenida 59. En vistas a ello, la Dirección de Cultura informó que la propuesta tendrá su celebración central el martes 8 de diciembre, desde las 20 , con una programación especial que incluirá la presentación del Coro Alta Mira, la tradicional entrada de los pastores acompañada por temas de la Misa Criolla, interpretados por Fito Pinzone, y el esperado encendido del árbol.",
+          "La estructura tendrá aproximadamente 15 metros de altura, una dimensión similar a la que en 2025 se convirtió en uno de los grandes atractivos de la temporada, despertando la admiración de chicos y grandes y transformándose en un punto de encuentro para las familias."
         ],
-        "generated": "2026-11-28T21:30:49.810482+00:00"
+        "generated": "2026-11-28T22:00:50.491034+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
-      "key": "milei estado gasto quequen ahora necesitan sea solucion duro cruce tabarez libertarios",
-      "title": "“Para Milei, el Estado es un gasto; para Quequén, ahora necesitan que sea una solución”: duro cruce de Tabárez a los libertarios",
+      "key": "realizo nuevo encuentro preparacion maternidad acerca cierre tercer ciclo ano",
+      "title": "Se realizó un nuevo encuentro de Preparación para la Maternidad y se acerca el cierre del tercer ciclo del año",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/f673ca358060dd2885fd13ab5d4330dc8fb94c2b.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261127170723_27-11-foto-charla-preparacion-maternidad3.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "“Para Milei, el Estado es un gasto; para Quequén, ahora necesitan que sea una solución”: duro cruce de Tabárez a los libertarios",
-          "url": "https://necocheadigital.com/nota/120300/para-milei-el-estado-es-un-gasto-para-quequen-ahora-necesitan-que-sea-una-solucion-duro-cruce-de-tabarez-a-los-libertarios/",
+          "title": "Se realizó un nuevo encuentro de Preparación para la Maternidad y se acerca el cierre del tercer ciclo del año",
+          "url": "https://necocheadigital.com/nota/120308/se-realizo-un-nuevo-encuentro-de-preparacion-para-la-maternidad-y-se-acerca-el-cierre-del-tercer-ciclo-del-ano/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Además, aseguró que ya existe un expediente administrativo en marcha para abordar la problemática. Finalmente, la iniciativa fue girada a comisión. El debate por la erosión costera en Quequén tuvo un fuerte cruce político en el Concejo Deliberante. Durante el tratamiento del proyecto de resolución presentado por La Libertad Avanza, el concejal de Nueva Necochea, Rodrigo Tabárez, cuestionó tanto el planteo de los libertarios como su posicionamiento frente a las políticas nacionales de obra pública.",
-          "En su intervención, Tabárez aclaró que el objetivo de recuperar y proteger las playas, los acantilados y el frente costero es compartido, pero puso el foco en lo que consideró una contradicción política de quienes impulsaron la iniciativa. “El problema no es el objetivo. El problema es la enorme contradicción política que hay detrás de este proyecto”, expresó."
+          "El Taller de Preparación Integral para la Maternidad llevó adelante el pasado miércoles 25 una nueva jornada gratuita de capacitación y acompañamiento en el Hospital Municipal “Dr. Emilio Ferreyra”, y se prepara para cerrar su tercer ciclo del año 2026 el próximo miércoles 2 de diciembre . Durante el quinto encuentro se abordaron distintas temáticas vinculadas al inicio y acompañamiento de la lactancia, la prevención y resolución de dificultades, el manejo del dolor, la extracción y el almacenamiento de leche, además de nutrición y actividad física.",
+          "La charla estuvo a cargo de la puericultora Gabriela Eilenstein y la licenciada Gisela Zlatar. La última jornada será el miércoles próximo, de 8 a 9, en la sala de espera de Maternidad del Hospital Ferreyra ."
         ],
-        "generated": "2026-11-28T21:30:50.498468+00:00"
+        "generated": "2026-11-28T22:00:51.689110+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
-      "key": "crimen bautista coronel condenaron acusado anos prision mediante juicio abreviado",
-      "title": "Crimen de Bautista Coronel: condenaron al acusado a 4 años de prisión mediante un juicio abreviado",
+      "key": "escandalo oro argentino agn detecto graves irregularidades falta controles perdidas us 023 millones",
+      "title": "Escándalo por el oro argentino: la AGN detectó graves irregularidades, falta de controles y pérdidas por US$ 1.023 millones",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261126113105_whatsapp-image-2026-11-26-at-11-29-27.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/4fabc28f9e485a2cc239ec591069b730d5c34062.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Crimen de Bautista Coronel: condenaron al acusado a 4 años de prisión mediante un juicio abreviado",
-          "url": "https://necocheadigital.com/nota/120299/crimen-de-bautista-coronel-condenaron-al-acusado-a-4-anos-de-prision-mediante-un-juicio-abreviado/",
+          "title": "Escándalo por el oro argentino: la AGN detectó graves irregularidades, falta de controles y pérdidas por US$ 1.023 millones",
+          "url": "https://necocheadigital.com/nota/120307/escandalo-por-el-oro-argentino-la-agn-detecto-graves-irregularidades-falta-de-controles-y-perdidas-por-us-1-023-millones/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La causa por el crimen de Bautista Coronel no llegará finalmente a la instancia de debate oral y se resolvió mediante un juicio abreviado en el que el Tribunal de Responsabilidad Penal Juvenil N° 1 condenó al joven acusado a 4 años de prisión de cumplimiento efectivo. La medida surgió de un acuerdo alcanzado entre la Fiscalía y la defensa del imputado, menor de edad al momento del hecho, pero provocó un fuerte rechazo en el entorno de la víctima.",
-          "La novedad generó un profundo malestar en la familia y los allegados de Bautista, quienes aseguraron no haber acompañado la decisión y cuestionaron tanto el monto de la pena como el modo en que se avanzó con el trámite judicial. Guillermo, padre del joven fallecido, relató que fue informado de urgencia por sus representantes legales y sostuvo que la resolución se tomó sin tener en cuenta la postura que venían sosteniendo a lo largo del expediente."
+          "La administración de las reservas de oro de la Argentina quedó nuevamente bajo fuertes cuestionamientos luego de que la Auditoría General de la Nación (AGN) aprobara un informe que expone importantes irregularidades en las operaciones realizadas por el Banco Central de la República Argentina (BCRA) durante 2024 y 2025. El documento confirmó que la entidad que conduce Santiago Bausili trasladó 1.000 barras de oro a Londres y señaló deficiencias en los procedimientos, falta de documentación respaldatoria y dificultades para verificar las condiciones en las que se realizaron las operaciones.",
+          "El informe fue aprobado por mayoría en el Colegio de Auditores de la AGN, con los votos negativos de los representantes del oficialismo Mariano Piazza, Mónica Almada y el radical Luis Naidenoff. Uno de los aspectos más delicados está relacionado con la documentación del traslado internacional."
         ],
-        "generated": "2026-11-28T21:30:51.714392+00:00"
+        "generated": "2026-11-28T22:00:52.402046+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
-      "key": "fin semana decisivo liga necochea definen finalistas primera promocion titulo femenino",
-      "title": "Fin de semana decisivo en la Liga Necochea: se definen los finalistas de Primera, la Promoción y el título femenino",
+      "key": "obispo giobando destaco predisposicion intendente trabajar conjunto desafios sociales",
+      "title": "El obispo Giobando destacó la predisposición del Intendente para trabajar en conjunto ante los desafíos sociales",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-11-28T21:30:01.225475+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261126170740_whatsapp-image-2026-11-26-at-17-06-45.jpg",
+      "first_seen": "2026-11-28T22:00:01.371714+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261126171620_26-11-foto-rojas-giobando4.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Fin de semana decisivo en la Liga Necochea: se definen los finalistas de Primera, la Promoción y el título femenino",
-          "url": "https://necocheadigital.com/nota/120301/fin-de-semana-decisivo-en-la-liga-necochea-se-definen-los-finalistas-de-primera-la-promocion-y-el-titulo-femenino/",
+          "title": "El obispo Giobando destacó la predisposición del Intendente para trabajar en conjunto ante los desafíos sociales",
+          "url": "https://necocheadigital.com/nota/120303/el-obispo-giobando-destaco-la-predisposicion-del-intendente-para-trabajar-en-conjunto-ante-los-desafios-sociales/",
           "published_at": null,
-          "first_seen": "2026-11-28T21:30:01.225475+00:00",
+          "first_seen": "2026-11-28T22:00:01.371714+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El fútbol local atraviesa su tramo culminante del año con una agenda cargada de definiciones en todas sus categorías. En cada una de las series, en caso de persistir la igualdad en el marcador global al cabo de los 90 minutos reglamentarios, el clasificado o campeón se determinará mediante tiros desde el punto penal. Las semifinales de Primera División La primera llave se resolverá este sábado a las 16:00 , cuando Villa Díaz Vélez reciba a Estación Quequén en el estadio Jorge “Vasco” Iparraguirre, con el arbitraje de Rubén Vómero.",
-          "El equipo dirigido por Federico Montes llega con una ventaja de 2-0 obtenida en el estadio Carlos Cuomo gracias a los tantos de Lautaro Ruiz Martínez y Fernando Montes. El \"Naranja\" buscará alcanzar su tercera final en los últimos cuatro años, mientras que el conjunto quequenense está obligado a ganar por dos goles para forzar los penales o por mayor diferencia para avanzar de forma directa."
+          "El intendente Arturo Rojas recibió al obispo de la Diócesis de Mar del Plata, monseñor Ernesto Giobando, y al sacerdote Alejandro Martínez , con quienes mantuvo una charla sobre distintos aspectos de la realidad social y la importancia de fortalecer el trabajo conjunto entre las instituciones.",
+          "Del encuentro también participaron las secretarias de Desarrollo Humano y Políticas Sociales, Sandra Antenucci, y de Turismo y Desarrollo Productivo, Silvia Jensen, además de otros integrantes del Ejecutivo municipal Al referirse a la reunión, Martínez destacó especialmente la predisposición del jefe comunal: «Con mucha disponibilidad y generosidad, el señor intendente Arturo Rojas nos recibió para hablar de distintos temas» ."
         ],
-        "generated": "2026-11-28T21:30:52.418253+00:00"
+        "generated": "2026-11-28T22:00:53.801318+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00"
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00"
     },
     {
       "key": "villa diaz velez primer finalista campeonato giuseppe portugal ira tercer titulo",
       "title": "Villa Díaz Vélez es el primer finalista del Campeonato “Giuseppe Portugal” e irá por su tercer título",
-      "score": 0.814,
+      "score": 0.61,
       "sources_count": 1,
       "first_seen": "2026-11-28T21:03:32+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/01/VDV-a-la-final.jpg",
@@ -238,16 +325,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Estación Quequén | Liga Necochea de Fútbol Villa Díaz Vélez es el primer finalista del Campeonato “Giuseppe Portugal” e irá por su tercer título Si bien perdió esta tarde, superó en el global a Estación en semis y espera por Ministerio o Independiente San Cayetano.",
           "Por Redacción TSN 28/11/2026 · 06:03 PM Jugadores e hinchas de Villa Díaz Vélez festejan el pase a la final Agregar TSN Necochea en Villa Díaz Vélez sostuvo el triunfo obtenido en calidad de visitante de la semana anterior ante Estación Quequén, y si bien perdió por la mínima este sábado en su estadio por 1-0, ganó el global de la semifinal por 2-1 para ser el primer finalista del Campeonato “Giuseppe Portugal” de la Liga Necochea de Fútbol ."
         ],
-        "generated": "2026-11-28T21:30:41.017540+00:00"
+        "generated": "2026-11-28T22:00:47.338084+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.703
+      "apariciones": 3,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "aprehendieron hombre robar mercaderia kiosco quequen",
       "title": "Aprehendieron a un hombre tras robar mercadería en un kiosco de Quequén",
-      "score": 0.459,
+      "score": 0.344,
       "sources_count": 1,
       "first_seen": "2026-11-28T20:23:52+00:00",
       "image": "https://cdnartic.ar/QlZ5IvK5TO9eUF5iReLk_hAUkpQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/aprehendido_3.webp",
@@ -267,16 +354,16 @@
           "Policiales Añadir como fuente en Aprehendieron a un hombre tras robar mercadería en un kiosco de Quequén Un sujeto fue detenido este viernes por efectivos del Comando de Patrullas luego de sustraer dos cajas de golosinas de un comercio situado sobre la avenida 554, quedando a disposición de la justicia local. 28 de noviembre de 2026 | 17:23 El hombre fue capturado Ads Un operativo policial llevado a cabo este viernes en la localidad de Quequén culminó con la aprehensión de un hombre, quien fue sorprendido tras cometer un hurto en un kiosco ubicado sobre la avenida 554.",
           "El hecho, que generó preocupación entre los comerciantes de la zona, se resolvió rápidamente gracias a la intervención de las fuerzas de seguridad que patrullaban las inmediaciones al momento del suceso. Ads De acuerdo con el informe oficial emitido por las autoridades, el individuo ingresó al establecimiento comercial con la intención de sustraer diversos productos."
         ],
-        "generated": "2026-11-28T21:30:39.829269+00:00"
+        "generated": "2026-11-28T22:00:46.588733+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.387
+      "apariciones": 4,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "club valle sera anfitrion nuevo torneo tenis",
       "title": "El Club Del Valle será anfitrión de un nuevo torneo de tenis",
-      "score": 0.439,
+      "score": 0.33,
       "sources_count": 1,
       "first_seen": "2026-11-28T19:52:59+00:00",
       "image": "https://cdnartic.ar/ohczh_x6rzikN6BvnmI8rqZTITw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/del_valle_sera_anfitrion_de_un_nuevo_torneo_de_tenis.webp",
@@ -296,16 +383,16 @@
           "Deportes locales Añadir como fuente en El Club Del Valle será anfitrión de un nuevo torneo de tenis De la mano del entrenador Juan Cruz Frosinini, el evento se desarrollará el próximo fin de semana en el club de la Ribera 28 de noviembre de 2026 | 16:52 Del Valle será anfitrión de un nuevo torneo de tenis Ads El Club Del Valle albergará el próximo fin de semana un nuevo torneo de tenis destinado a damas y caballeros, que cuenta con la organización del entrenador local Juan Cruz Frosinini , quien destacó que el objetivo es que los participantes puedan disfrutar y conocer gente nueva, al tiempo que llevan adelante la práctica de la disciplina. Ads La competencia tendrá lugar el sábado 5 y domingo 6 de diciembre en las instalaciones de la institución de la Ribera .",
           "La propuesta contempla distintas modalidades y niveles, con el propósito de ofrecer un espacio de participación para jugadores y jugadoras de la ciudad."
         ],
-        "generated": "2026-11-28T21:30:42.405471+00:00"
+        "generated": "2026-11-28T22:00:54.297856+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.387
+      "apariciones": 4,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "horizonte portuario 2040 reunira quequen quienes producen trabajan deciden puertos",
       "title": "Horizonte Portuario 2040 reunirá en Quequén a quienes producen, trabajan y deciden en los puertos",
-      "score": 0.366,
+      "score": 0.274,
       "sources_count": 1,
       "first_seen": "2026-11-28T20:50:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261128175354_puerto-quequen-gi4cwr6zgfftljr7wswjb226eq-2.jpg",
@@ -324,16 +411,16 @@
         "paragraphs": [
           "Seguridad en playas Domingo de 34 °C en Necochea y Quequén: dónde habrá guardavidas y hasta qué hora"
         ],
-        "generated": "2026-11-28T21:30:54.304654+00:00"
+        "generated": "2026-11-28T22:00:57.711832+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.387
+      "apariciones": 4,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "longevidad vida no organiza tramos estancos",
       "title": "Longevidad: la vida ya no se organiza en tramos estancos",
-      "score": 0.241,
+      "score": 0.181,
       "sources_count": 1,
       "first_seen": "2026-11-28T19:52:26+00:00",
       "image": "https://cdnartic.ar/GdFHa2mpV6Uy_STzHsEgHj8wlq8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/longevidad.webp",
@@ -353,16 +440,16 @@
           "sociedad Añadir como fuente en Longevidad: la vida ya no se organiza en tramos estancos Escuela, trabajo, retiro: eran las tres etapas nítidas según la franja etaria a la que se pertenecía. Autores de un libro proponen una vida de múltiples etapas 28 de noviembre de 2026 | 16:52 Ads Por Alejandro Alonso Ads Colaboración En el libro The 100-Year Life, Lynda Gratton y Andrew Scott —profesores en London Business School— se preguntaron qué ocurre con nuestras biografías cuando vivir mucho deja de ser la excepción. Su pnto de partida es el modelo que ordenó la vida adulta durante el siglo XX: educación, trabajo y retiro, la vida en tres actos.",
           "Los autores reemplazan ese modelo por una vida de múltiples etapas, en la que se pasa una y otra vez por períodos de formación, trabajo y pausa. Ads El problema -sostienen Gratton y Scott- es principalmente aritmético antes que cultural."
         ],
-        "generated": "2026-11-28T21:30:43.837845+00:00"
+        "generated": "2026-11-28T22:00:54.788737+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.213
+      "apariciones": 5,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "figuras nacionales internacionales brillaron sanset padel",
       "title": "Figuras nacionales e internacionales brillaron en Sanset Padel",
-      "score": 0.238,
+      "score": 0.178,
       "sources_count": 1,
       "first_seen": "2026-11-28T19:40:58+00:00",
       "image": "https://cdnartic.ar/xRscAFMRxXJ5P7ES3PUdvRoe81o=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/padel_6.webp",
@@ -382,45 +469,16 @@
           "Deportes locales Añadir como fuente en Figuras nacionales e internacionales brillaron en Sanset Padel Ignacio Archieri, Ulises Morinigo, Elián Abdala y Francisco Maier protagonizaron una exhibición previa al Torneo Eximia 28 de noviembre de 2026 | 16:40 Ads El Complejo Sanset fue escenario de una exhibición de pádel de alto nivel, que reunió a cuatro destacados jugadores de los circuitos nacionales e internacionales y permitió al público disfrutar de un espectáculo deportivo de primer orden. Ignacio Archieri , Ulises Morinigo , Elián Abdala y Francisco Maier fueron los protagonistas de la propuesta, que se desarrolló el jueves por la noche y contó con entrada libre y gratuita.",
           "Ads El encuentro enfrentó a las parejas integradas por Archieri y Morinigo, por un lado, y Abdala y Maier, por el otro, en una jornada que acercó a los aficionados locales a deportistas con experiencia en competencias de gran exigencia."
         ],
-        "generated": "2026-11-28T21:30:45.254883+00:00"
+        "generated": "2026-11-28T22:00:55.286229+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.213
-    },
-    {
-      "key": "veterinario creo museo unico sudamerica",
-      "title": "El veterinario que creó un museo único en Sudamérica",
-      "score": 0.237,
-      "sources_count": 1,
-      "first_seen": "2026-11-28T19:39:48+00:00",
-      "image": "https://cdnartic.ar/3FOgKmZ3f8raXwHLVUMgywh5vfM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/jose_squadrone.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "El veterinario que creó un museo único en Sudamérica",
-          "url": "https://elecos.com.ar/el-veterinario-que-creo-un-museo-unico-en-sudamerica",
-          "published_at": "2026-11-28T19:39:48+00:00",
-          "first_seen": "2026-11-28T20:30:00.557869+00:00",
-          "category": "19",
-          "image": "https://cdnartic.ar/3FOgKmZ3f8raXwHLVUMgywh5vfM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/jose_squadrone.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Nuestra Historia Añadir como fuente en El veterinario que creó un museo único en Sudamérica El pasado 21 de noviembre se conmemoró el aniversario del nacimiento de José Squadrone, el creador del Museo Bromatológico “General Necochea” en 1942 28 de noviembre de 2026 | 16:39 José Squadrone Ads JUAN JOSE FLORES Ads Redacción Hace unos días se conmemoró un nuevo aniversario del nacimiento de uno de los habitantes más recordados que tuvo Necochea: José Squadrone. Nació en Alcorta, provincia de Santa Fe, el 21 de noviembre de 1898 y, en 1931, se radicó en nuestra ciudad, donde desarrolló una destacada trayectoria profesional, artística y educativa.",
-          "Ads Aún hoy el Museo de Ciencias Naturales del Parque Miguel Lillo conserva alrededor de 1.000 piezas pertenecientes a la colección del Museo Bromatológico “General Necochea”, que Squadrone creó en 1942."
-        ],
-        "generated": "2026-11-28T21:30:46.694015+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.213
+      "apariciones": 5,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "dieron conocer primer listado menciones reconocimientos",
       "title": "Dieron a conocer un primer listado de Menciones y Reconocimientos",
-      "score": 0.227,
+      "score": 0.17,
       "sources_count": 1,
       "first_seen": "2026-11-28T20:05:15+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/12/menciones-reconoc.webp",
@@ -440,16 +498,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | deporte | Fiesta del Deporte Dieron a conocer un primer listado de Menciones y Reconocimientos De cara a la primera ceremonia, la que se realizará en el Teatro Municipal el sábado 12 de diciembre. Por Redacción TSN 28/11/2026 · 05:05 PM Agregar TSN Necochea en En el marco de la 27ma Fiesta del Deporte “Juan Alberto Poteca”, el Círculo de Periodistas Deportivos de Necochea difunde un primer listado de Menciones y Reconocimientos , ceremonia que por primera vez se realizará en el Teatro Municipal “Luis Sandrini”, y será el sábado 12 de diciembre a partir de las 11 hs.",
           "A exactamente dos semanas de esta cita, se publican los primeros mencionados y reconocidos de este 2026, lista a la que se irán sumando más nombres durante los próximos días."
         ],
-        "generated": "2026-11-28T21:30:53.591241+00:00"
+        "generated": "2026-11-28T22:00:56.449174+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.213
+      "apariciones": 5,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "domingo 34 necochea quequen donde habra guardavidas hora",
       "title": "Domingo de 34 °C en Necochea y Quequén: dónde habrá guardavidas y hasta qué hora",
-      "score": 0.186,
+      "score": 0.14,
       "sources_count": 1,
       "first_seen": "2026-11-28T19:54:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/11/9ed3368ff95ef29ff50401e6c9b3a175ece8bef8.jpg",
@@ -468,16 +526,16 @@
         "paragraphs": [
           "Seguridad en playas Domingo de 34 °C en Necochea y Quequén: dónde habrá guardavidas y hasta qué hora"
         ],
-        "generated": "2026-11-28T21:30:55.583138+00:00"
+        "generated": "2026-11-28T22:00:58.422642+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.213
+      "apariciones": 5,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "claudio martinez prepara despedida ciclismo 34 anos bicicleta vida sacrificios pasion continuara otro lugar",
       "title": "Claudio Martínez prepara su despedida del ciclismo: 34 años sobre la bicicleta, una vida de sacrificios y una pasión que continuará desde otro lugar",
-      "score": 0.044,
+      "score": 0.033,
       "sources_count": 1,
       "first_seen": "2026-11-27T12:08:55+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/cc44d279-a37d-4720-bbe0-cde581388c55.jpg",
@@ -497,16 +555,16 @@
           "A los 43 años, el destacado ciclista necochense anunció que competirá hasta fines de 2026 y luego dejará la actividad competitiva. Con una trayectoria repleta de triunfos, campeonatos y experiencias, buscará dedicarle más tiempo a su familia, su negocio y a transmitir sus conocimientos a las nuevas generaciones. Claudio, repasó su historia, habló de las emociones de compartir el pelotón con su hijo y explicó por qué siente que llegó el momento de bajar el ritmo. Hay historias deportivas que se construyen con medallas, campeonatos y victorias.",
           "Otras también se escriben con sacrificio, constancia, madrugadas, kilómetros recorridos y una pasión que atraviesa generaciones. La de Claudio Martínez reúne todo eso. Con un apellido estrechamente ligado al ciclismo de Necochea, Martínez lleva prácticamente toda una vida arriba de una bicicleta."
         ],
-        "generated": "2026-11-28T21:31:15.560628+00:00"
+        "generated": "2026-11-28T22:01:16.404995+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.703
+      "apariciones": 3,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "trio necochense corono campeon argentino categoria tandil",
       "title": "Un trío necochense se coronó campeón argentino de categoría A en Tandil",
-      "score": 0.003,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-11-28T17:19:45+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/Screenshot_20261128_1059112.webp",
@@ -526,10 +584,10 @@
           "TSN Necochea | ‹ VOLVER | Deportes | bowling | Bowling Un trío necochense se coronó campeón argentino de categoría A en Tandil Gonzalo Siciliano, Carlos Díaz y Miguel Ceillán le dieron el título a Huracán de Necochea el pasado viernes, en el marco de la Liga Argentina. Por Redacción TSN 28/11/2026 · 02:19 PM Agregar TSN Necochea en El bowling necochense vuelve a estar en lo más alto con la consagración del trío que representa al Club Huracán en el Campeonato Argentino de Categoría A de la Liga Argentina de Bowling que se desarrolla por estas horas en Tandil.",
           "Gonzalo Siciliano, Miguel Ceillán y Carlos “Chulo” Díaz forman el terceto necochense que se consagró campeón el pasado viernes en la modalidad de tríos , en el exigente campeonato que reúne en la ciudad serrana a los mejores jugadores, y que este sábado tendrá definiciones desde el aspecto individual, donde los necochenses también vienen con marcado protagonismo."
         ],
-        "generated": "2026-11-28T21:30:56.325017+00:00"
+        "generated": "2026-11-28T22:00:59.158725+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 12,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.003
     },
     {
@@ -555,16 +613,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | incendio | Siniestro Pérdidas totales por un incendio en una vivienda de Quequén: la propietaria resultó herida Bomberos trabajaron en el lugar para sofocar las llamas en calle 520 al 1200. La mujer intentó ingresar a la casa antes del arribo de las dotaciones y sufrió quemaduras por las que tuvo que ser hospitalizada. Por Redacción TSN 28/11/2026 · 01:18 PM Agregar TSN Necochea en Un incendio se registró minutos antes del mediodía de este sábado en una vivienda ubicada en calle 520 al 1200, en Quequén .",
           "​En el lugar trabajó personal del Cuartel de Bomberos de Quequén para combatir las llamas. Pese a las tareas de sofocación, los daños en la estructura fueron totales . ​Según se informó, la propietaria ingresó al inmueble antes del arribo de las dotaciones con la intención de rescatar algunas pertenencias."
         ],
-        "generated": "2026-11-28T21:30:57.567419+00:00"
+        "generated": "2026-11-28T22:01:00.347670+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.001
     },
     {
       "key": "dos anos femicidio magali vera necochea vuelve proyectar documental vida",
       "title": "A dos años del femicidio de Magalí Vera, Necochea vuelve a proyectar el documental sobre su vida",
-      "score": 0.001,
+      "score": 0.0,
       "sources_count": 1,
       "first_seen": "2026-11-28T16:25:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/11/e81a36071a2f54dcf703efdf3fd6ac037528d5d0.jpg",
@@ -583,69 +641,11 @@
         "paragraphs": [
           "Memoria y violencia de género A dos años del femicidio de Magalí Vera, Necochea vuelve a proyectar el documental sobre su vida"
         ],
-        "generated": "2026-11-28T21:31:00.209674+00:00"
+        "generated": "2026-11-28T22:01:01.060930+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.001
-    },
-    {
-      "key": "atencion emprendedores anotan postulantes expo navidena plaza centro",
-      "title": "Atención emprendedores: anotan postulantes para la Expo Navideña de la plaza del centro",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-28T15:25:24+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/FOTO-Encendido-Arbol-Navidad-EXPO2.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Atención emprendedores: anotan postulantes para la Expo Navideña de la plaza del centro",
-          "url": "https://tsnnecochea.com.ar/generales/atencion-emprendedores-anotan-postulantes-para-la-expo-navidena-de-la-plaza-del-centro-243496/",
-          "published_at": "2026-11-28T15:25:24+00:00",
-          "first_seen": "2026-11-28T15:30:00.807330+00:00",
-          "category": "emprendedores",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/FOTO-Encendido-Arbol-Navidad-EXPO2.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | emprendedores | Producción Atención emprendedores: anotan postulantes para la Expo Navideña de la plaza del centro La convocatoria es para emprendimientos productivos locales que deseen sumarse a la propuesta del 7 y 8 de diciembre, en el marco del encendido del tradicional Árbol de Navidad. Por Redacción TSN 28/11/2026 · 12:25 PM Agregar TSN Necochea en La Dirección de Emprendimientos y Pymes del municipio convoca a emprendedores locales a participar de una nueva edición de la Expo Navideña, que tendrá lugar el lunes 7 y martes 8 de diciembre, de 17 a 22, en la Plaza Dardo Rocha .",
-          "La propuesta se desarrollará en el marco de las actividades por la llegada de la Navidad y el tradicional encendido del gran árbol en la plaza , ofreciendo un espacio para que los emprendimientos productivos de la ciudad puedan exhibir y comercializar sus productos ante vecinos y visitantes."
-        ],
-        "generated": "2026-11-28T21:30:58.307566+00:00"
-      },
-      "apariciones": 15,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "jubilados moratoria como cobraran diciembre cual sera aumento anses",
-      "title": "Jubilados con moratoria: cómo cobrarán en diciembre y cuál será el aumento de ANSES",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-28T15:08:46+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/20200303125050_jleyes-jubilados-2-1577392825-1.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Jubilados con moratoria: cómo cobrarán en diciembre y cuál será el aumento de ANSES",
-          "url": "https://tsnnecochea.com.ar/locales/jubilados-con-moratoria-como-cobraran-en-diciembre-y-cual-sera-el-aumento-de-anses-243514/",
-          "published_at": "2026-11-28T15:08:46+00:00",
-          "first_seen": "2026-11-28T15:30:00.807330+00:00",
-          "category": "\"Beneficios ANSES\"",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/20200303125050_jleyes-jubilados-2-1577392825-1.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | \"Beneficios ANSES\" | Prestaciones ANSES Jubilados con moratoria: cómo cobrarán en diciembre y cuál será el aumento de ANSES Por el Decreto 274/2024, las jubilaciones recibirán un incremento del 2,17% más el aguinaldo. Cómo afectará el pago de fin de año a los beneficiarios de Necochea y Quequén. Por Redacción TSN 28/11/2026 · 12:08 PM La ANSES confirmó los aumentos de abril para jubilados, presionados y beneficiarios de asignaciones.",
-          "Agregar TSN Necochea en La Administración Nacional de la Seguridad Social (ANSES) aplicará en diciembre un ajuste del 2,17% en los haberes previsionales, en cumplimiento del Decreto 274/2024 firmado por el Gobierno nacional. La medida impacta de manera directa en los jubilados y pensionados de Necochea y Quequén que accedieron a su beneficio mediante el régimen de moratoria ."
-        ],
-        "generated": "2026-11-28T21:30:59.502693+00:00"
-      },
-      "apariciones": 15,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.0
     },
     {
       "key": "subzona 15 iii 15 perpetuas vinculo dos represores secuestros necochea",
@@ -669,11 +669,11 @@
         "paragraphs": [
           "Economía familiar Silvia Blanco impulsó la ordenanza que el Concejo aprobó para asistir a familias sobreendeudadas"
         ],
-        "generated": "2026-11-28T21:31:00.952109+00:00"
+        "generated": "2026-11-28T22:01:02.008522+00:00"
       },
-      "apariciones": 14,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
-      "penalizacion": 0.001
+      "apariciones": 15,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
+      "penalizacion": 0.0
     },
     {
       "key": "silvia blanco impulso ordenanza concejo aprobo asistir familias sobreendeudadas",
@@ -697,10 +697,10 @@
         "paragraphs": [
           "PREVENCIÓN DE LA LUDOPATÍA Apuestas online: Diputados bonaerenses aprobó controles para proteger a menores"
         ],
-        "generated": "2026-11-28T21:31:01.701091+00:00"
+        "generated": "2026-11-28T22:01:02.874050+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -725,10 +725,10 @@
         "paragraphs": [
           "PREVENCIÓN DE LA LUDOPATÍA Apuestas online: Diputados bonaerenses aprobó controles para proteger a menores"
         ],
-        "generated": "2026-11-28T21:31:02.514276+00:00"
+        "generated": "2026-11-28T22:01:03.701800+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -754,10 +754,10 @@
           "Un importante operativo policial realizado en La Dulce culminó con dos personas aprehendidas y el secuestro de cocaína, marihuana, una carabina calibre .22 y 49 municiones. El procedimiento se desarrolló en el marco de una investigación por presunta comercialización de estupefacientes al menudeo y mediante entregas a domicilio. Las tareas estuvieron a cargo del Destacamento La Dulce, con la colaboración de la Delegación de Investigaciones del Tráfico de Drogas Ilícitas y el aporte del Centro de Operaciones y Monitoreo (COM) de Necochea.",
           "A partir de diferentes tareas de campo y del análisis de registros fílmicos, los investigadores lograron identificar un domicilio presuntamente vinculado con la venta de drogas. Con intervención de la UFI Nº 30 de Necochea, el Juzgado de Garantías Nº 2 autorizó el allanamiento, las requisas y los registros vehiculares correspondientes."
         ],
-        "generated": "2026-11-28T21:31:04.661779+00:00"
+        "generated": "2026-11-28T22:01:05.881818+00:00"
       },
-      "apariciones": 42,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 43,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -783,10 +783,10 @@
           "El equipo integrado por Gonzalo Siciliano, Miguel Ceilan y Carlos Díaz se quedó con el título nacional y llevó a lo más alto al bowling necochense. El bowling de Necochea celebra un nuevo logro deportivo a nivel nacional. El equipo de Huracán se consagró campeón argentino de bowling en la modalidad tríos, en el marco del certamen que se desarrolla en la ciudad de Tandil.",
           "En una apasionante definición, el conjunto necochense logró quedarse con el primer puesto gracias a una destacada actuación colectiva. Gonzalo Siciliano y Miguel Ceilan ya venían mostrando un excelente nivel de juego, mientras que en esta oportunidad se sumó el gran desempeño de Carlos Díaz, completando un equipo que terminó alcanzando la consagración. De esta manera, Huracán de Necochea consiguió un importante título argentino, que representa una enorme alegría y un reconocimiento para el bowling de la ciudad."
         ],
-        "generated": "2026-11-28T21:31:06.767212+00:00"
+        "generated": "2026-11-28T22:01:08.155971+00:00"
       },
-      "apariciones": 42,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 43,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -812,10 +812,10 @@
           "La tradicional celebración tendrá su momento central el martes 8 de diciembre desde las 20 en la Plaza Dardo Rocha. El árbol tendrá aproximadamente 15 metros de altura y la programación incluirá música, la entrada de los pastores, el Pesebre y una Expo Navideña que se extenderá durante dos jornadas. Necochea ya comenzó con los preparativos para uno de los momentos que cada año marca la llegada de las fiestas: el armado y posterior encendido del tradicional Árbol de Navidad y el Pesebre en la Plaza Dardo Rocha , sobre calle 56 y avenida 59.",
           "La Dirección de Cultura informó que la celebración principal se realizará el martes 8 de diciembre desde las 20 , con una programación que combinará música, tradición y propuestas pensadas para compartir en familia. Un árbol de unos 15 metros de altura Uno de los grandes protagonistas de la jornada será nuevamente el Árbol de Navidad, cuya estructura tendrá aproximadamente 15 metros de altura ."
         ],
-        "generated": "2026-11-28T21:31:09.170506+00:00"
+        "generated": "2026-11-28T22:01:10.476618+00:00"
       },
-      "apariciones": 43,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 44,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -841,10 +841,10 @@
           "La actividad será este domingo desde las 17 en la Plaza 3 de Agosto de Quequén, con largada prevista para las 18 y un recorrido hasta la Rosa Mística. Marcelo Lacerna, director del Hospital Irurzun, destacó además que durante la campaña se realizaron cientos de mamografías y repasó las obras ejecutadas y los proyectos previstos para 2027. Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Marcelo Lacerna, director del Hospital Irurzun de Quequén , invitó a participar este domingo de una nueva corre-caminata gratuita y no competitiva que marcará el cierre de la campaña anual de Octubre Rosa, destinada a concientizar sobre la prevención y detección temprana del cáncer de mama.",
           "La concentración comenzará a las 17 en la Plaza 3 de Agosto , mientras que la largada está prevista para las 18. El recorrido será de aproximadamente seis kilómetros: tres de ida hasta la Rosa Mística y tres de regreso."
         ],
-        "generated": "2026-11-28T21:31:11.600004+00:00"
+        "generated": "2026-11-28T22:01:12.796141+00:00"
       },
-      "apariciones": 43,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 44,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     },
     {
@@ -870,10 +870,10 @@
           "El Museo Histórico La Lobería Grande realizará este sábado, desde las 21, una nueva visita guiada nocturna por el Cementerio Municipal. La propuesta, que se desarrolla por sexto año consecutivo en el marco de la Noche de los Museos, busca acercar la historia local de una manera diferente y ya ha llegado a convocar a unas 150 personas.",
           "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Noelia Eliana Segovia, del Museo Histórico La Lobería Grande , presentó una nueva edición de la visita guiada nocturna al Cementerio Municipal, una propuesta que combina patrimonio, memoria e historia local y que este sábado volverá a realizarse desde las 21. La actividad se enmarca en la Noche de los Museos y se lleva adelante por sexto año consecutivo."
         ],
-        "generated": "2026-11-28T21:31:13.724228+00:00"
+        "generated": "2026-11-28T22:01:14.589560+00:00"
       },
-      "apariciones": 43,
-      "ultima_impresion": "2026-11-28T21:30:01.225475+00:00",
+      "apariciones": 44,
+      "ultima_impresion": "2026-11-28T22:00:01.371714+00:00",
       "penalizacion": 0.0
     }
   ]
