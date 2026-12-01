@@ -1,542 +1,608 @@
 {
-  "generated_at": "2026-12-01T01:00:01.090314+00:00",
+  "generated_at": "2026-12-01T12:10:56.923737+00:00",
   "article_count": 120,
   "fetch_errors": [],
   "stories": [
     {
-      "key": "siniestro vial heridos calle 111 38 termino aprehendido circular moto robada",
-      "title": "Un siniestro vial sin heridos en calle 111 y 38 terminó con un aprehendido por circular en una moto robada",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T01:00:01.090314+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130192323_whatsapp-image-2026-11-30-at-09-55-28.jpg",
+      "key": "detectaron cachorro puma cerca parque miguel lillo piden extremar cuidados",
+      "title": "Alerta en el Parque Miguel Lillo por la presencia de un cachorro de puma",
+      "score": 2.445,
+      "sources_count": 5,
+      "first_seen": "2026-11-30T18:34:47+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/FB_IMG_1796088393713.webp",
       "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "Un siniestro vial sin heridos en calle 111 y 38 terminó con un aprehendido por circular en una moto robada",
-          "url": "https://necocheadigital.com/nota/120333/un-siniestro-vial-sin-heridos-en-calle-111-y-38-termino-con-un-aprehendido-por-circular-en-una-moto-robada/",
-          "published_at": null,
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Un siniestro vial entre un automóvil y una motocicleta ocurrido en la intersección de las calles 111 y 38 , en jurisdicción de la Comisaría Tercera, derivó en la aprehensión del motociclista al comprobarse que el rodado en el que circulaba registraba un pedido de secuestro vigente. Efectivos del Comando de Patrullas acudieron al lugar tras un llamado al sistema de emergencias 911 y constataron que, pese al impacto, no se habían registrado personas heridas. Durante el procedimiento de rigor, el personal policial cursó los datos de la motocicleta —una Honda CG 150 Titán — y verificó la numeración del chasis.",
-          "La consulta informática arrojó que el vehículo tenía un pedido de secuestro activo emitido por la Justicia de Mar del Plata . Ante esta situación, los uniformados procedieron al secuestro preventivo del rodado y a la aprehensión del conductor, quien fue trasladado a la sede de la Comisaría Tercera ."
-        ],
-        "generated": "2026-12-01T01:00:33.403697+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "villa diaz velez independiente san cayetano definiran titulo liga necochea futbol",
-      "title": "Villa Díaz Vélez e Independiente San Cayetano definirán el título de la Liga Necochea de Fútbol",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T01:00:01.090314+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130191242_whatsapp-image-2026-11-30-at-19-12-31.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Villa Díaz Vélez e Independiente San Cayetano definirán el título de la Liga Necochea de Fútbol",
-          "url": "https://necocheadigital.com/nota/120331/villa-diaz-velez-e-independiente-san-cayetano-definiran-el-titulo-de-la-liga-necochea-de-futbol/",
-          "published_at": null,
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Villa Díaz Vélez e Independiente San Cayetano volverán a verse las caras en una final de Primera División de la Liga Necochea de Fútbol (LNF) tras resolver sus respectivas llaves de semifinales del Torneo Sergio \"Giuseppe\" Portugal 2026 durante el fin de semana. Por haber finalizado primero en la fase regular, el \"Naranja\" contará con ventaja de localía en la serie decisiva: el partido de ida se disputará en el estadio Juan Bautista Marlats de San Cayetano y la revancha que coronará al campeón tendrá lugar en el estadio Jorge \"Vasco\" Iparraguirre .",
-          "Independiente goleó en Quequén y defiende la corona Tras el empate 0-0 registrado en la ida, el campeón defensor ratificó su jerarquía este domingo en Quequén al derrotar por 3-0 a Ministerio en una tarde de intenso calor (arbitraje de Maximiliano Machuca)."
-        ],
-        "generated": "2026-12-01T01:00:34.083598+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "dos podios gran actuacion necochenses juegos mundiales taekwon do itf uruguay",
-      "title": "Dos podios y gran actuación de los necochenses en los Juegos Mundiales de Taekwon-Do ITF en Uruguay",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T01:00:01.090314+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/bfc255dd362846630576f907b89964854efcf2e6.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Dos podios y gran actuación de los necochenses en los Juegos Mundiales de Taekwon-Do ITF en Uruguay",
-          "url": "https://necocheadigital.com/nota/120330/dos-podios-y-gran-actuacion-de-los-necochenses-en-los-juegos-mundiales-de-taekwon-do-itf-en-uruguay/",
-          "published_at": null,
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El taekwon-do local tuvo una destacada participación en los II World Games (Juegos Mundiales) de la International Taekwon-Do Federation (ITF) disputados en Uruguay, donde la delegación cosechó dos medallas y una presencia en instancias decisivas. La actuación más sobresaliente fue la de Victoria Pardo , quien se consagró subcampeona mundial en la categoría Danes Mayores hasta 70 kilos al quedarse con la presea de plata. Por su parte, Aarón Godoy también subió al podio tras obtener la medalla de bronce en Danes Mayores hasta 65 kilos .",
-          "Ambos deportistas representan a la Academia Correa , institución dirigida por el instructor Carlos Correa que funciona en el Club Huracán. La delegación también contó con el desempeño de Rodrigo Colombani , integrante de la Integración Provincial de Taekwon-Do Asociación Civil bajo la conducción del maestro Horacio Ali."
-        ],
-        "generated": "2026-12-01T01:00:34.757933+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "sportivo san cayetano remonto serie penales consagro bicampeon futbol femenino",
-      "title": "Sportivo San Cayetano remontó la serie por penales y se consagró bicampeón del fútbol femenino",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T01:00:01.090314+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130191748_whatsapp-image-2026-11-30-at-19-17-21.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Sportivo San Cayetano remontó la serie por penales y se consagró bicampeón del fútbol femenino",
-          "url": "https://necocheadigital.com/nota/120332/sportivo-san-cayetano-remonto-la-serie-por-penales-y-se-consagro-bicampeon-del-futbol-femenino/",
-          "published_at": null,
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Sportivo San Cayetano se consagró campeón oficial 2026 de Primera División del fútbol femenino de la Liga Necochea de Fútbol (LNF) y alcanzó el bicampeonato al derrotar en la definición por penales a Villa Díaz Vélez . El conjunto rojiblanco había llegado a la revancha del sábado en el estadio Nuevo Felipe Serafini con una desventaja de dos goles tras caer 2-0 en el encuentro de ida. Sin embargo, con el respaldo de su público, logró imponerse por 3-1 en el tiempo reglamentario, igualó la serie 3-3 en el marcador global y llevó el título a los doce pasos.",
-          "El desarrollo y la figura de la final Desde el inicio, Sportivo salió decidido a dar vuelta la historia y se fue al descanso con una ventaja de 2-0. En el complemento amplió la diferencia para ponerse 3-0 arriba en el partido y pasar al frente en el global, gracias a un doblete de Jimena Vilche y un tanto de Lara Drogo ."
-        ],
-        "generated": "2026-12-01T01:00:35.464821+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "abandono transformacion vallado casino costumbre criticar antes ver resultados",
-      "title": "Del abandono a la transformación: el vallado del Casino y la costumbre de criticar antes de ver los resultados",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T01:00:01.090314+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/9d1bd0b94d1b8858de93b57019635f1f5066c59f.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Del abandono a la transformación: el vallado del Casino y la costumbre de criticar antes de ver los resultados",
-          "url": "https://necocheadigital.com/nota/120319/del-abandono-a-la-transformacion-el-vallado-del-casino-y-la-costumbre-de-criticar-antes-de-ver-los-resultados/",
-          "published_at": null,
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Hay imágenes que deberían invitarnos a pensar como ciudad. Una de ellas es la del Complejo Casino de Necochea, ese edificio emblemático que durante años permaneció atrapado en el abandono, el deterioro y la incertidumbre. Después de décadas sin una solución definitiva, el inmueble fue subastado el 10 de junio de 2026 . La firma A Toda Vela Mar S.A.",
-          "resultó adjudicataria por $4.878 millones y la operación fue aprobada formalmente por el Ejecutivo municipal. Fue una decisión que abrió la posibilidad de recuperar un espacio que parecía condenado a seguir deteriorándose frente a uno de los paisajes más representativos de nuestra ciudad. Ahora comenzaron a aparecer las primeras señales visibles de movimiento: el cerramiento con chapas negras en el predio, una medida vinculada con la preparación y seguridad del lugar para avanzar con los trabajos."
-        ],
-        "generated": "2026-12-01T01:00:36.162832+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "cinco cargos judiciales necochea quienes eligio kicillof como define nombramiento",
-      "title": "Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento",
-      "score": 0.971,
-      "sources_count": 1,
-      "first_seen": "2026-12-01T00:39:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130214017_20210426093942-judiciales-necochea.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento",
-          "url": "https://nden.com.ar/nota/38879/cinco-cargos-judiciales-para-necochea-a-quienes-eligio-kicillof-y-como-se-define-su-nombramiento",
-          "published_at": "2026-12-01T00:39:00+00:00",
-          "first_seen": "2026-12-01T01:00:01.090314+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130214017_20210426093942-judiciales-necochea.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Los pliegos llegaron al Senado Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento"
-        ],
-        "generated": "2026-12-01T01:00:41.462091+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00"
-    },
-    {
-      "key": "realizo cierre anual talleres cultura tamangueyu",
-      "title": "Se realizó el cierre anual de los talleres de cultura en Tamangueyú",
-      "score": 0.639,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:38:38+00:00",
-      "image": "https://cdnartic.ar/rN56FB3CCcqzdXWn6-YM19mIsJU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/talleres_tamangueyu.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Se realizó el cierre anual de los talleres de cultura en Tamangueyú",
-          "url": "https://elecos.com.ar/se-realizo-el-cierre-anual-de-los-talleres-de-cultura-en-tamangueyu",
-          "published_at": "2026-11-30T23:53:55+00:00",
-          "first_seen": "2026-12-01T00:00:01.353689+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/rN56FB3CCcqzdXWn6-YM19mIsJU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/talleres_tamangueyu.webp"
+          "portal": "TSN Necochea",
+          "title": "Alerta en el Parque Miguel Lillo por la presencia de un cachorro de puma",
+          "url": "https://tsnnecochea.com.ar/locales/alerta-en-el-parque-miguel-lillo-por-la-presencia-de-un-cachorro-de-puma-243737/",
+          "published_at": "2026-12-01T01:28:01+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "guardaparques",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/FB_IMG_1796088393713.webp"
         },
         {
-          "portal": "Ecos Diarios",
-          "title": "Cierre anual de talleres de teatro en Lobería",
-          "url": "https://elecos.com.ar/cierre-anual-de-talleres-de-teatro-en-loberia",
-          "published_at": "2026-11-30T23:38:38+00:00",
-          "first_seen": "2026-12-01T00:00:01.353689+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/mm8nVkzaMXILPKZEmdHnbVZd9J0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/teatro.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La región y provincia Añadir como fuente en Se realizó el cierre anual de los talleres de cultura en Tamangueyú Se efectuó en el Centro Cultural Ana Nelly Cruz de esa localidad 30 de noviembre de 2026 | 20:53 Cierre. De los talleres de cultura de Tamangueyú Ads El pasado sábado, en el Centro Cultural “Ana Nelly Cruz” de Tamangueyú, se llevó adelante el encuentro para dar cierre al año de talleres culturales de Lobería y Tamangueyú, con amplio acompañamiento del público en una jornada en la que los participantes compartieron parte de lo aprendido y trabajado durante el año en las distintas propuestas.",
-          "Ads La actividad contó con una serie de presentaciones artísticas que incluyeron al Coro, Ensamble de Guitarras, Violín, Pre Banda, Lengua de Señas, Batería, Piano, Guitarra de Lobería y Tamangueyú."
-        ],
-        "generated": "2026-12-01T01:00:32.181707+00:00"
-      },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.55
-    },
-    {
-      "key": "san cayetano contara guardavidas balneario partir diciembre",
-      "title": "San Cayetano contará con guardavidas en el Balneario a partir de diciembre",
-      "score": 0.634,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:32:58+00:00",
-      "image": "https://cdnartic.ar/38w4mxDFvUtN4yp5G7CvYGHEiHE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/guardavidas_6.webp",
-      "articles": [
+          "portal": "Necochea Digital",
+          "title": "Detectaron un cachorro de puma cerca del Parque Miguel Lillo y piden extremar los cuidados",
+          "url": "https://necocheadigital.com/nota/120328/detectaron-un-cachorro-de-puma-cerca-del-parque-miguel-lillo-y-piden-extremar-los-cuidados/",
+          "published_at": null,
+          "first_seen": "2026-11-30T19:30:00.532732+00:00",
+          "category": null,
+          "image": null
+        },
         {
-          "portal": "Ecos Diarios",
-          "title": "San Cayetano contará con guardavidas en el Balneario a partir de diciembre",
-          "url": "https://elecos.com.ar/san-cayetano-contara-con-guardavidas-en-el-balneario-a-partir-de-diciembre",
-          "published_at": "2026-11-30T23:32:58+00:00",
-          "first_seen": "2026-12-01T00:00:01.353689+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/38w4mxDFvUtN4yp5G7CvYGHEiHE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/guardavidas_6.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La región y provincia Añadir como fuente en San Cayetano contará con guardavidas en el Balneario a partir de diciembre El servicio tendrá inicio el proximo viernes en el horario de 10 a 19 30 de noviembre de 2026 | 20:32 Temporada. Se dará inicio al servicio de guardavidas en diciembre Ads La Municipalidad de San Cayetano informó que a partir del próximo viernes 4 de diciembre comenzará el servicio activo de guardavidas en el Balneario. En esta primera etapa, 5 guardavidas cubrirán la bajada principal de la playa en el horario de 10 a 19.",
-          "Ads Con el inicio oficial de la temporada, el 20 de diciembre, se sumarán otros 7 guardavidas para cubrir las dos bajadas habilitadas y el complejo recreativo Aguas del Pinar. Durante los meses de enero y febrero, el servicio ampliará su cobertura una hora más, funcionando de 10:00 a 20:00 en todos los sectores."
-        ],
-        "generated": "2026-12-01T01:00:32.710255+00:00"
-      },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.55
-    },
-    {
-      "key": "grave accidente pinamar choco cuatriciclo detectaron alcohol cocaina",
-      "title": "Grave accidente en Pinamar: chocó con un cuatriciclo y detectaron alcohol y cocaína",
-      "score": 0.269,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:35:31+00:00",
-      "image": null,
-      "articles": [
+          "portal": "Noticias de Necochea",
+          "title": "Avistaron un cachorro de puma en el Parque Miguel Lillo de Necochea: qué hacer ante un encuentro con el animal",
+          "url": "https://nden.com.ar/nota/38877/avistaron-un-cachorro-de-puma-en-el-parque-miguel-lillo-de-necochea-que-hacer-ante-un-encuentro-con-el-animal",
+          "published_at": "2026-11-30T19:21:00+00:00",
+          "first_seen": "2026-11-30T19:30:00.532732+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/f4e5483dae9b96b36c84a21415e7c4987551b858.jpg"
+        },
+        {
+          "portal": "Necochea News",
+          "title": "Advirtieron sobre la presencia de un cachorro de puma en la zona del Parque Miguel Lillo",
+          "url": "https://necocheanews.com.ar/registran-cachorro-de-puma-en-los-alrededores-del-parque-miguel-lillo-y-advierten-a-la-comunidad/",
+          "published_at": "2026-12-01T10:55:50+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "LOCALES",
+          "image": null
+        },
         {
           "portal": "Diario NQ",
-          "title": "Grave accidente en Pinamar: chocó con un cuatriciclo y detectaron alcohol y cocaína",
-          "url": "https://diarionq.com.ar/grave-accidente-en-pinamar-choco-con-un-cuatriciclo-y-detectaron-alcohol-y-cocaina/",
-          "published_at": "2026-11-30T23:35:31+00:00",
-          "first_seen": "2026-11-30T23:40:13.682196+00:00",
-          "category": "Interés General",
+          "title": "Registraron un cachorro de puma cerca del Parque Miguel Lillo y piden extremar las precauciones",
+          "url": "https://diarionq.com.ar/registraron-un-cachorro-de-puma-cerca-del-parque-miguel-lillo-y-piden-extremar-las-precauciones/",
+          "published_at": "2026-11-30T18:34:47+00:00",
+          "first_seen": "2026-11-30T19:00:01.353994+00:00",
+          "category": "Destacadas",
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Un hombre de 31 años permanece internado en grave estado y con riesgo de muerte después de protagonizar un accidente mientras circulaba en cuatriciclo por la zona de médanos de La Frontera, en Pinamar. El siniestro ocurrió durante la tarde del domingo en inmediaciones del balneario Más Allá. De acuerdo con las primeras reconstrucciones, el hombre, oriundo de Villa Fiorito, circulaba en un cuatriciclo alquilado cuando habría chocado contra un UTV y posteriormente volcó.",
-          "Como consecuencia del impacto sufrió lesiones de gravedad y fue trasladado inicialmente al Hospital Municipal de Pinamar, donde debió ser intubado. Posteriormente fue derivado al Hospital Interzonal General de Agudos de Mar del Plata, donde permanece internado en terapia intensiva con lesiones en la cabeza y el tórax. Los análisis realizados posteriormente determinaron que el conductor había consumido alcohol y estupefacientes, entre ellos cocaína."
+          "TSN Necochea | ‹ VOLVER | Locales | guardaparques | Avistamiento Alerta en el Parque Miguel Lillo por la presencia de un cachorro de puma Personal municipal registró la presencia del felino y difundió una serie de recomendaciones básicas de seguridad: piden no correr si hay un cruce, llamar al 105 y no revelar la ubicación exacta. Por Redacción TSN 30/11/2026 · 10:28 PM Agregar TSN Necochea en Personal municipal de Guardaparques registró durante la noche la presencia de un cachorro de puma en inmediaciones del Parque Miguel Lillo .",
+          "​Ante esta situación, solicitan a vecinos y visitantes circular únicamente por los caminos habilitados , evitar las zonas de vegetación cerrada y mantener a las mascotas con correa . ​En caso de encontrarse con el animal, recomiendan no correr , no acercarse , retroceder lentamente y no intentar tocarlo ni alimentarlo ."
         ],
-        "generated": "2026-12-01T01:00:49.823923+00:00"
+        "generated": "2026-12-01T12:11:35.333767+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.302
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
     },
     {
-      "key": "asseff propuso dividir provincia crear provincia atlantica incluya necochea",
-      "title": "Asseff propuso dividir la Provincia y crear una “provincia Atlántica” que incluya a Necochea",
-      "score": 0.267,
+      "key": "secuestraron carabina aprehendieron hombre denuncia amenazas agravadas",
+      "title": "Secuestraron una carabina y aprehendieron a un hombre tras una denuncia por amenazas agravadas",
+      "score": 1.274,
       "sources_count": 1,
-      "first_seen": "2026-11-30T23:30:51+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "Asseff propuso dividir la Provincia y crear una “provincia Atlántica” que incluya a Necochea",
-          "url": "https://diarionq.com.ar/asseff-propuso-dividir-la-provincia-y-crear-una-provincia-atlantica-que-incluya-a-necochea/",
-          "published_at": "2026-11-30T23:30:51+00:00",
-          "first_seen": "2026-11-30T23:40:13.682196+00:00",
-          "category": "Política",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El dirigente de UNIR Alberto Asseff planteó una reorganización profunda de la provincia de Buenos Aires y propuso crear una jurisdicción atlántica que abarque desde San Clemente del Tuyú hasta Carmen de Patagones. En su esquema, Mar del Plata sería sede administrativa, Tandil u Olavarría albergarían el Poder Legislativo y Bahía Blanca concentraría el Poder Judicial.",
-          "También habló del rumbo económico argentino, las alianzas hacia 2027 y la reforma electoral. En diálogo con el periodista Miguel Abálsamo, en NEC Radio 98.3 del Multimedio NQ , el dirigente político y exdiputado nacional Alberto Asseff , referente y actual secretario general de UNIR, presentó una de sus propuestas más fuertes para reorganizar territorialmente la Argentina: dividir la actual provincia de Buenos Aires y conformar una “provincia Atlántica” de la que Necochea sería parte ."
-        ],
-        "generated": "2026-12-01T01:00:53.041632+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.302
-    },
-    {
-      "key": "corte energia miercoles zona ciudad vera afectada",
-      "title": "Corte de energía este miércoles: qué zona de la ciudad se verá afectada",
-      "score": 0.172,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:14:06+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/18-12-FOTO-Corte-luz-1068x600-3.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Corte de energía este miércoles: qué zona de la ciudad se verá afectada",
-          "url": "https://tsnnecochea.com.ar/locales/corte-de-energia-este-miercoles-que-zona-de-la-ciudad-se-vera-afectada-243735/",
-          "published_at": "2026-11-30T23:14:06+00:00",
-          "first_seen": "2026-11-30T23:30:01.043171+00:00",
-          "category": "Corte de energeia",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/18-12-FOTO-Corte-luz-1068x600-3.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Corte de energeia | UPC Corte de energía este miércoles: qué zona de la ciudad se verá afectada Las tareas se llevarán a cabo de 7 a 9 horas por parte de la UPC para reemplazar un transformador por otro de mayor capacidad. Los trabajos quedan sujetos a las condiciones del tiempo. Por Redacción TSN 30/11/2026 · 08:14 PM Agregar TSN Necochea en La Usina Popular Cooperativa “Sebastián de María” informó que este miércoles 2 de diciembre se llevará a cabo un corte programado en el suministro de energía eléctrica en un sector de Necochea.",
-          "​La interrupción del servicio se extenderá de 7:00 a 9:00 horas , siempre y cuando las condiciones del tiempo lo permitan . ​ Zona afectada: El cuadrante comprendido por Av. 75 hasta calle 89, entre calle 50 y Av."
-        ],
-        "generated": "2026-12-01T01:00:38.734342+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "robo vivienda necochea sustrajeron dinero efectivo celular",
-      "title": "Robo en una vivienda de Necochea: sustrajeron dinero en efectivo y un celular",
-      "score": 0.17,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:03:52+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/07/Policia-Mar-del-Plata-123.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Robo en una vivienda de Necochea: sustrajeron dinero en efectivo y un celular",
-          "url": "https://tsnnecochea.com.ar/locales/robo-en-una-vivienda-de-necochea-sustrajeron-dinero-en-efectivo-y-un-celular-243729/",
-          "published_at": "2026-11-30T23:03:52+00:00",
-          "first_seen": "2026-11-30T23:30:01.043171+00:00",
-          "category": "dinero en efectivo",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/07/Policia-Mar-del-Plata-123.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | dinero en efectivo | Inseguridad Robo en una vivienda de Necochea: sustrajeron dinero en efectivo y un celular El propietario se había retirado de su domicilio alrededor de las 11.30 Por Redacción TSN 30/11/2026 · 08:03 PM Agregar TSN Necochea en Un nuevo hecho de inseguridad se registró en la ciudad de Necochea , donde delincuentes ingresaron a una vivienda en calle 77 al 1600 y sustrajeron una importante suma de dinero y un teléfono celular. El propietario se había retirado de su domicilio alrededor de las 11:30, dejando la vivienda cerrada. Al regresar, cerca de las 13:30, constató que autores ignorados habían ingresado al inmueble.",
-          "Del interior sustrajeron aproximadamente 600 mil pesos en efectivo, 3.000 dólares y un teléfono celular . DINERO EN EFECTIVO TELÉFONO CELULAR VIVIENDA Seguinos en redes"
-        ],
-        "generated": "2026-12-01T01:00:39.462526+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "dos anos muerte magali vera presentan necochea documental historia",
-      "title": "A dos años de la muerte de Magalí Vera, presentan en Necochea un documental sobre su historia",
-      "score": 0.146,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T23:26:42+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-9.46.25-AM-1.jpeg",
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "A dos años de la muerte de Magalí Vera, presentan en Necochea un documental sobre su historia",
-          "url": "https://diarionq.com.ar/a-dos-anos-de-la-muerte-de-magali-vera-presentan-en-necochea-un-documental-sobre-su-historia/",
-          "published_at": "2026-11-30T23:26:42+00:00",
-          "first_seen": "2026-11-30T23:30:01.043171+00:00",
-          "category": "La ciudad",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-9.46.25-AM-1.jpeg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La producción dirigida por Fabián Pérez Bataglini se proyectará este lunes a las 19 en el Teatro de la Usina, con entrada abierta al público. El realizador explicó que el trabajo fue desarrollado en contacto permanente con la familia de Magalí y busca reconstruir quién era ella, las circunstancias que rodearon el caso y las señales de violencia previas.",
-          "Tras la función habrá además una intervención de la licenciada en Criminalística Natalia Barneche, enfocada en prevención. Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Fabián Pérez Bataglini, director del documental, y Natalia Barneche, licenciada en Criminalística , anticiparon la presentación que se realizará este lunes a las 19 en el Teatro de la Usina, justo cuando se cumplen dos años de la muerte de Magalí Vera, un caso que conmocionó profundamente a Necochea."
-        ],
-        "generated": "2026-12-01T01:00:56.250108+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "garrison fc campeon torneo clausura futbol amateur san cayetano",
-      "title": "Garrison FC, campeón del torneo Clausura de fútbol amateur de San Cayetano",
-      "score": 0.1,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T22:53:51+00:00",
-      "image": "https://cdnartic.ar/z32JM5vB78xYY2L-o778De_ty8c=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/garrison.webp",
+      "first_seen": "2026-12-01T11:56:19+00:00",
+      "image": "https://cdnartic.ar/TYubXtWwWBEmhmQWug5bYz18Vv0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/carabina.webp",
       "articles": [
         {
           "portal": "Ecos Diarios",
-          "title": "Garrison FC, campeón del torneo Clausura de fútbol amateur de San Cayetano",
-          "url": "https://elecos.com.ar/garrison-fc-campeon-del-torneo-clausura-de-futbol-amateur-de-san-cayetano",
-          "published_at": "2026-11-30T22:53:51+00:00",
-          "first_seen": "2026-11-30T23:00:00.765853+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/z32JM5vB78xYY2L-o778De_ty8c=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/garrison.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La región y provincia Añadir como fuente en Garrison FC, campeón del torneo Clausura de fútbol amateur de San Cayetano El certamen continuará el próximo 5 de diciembre 30 de noviembre de 2026 | 19:53 Futbol. Época de definiciones en San Cayetano Ads En una tarde marcada por cambios, de lluvia y viento a sol fuerte en minutos, el pasado sábado se disputó en la cancha “Ramón Gazaneo” del Campo Municipal de Deportes la jornada definitoria del torneo Clausura de fútbol amateur. Con encuentros muy parejos. Ads En el partido preliminar por el tercer y cuarto puesto, Búfalo FC vs.",
-          "Los Pumas FC protagonizaron un duelo cerrado que finalizó 0 a 0. En la tanda de penales, Búfalo se impuso por 5 a 4 y aseguró el tercer escalón del podio. A continuación, Negro el 8 «Oeste» vs."
-        ],
-        "generated": "2026-12-01T01:00:36.662010+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.092
-    },
-    {
-      "key": "emotiva despedida directora colegio capuchinos",
-      "title": "Emotiva despedida de la directora del Colegio Capuchinos",
-      "score": 0.1,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T22:53:21+00:00",
-      "image": "https://cdnartic.ar/QT7u9MEyIiC8F0uSZYpP__oKtVU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/cecilia_vian.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Emotiva despedida de la directora del Colegio Capuchinos",
-          "url": "https://elecos.com.ar/emotiva-despedida-de-la-directora-en-el-colegio-capuchinos",
-          "published_at": "2026-11-30T22:53:21+00:00",
-          "first_seen": "2026-11-30T23:00:00.765853+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/QT7u9MEyIiC8F0uSZYpP__oKtVU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/cecilia_vian.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Emotiva despedida de la directora del Colegio Capuchinos Cecilia Vian se jubiló después de 25 años de trabajo en dicho establecimiento educativo 30 de noviembre de 2026 | 19:53 Los estudiantes del Colegio Capuchinos despiden a la directora de tantos años Ads Alumnos y docentes del Instituto Nuestra Señora de Nueva Pompeya , más conocido como Colegio Capuchinos , despidieron este lunes a la directora del nivel secundario, Cecilia Vian, quien se jubiló después de 25 años de trabajo en el establecimiento educativo. “Gracias por todo y por tanto, por siempre estar, por acompañar, escuchar y compartir esto de ser docente que tanto amabas con todos nosotros, dejás huellas hermosas en nuestro colegio por las que siempre te recordaremos.",
-          "Hasta siempre y ahora a disfrutar de esta nueva etapa. Paz y Bien!”, publicaron en las redes de la institución."
-        ],
-        "generated": "2026-12-01T01:00:37.129319+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.092
-    },
-    {
-      "key": "bono diciembre jubilados quienes cobran cuanto monto confirmado gobierno",
-      "title": "Bono de diciembre para jubilados: quiénes lo cobran y de cuánto es el monto confirmado por el Gobierno",
-      "score": 0.09,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T22:38:32+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/20200303125050_jleyes-jubilados-2-1577392825-1.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Bono de diciembre para jubilados: quiénes lo cobran y de cuánto es el monto confirmado por el Gobierno",
-          "url": "https://tsnnecochea.com.ar/locales/bono-de-diciembre-para-jubilados-quienes-lo-cobran-y-de-cuanto-es-el-monto-confirmado-por-el-gobierno-243730/",
-          "published_at": "2026-11-30T22:38:32+00:00",
-          "first_seen": "2026-11-30T23:00:00.765853+00:00",
-          "category": "ANSES",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/20200303125050_jleyes-jubilados-2-1577392825-1.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | ANSES | Prestaciones ANSES Bono de diciembre para jubilados: quiénes lo cobran y de cuánto es el monto confirmado por el Gobierno A través de una resolución publicada en el Boletín Oficial, el Poder Ejecutivo confirmó la entrega de un refuerzo económico para el último mes del año. Los detalles sobre los requisitos para acceder al beneficio y cómo quedará la escala de haberes según cada categoría de ANSES.",
-          "Por Redacción TSN 30/11/2026 · 07:38 PM Jubilados-ANSES Agregar TSN Necochea en El Gobierno oficializó el pago de un bono extraordinario previsional de hasta $70.000 para diciembre de 2026. La medida quedó establecida mediante el Decreto 1432/2026, publicado este lunes 30 de noviembre en el Boletín Oficial, y será liquidada por la Administración Nacional de la Seguridad Social (Anses)."
-        ],
-        "generated": "2026-12-01T01:00:40.198404+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.092
-    },
-    {
-      "key": "choque heridos permitio detectar moto robada",
-      "title": "Choque sin heridos permitió detectar una moto robada",
-      "score": 0.052,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T22:17:16+00:00",
-      "image": "https://cdnartic.ar/_ZFezS7ca2Ij8irLpwSV0EnyJGE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/motocicleta_secuestrada_tras_un_accidente_de_transito.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Choque sin heridos permitió detectar una moto robada",
-          "url": "https://elecos.com.ar/choque-sin-heridos-permitio-detectar-una-moto-robada",
-          "published_at": "2026-11-30T22:17:16+00:00",
-          "first_seen": "2026-11-30T22:30:01.362026+00:00",
+          "title": "Secuestraron una carabina y aprehendieron a un hombre tras una denuncia por amenazas agravadas",
+          "url": "https://elecos.com.ar/secuestraron-una-carabina-y-aprehendieron-a-un-hombre-tras-una-denuncia-por-amenazas-agravadas",
+          "published_at": "2026-12-01T11:56:19+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
           "category": "13",
-          "image": "https://cdnartic.ar/_ZFezS7ca2Ij8irLpwSV0EnyJGE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/motocicleta_secuestrada_tras_un_accidente_de_transito.webp"
+          "image": "https://cdnartic.ar/TYubXtWwWBEmhmQWug5bYz18Vv0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/carabina.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Policiales Añadir como fuente en Choque sin heridos permitió detectar una moto robada Un automóvil y una Honda CG 150 Titán colisionaron en 111 y 38 30 de noviembre de 2026 | 19:17 Motocicleta secuestrada tras un accidente de tránsito Ads Un automóvil y una Honda CG 150 Titán colisionaron en la intersección de calles 111 y 38. Al verificar el rodado menor, la Policía constató que tenía un pedido de secuestro vigente en Mar del Plata. Ads El accidente de tránsito sin personas heridas permitió detectar una motocicleta que tenía un pedido de secuestro vigente solicitado en la ciudad de Mar del Plata.",
-          "El procedimiento se realizó en la intersección de las calles 111 y 38, en jurisdicción de la Comisaría Tercera de Necochea. Ads Según informó la Jefatura Departamental de Necochea, personal del Comando de Patrullas acudió al lugar luego de recibir un aviso a través del servicio de emergencias 911."
+          "Policiales Añadir como fuente en Secuestraron una carabina y aprehendieron a un hombre tras una denuncia por amenazas agravadas Efectivos de la Comisaría Segunda realizaron un allanamiento en una vivienda de Quequén donde incautaron un arma de fuego y detuvieron a un sujeto en el marco de una causa por violencia de género. 1 de diciembre de 2026 | 08:56 La carabina secuestrada en el procedimiento Ads Un procedimiento policial llevado a cabo en la ciudad de Quequén concluyó con el secuestro de una carabina calibre 22 y la aprehensión de un hombre , quien no contaba con la documentación legal necesaria para acreditar la tenencia del arma.",
+          "El operativo fue el resultado de una investigación iniciada a raíz de una denuncia por amenazas agravadas, la cual movilizó a las fuerzas de seguridad locales para resguardar la integridad de la víctima y avanzar con las actuaciones judiciales correspondientes en el marco de un caso de violencia de género."
         ],
-        "generated": "2026-12-01T01:00:37.636732+00:00"
+        "generated": "2026-12-01T12:11:36.006852+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.05
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
     },
     {
-      "key": "kicillof mando cinco pliegos senado cubrir vacantes justicia",
-      "title": "Kicillof mandó cinco pliegos al Senado para cubrir vacantes en la Justicia",
-      "score": 0.025,
+      "key": "presentan proyectos atencion presencial adultos mayores libre deuda funcionarios",
+      "title": "Presentan proyectos sobre la atención presencial para adultos mayores y Libre deuda para funcionarios",
+      "score": 1.182,
       "sources_count": 1,
-      "first_seen": "2026-11-30T21:48:43+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/20241121085825_la-plata-palacio-de-justicia-20090103-05-scaled-e1589237303903-2.jpg",
+      "first_seen": "2026-12-01T12:00:22+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.43.44.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "Kicillof mandó cinco pliegos al Senado para cubrir vacantes en la Justicia",
-          "url": "https://tsnnecochea.com.ar/locales/kicillof-mando-cinco-pliegos-al-senado-para-cubrir-vacantes-en-la-justicia-243727/",
-          "published_at": "2026-11-30T21:48:43+00:00",
-          "first_seen": "2026-11-30T22:00:01.486172+00:00",
-          "category": "Justicia",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/20241121085825_la-plata-palacio-de-justicia-20090103-05-scaled-e1589237303903-2.jpg"
+          "title": "Presentan proyectos sobre la atención presencial para adultos mayores y Libre deuda para funcionarios",
+          "url": "https://tsnnecochea.com.ar/locales/presentan-proyectos-sobre-la-atencion-presencial-para-adultos-mayores-y-libre-deuda-para-funcionarios-243753/",
+          "published_at": "2026-12-01T12:00:22+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "concejo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.43.44.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Justicia | Decisión Kicillof mandó cinco pliegos al Senado para cubrir vacantes en la Justicia Ahora deberán ser tratados por esa Cámara, en donde deberán ser votados por mayoría Por Redacción TSN 30/11/2026 · 06:48 PM enviaron los pliegos para la cobertura de vacantes en la justicia local Agregar TSN Necochea en El gobernador bonaerense, Axel Kicillof, comenzó a enviar al Senado provincial los primeros 225 pliegos para cubrir vacantes en la Justicia bonaerense, entre ellos los del Departamento Judicial de Necochea.",
-          "Las propuestas contemplan la designación de jueces, fiscales y defensores oficiales en todos los departamentos judiciales de la Provincia, al cuales serán tratados por el senado bonaerense Se trata de una importante tanda de pliegos que el Ejecutivo busca concretar para hacer frente al déficit de titulares en juzgados, fiscalías y defensorías de distintos puntos de la provincia."
+          "TSN Necochea | ‹ VOLVER | Locales | concejo | Concejales del MDF Presentan proyectos sobre la atención presencial para adultos mayores y Libre deuda para funcionarios Buscarán que sean tratados prontamente en comisión y por último en la próxima sesión ordinaria de diciembre.",
+          "Por Redacción TSN 01/12/2026 · 09:00 AM Agregar TSN Necochea en El bloque de Fuerza Patria MDF, representado por Evangelina Almada y Julián Kristiansen , presentó esta mañana dos proyectos direccionados al Ejecutivo Municipal, que se buscará sean tratados prontamente en comisión y por último en la próxima sesión ordinaria de diciembre."
         ],
-        "generated": "2026-12-01T01:00:42.591569+00:00"
+        "generated": "2026-12-01T12:11:37.167857+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.028
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "como estara tiempo martes necochea quequen",
+      "title": "Cómo estará el tiempo este martes en Necochea y Quequén",
+      "score": 1.156,
+      "sources_count": 2,
+      "first_seen": "2026-12-01T01:47:00+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/08/08-08-FOTO-Buenos-Anfitriones-playa.jpeg",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Cómo estará el tiempo este martes en Necochea y Quequén",
+          "url": "https://tsnnecochea.com.ar/generales/como-estara-el-tiempo-este-martes-en-necochea-y-quequen-22-243767/",
+          "published_at": "2026-12-01T04:16:58+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "humedad",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/08/08-08-FOTO-Buenos-Anfitriones-playa.jpeg"
+        },
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Alerta amarilla por viento en Necochea y Quequén: a qué hora empieza y cómo estará el martes",
+          "url": "https://nden.com.ar/nota/38880/alerta-amarilla-por-viento-en-necochea-y-quequen-a-que-hora-empieza-y-como-estara-el-martes",
+          "published_at": "2026-12-01T01:47:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130224758_c9e8cf47-fd84-48df-ac86-7c51c829897e-728x546.png"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | humedad | Clima Cómo estará el tiempo este martes en Necochea y Quequén El Servicio Meteorológico Nacional anticipa una jornada cálida e inestabilidad por la noche. Por Redacción TSN 01/12/2026 · 01:16 AM Agregar TSN Necochea en Este lunes 30 noviembre se presenta en Necochea y Quequén con condiciones meteorológicas cambiantes. El Servicio Meteorológico Nacional (SMN) prevé una jornada con cielo nublado, mucho calor y lluvia.",
+          "La humedad relativa del aire se ubica en un 93 % , mientras que la presión atmosférica se mantiene alta y estable en 1008 hectopascales. El comportamiento del tiempo a lo largo del día se estructurará de la siguiente manera: Madrugada: Temperatura de 17°C con posibilidades de tormentas aisladas y Vientos del sector noreste con velocidades de hasta 12 km/h. Mañana : se mantendra la misma temperatura con 21 °C."
+        ],
+        "generated": "2026-12-01T12:11:39.049497+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "irigoyen participo segundo encuentro concejales marcha tandil",
+      "title": "Irigoyen participó del segundo encuentro “Concejales en Marcha” en Tandil",
+      "score": 1.142,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T11:35:23+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.56.56-1.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Irigoyen participó del segundo encuentro “Concejales en Marcha” en Tandil",
+          "url": "https://tsnnecochea.com.ar/locales/irigoyen-participo-del-segundo-encuentro-concejales-en-marcha-en-tandil-243749/",
+          "published_at": "2026-12-01T11:35:23+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "concejales",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-11-30-at-14.56.56-1.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | concejales | UCR Irigoyen participó del segundo encuentro “Concejales en Marcha” en Tandil Jornada de intercambio y debate que reunió a representantes legislativos de distintos distritos bonaerenses. Por Redacción TSN 01/12/2026 · 08:35 AM Agregar TSN Necochea en El concejal de la Unión Cívica Radical de Necochea, Rodrigo Irigoyen, participó el sábado en Tandil del segundo encuentro “Concejales en Marcha”, una jornada de intercambio y debate que reunió a representantes legislativos de distintos distritos bonaerenses.",
+          "Durante el encuentro se abordaron temas centrales para la gestión municipal, entre ellos el análisis y debate de los presupuestos locales, el funcionamiento del Sistema Integrado de Salud Pública (SIPS), a través de un panel encabezado por el director de Salud de Tandil, y la situación del IOMA."
+        ],
+        "generated": "2026-12-01T12:11:39.792004+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "alquileres verano crecen estadias cortas reservas llegan anticipacion",
+      "title": "Alquileres de verano: crecen las estadías cortas y las reservas llegan con menos anticipación",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/18aadaa6abe75cddfa63ee8e0713286452fd6334.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Alquileres de verano: crecen las estadías cortas y las reservas llegan con menos anticipación",
+          "url": "https://necocheadigital.com/nota/120338/alquileres-de-verano-crecen-las-estadias-cortas-y-las-reservas-llegan-con-menos-anticipacion/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El mercado de alquileres temporarios de cara al verano 2027 presenta un escenario marcado por la cautela de los turistas. A diferencia de temporadas anteriores, las reservas avanzan con menor anticipación y muchos viajeros postergan la decisión de definir sus vacaciones hasta estar más cerca de la fecha de partida. Uno de los cambios más notorios es la duración de las estadías. Las tradicionales quincenas comienzan a perder protagonismo frente a períodos más breves, con una demanda que se concentra en alquileres de hasta siete días.",
+          "Esta modalidad fue señalada por operadores inmobiliarios como una de las tendencias que caracteriza el comienzo de la próxima temporada. En algunos sectores del mercado también se registra una disminución en la cantidad de reservas respecto del verano pasado. Los relevamientos mencionan bajas que, según el destino y el tipo de propiedad, llegan a representar una merma de entre el 5% y el 15%."
+        ],
+        "generated": "2026-12-01T12:11:40.466052+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "mariela cellerino quedo frente transito buscara fortalecer controles educacion vial",
+      "title": "Mariela Cellerino quedó al frente de Tránsito y buscará fortalecer los controles y la educación vial",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/891b68dfc6a661c89d69cb7d56ff4a08533a7dd3.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Mariela Cellerino quedó al frente de Tránsito y buscará fortalecer los controles y la educación vial",
+          "url": "https://necocheadigital.com/nota/120337/mariela-cellerino-quedo-al-frente-de-transito-y-buscara-fortalecer-los-controles-y-la-educacion-vial/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La Dirección de Tránsito de la Municipalidad de Necochea inició una nueva etapa con Mariela Cellerino al frente del área. Su llegada se produjo en el marco de una reorganización dispuesta por el Departamento Ejecutivo, que incluyó un intercambio de funciones con Sergio Nicolás, quien dejó la conducción de Tránsito para asumir responsabilidades en el Observatorio Vial y en Señalización.",
+          "Cellerino, que hasta ahora se desempeñaba en el Observatorio, explicó que el cambio respondió a un pedido para concretar este enroque y que el proceso de traspaso comenzó durante la semana pasada. Se trata de dos áreas que mantienen un vínculo permanente, especialmente en las acciones de prevención y educación vial."
+        ],
+        "generated": "2026-12-01T12:11:41.145394+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "benedictis estrenara ford mustang 0km temporada 2027 turismo carretera",
+      "title": "De Benedictis estrenará un Ford Mustang 0km en la temporada 2027 del Turismo Carretera",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130185502_629315710-1519451740186198-6515071812716152074-n.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "De Benedictis estrenará un Ford Mustang 0km en la temporada 2027 del Turismo Carretera",
+          "url": "https://necocheadigital.com/nota/120329/de-benedictis-estrenara-un-ford-mustang-0km-en-la-temporada-2027-del-turismo-carretera/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Juan Bautista De Benedictis afrontará la temporada 2027 del Turismo Carretera a bordo de un Ford Mustang 0km alistado por el RUS Med Team . La determinación de la escudería con base en Arrecifes surgió a raíz de un fuerte accidente en el TC Mouras que dejó inutilizable un chasis histórico del taller y obligó a reordenar la planificación deportiva para el próximo año. Como consecuencia directa de este movimiento, el Mustang con el que \"Johnnito\" disputó el campeonato 2026 ya quedó liberado y fue puesto en alquiler.",
+          "El armado de un auto nuevo potencia la continuidad del piloto local dentro de la estructura, donde cumplirá su segundo año consecutivo y su 21ª temporada en la máxima categoría del automovilismo nacional. Con esta renovación temprana, De Benedictis logra además estabilizar su proyecto deportivo y poner fin a una extensa racha de cambios de equipo, ya que en las últimas nueve temporadas había pasado por siete escuderías diferentes."
+        ],
+        "generated": "2026-12-01T12:11:42.333742+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "comenzaron trabajos bacheo diagonal san martin otras arterias principales necochea",
+      "title": "Comenzaron los trabajos de bacheo en la Diagonal San Martín y otras arterias principales de Necochea",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/b8a2fc9786c1c3feb777e375aee81538c82702b3.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Comenzaron los trabajos de bacheo en la Diagonal San Martín y otras arterias principales de Necochea",
+          "url": "https://necocheadigital.com/nota/120326/comenzaron-los-trabajos-de-bacheo-en-la-diagonal-san-martin-y-otras-arterias-principales-de-necochea/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Los trabajos de recuperación de la trama vial comenzaron a hacerse visibles en Necochea. Una de las primeras arterias donde se desarrolla la intervención es la Diagonal San Martín, donde ya se realizaron tareas de extracción de losas de hormigón que presentaban importantes deterioros y dificultaban la circulación vehicular. Las tareas forman parte de un plan de bacheo impulsado por la Municipalidad, que busca mejorar las condiciones de distintas calles y avenidas de Necochea y Quequén.",
+          "Una vez retirados los sectores dañados, se avanzará con la preparación y el posterior rellenado para recuperar la superficie de rodamiento. Las intervenciones también alcanzaron otras arterias principales de la ciudad, en el marco de un programa que apunta a dar respuesta al deterioro de la infraestructura vial y mejorar la seguridad y comodidad de vecinos y conductores."
+        ],
+        "generated": "2026-12-01T12:11:43.017356+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "costa bonita corono campeones 2026 safari areneros 1300",
+      "title": "Costa Bonita coronó a los campeones 2026 de Safari y Areneros 1300",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130193034_whatsapp-image-2026-11-30-at-19-29-27-1.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Costa Bonita coronó a los campeones 2026 de Safari y Areneros 1300",
+          "url": "https://necocheadigital.com/nota/120334/costa-bonita-corono-a-los-campeones-2026-de-safari-y-areneros-1300/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Los exigentes médanos de Costa Bonita volvieron a ser el escenario elegido para bajar el telón de la temporada 2026 del automovilismo zonal con la disputa del Premio Coronación de Safari y Areneros 1300 . La competencia, organizada por el Auto Club Necochea , fiscalizada por la Federación Mar y Sierras y con el auspicio de Ecos Diarios, convocó a una nutrida presencia de pilotos y fanáticos fierreros tanto locales como de la región, que disfrutaron de un fin de semana a pura velocidad.",
+          "El cronograma deportivo se desarrolló bajo condiciones climáticas favorables para este tipo de espectáculos al aire libre, que combinan deporte motor, aventura y atractivo turístico."
+        ],
+        "generated": "2026-12-01T12:11:44.215275+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "avanza obra cloacal abre nuevas posibilidades crecimiento villa deportista",
+      "title": "Avanza una obra cloacal que abre nuevas posibilidades de crecimiento para Villa Deportista",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T12:10:56.923737+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/20261130105148_20-11-foto-red-cloacal-scout4.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Avanza una obra cloacal que abre nuevas posibilidades de crecimiento para Villa Deportista",
+          "url": "https://necocheadigital.com/nota/120324/avanza-una-obra-cloacal-que-abre-nuevas-posibilidades-de-crecimiento-para-villa-deportista/",
+          "published_at": null,
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Una obra de infraestructura sanitaria que se encuentra en marcha en el Campo Scout de Necochea podría convertirse en un avance significativo para Villa Deportista, al generar las condiciones necesarias para ampliar progresivamente la cobertura del servicio cloacal en ese sector de la ciudad. Los trabajos se desarrollan en el marco del acuerdo establecido entre la institución scout y la Municipalidad de Necochea, que contempla una concesión por 20 años y distintas contraprestaciones destinadas a mejorar la infraestructura del predio y su entorno.",
+          "En esta primera etapa se ejecuta la extensión de más de 100 metros de cañería de impulsión sobre la vía pública, una intervención fundamental para conectar el sistema con una estación de bombeo proyectada en el acceso al Campo Scout."
+        ],
+        "generated": "2026-12-01T12:11:45.395475+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "cambios gabinete municipal mariela cellerino asume transito sergio nicolas pasa observatorio vial",
+      "title": "Cambios en el gabinete municipal: Mariela Cellerino asume en Tránsito y Sergio Nicolás pasa al Observatorio Vial",
+      "score": 1.089,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T11:00:57+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/01-02-FOTO-Mariela-Cellerino-Educacion-Envion.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Cambios en el gabinete municipal: Mariela Cellerino asume en Tránsito y Sergio Nicolás pasa al Observatorio Vial",
+          "url": "https://tsnnecochea.com.ar/locales/cambios-en-el-gabinete-municipal-mariela-cellerino-asume-en-transito-y-sergio-nicolas-pasa-al-observatorio-vial-243745/",
+          "published_at": "2026-12-01T11:00:57+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "Gabinete",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/01-02-FOTO-Mariela-Cellerino-Educacion-Envion.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Gabinete | Ejecutivo Cambios en el gabinete municipal: Mariela Cellerino asume en Tránsito y Sergio Nicolás pasa al Observatorio Vial Las modificaciones se confirmaron sobre el cierre de noviembre en el esquema del intendente Arturo Rojas. Cellerino tomará la conducción del área de Tránsito en reemplazo de Nicolás, quien pasará a encabezar el Observatorio Vial.",
+          "Por Redacción TSN 01/12/2026 · 08:00 AM Agregar TSN Necochea en Sobre el cierre de noviembre se confirmaron cambios en el gabinete de la Municipalidad de Necochea encabezada por el intendente Arturo Rojas , con un reacomodamiento en áreas vinculadas a la circulación y la seguridad vial del distrito. De acuerdo con la definición adoptada por el Ejecutivo local, Mariela Cellerino pasará a desempeñarse como la nueva directora de Tránsito , sucediendo en el cargo a Sergio Nicolás ."
+        ],
+        "generated": "2026-12-01T12:11:46.569526+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "mario goicoechea objetivo poner puerto quequen centro escena nacional atraer inversiones",
+      "title": "Mario Goicoechea: “El objetivo es poner a Puerto Quequén en el centro de la escena nacional y atraer inversiones”",
+      "score": 0.937,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T11:24:15+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Mario Goicoechea: “El objetivo es poner a Puerto Quequén en el centro de la escena nacional y atraer inversiones”",
+          "url": "https://diarionq.com.ar/vasco-goicoechea-el-objetivo-es-poner-a-puerto-quequen-en-el-centro-de-la-escena-nacional-y-atraer-inversiones/",
+          "published_at": "2026-12-01T11:24:15+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "Puerto",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El Congreso Internacional de Estrategia y Futuro Portuario “Horizonte Portuario 2040” se realizará el 10 y 11 de diciembre y reunirá en Quequén a especialistas, empresarios y referentes del sector. Mario Goicoechea destacó que el encuentro busca anticipar los desafíos que enfrentarán los puertos, fortalecer la competitividad local y generar nuevas inversiones y puestos de trabajo.",
+          "En diálogo con el periodista Miguel Abálsamo, en NEC Radio 98.3 del MultimedioNQ , el ingeniero Mario Goicoechea anticipó los principales ejes de Horizonte Portuario 2040 , el Congreso Internacional de Estrategia y Futuro Portuario que tendrá lugar los próximos 10 y 11 de diciembre en Quequén y que buscará posicionar a Puerto Quequén dentro de las grandes discusiones nacionales sobre logística, infraestructura, competitividad y comercio exterior."
+        ],
+        "generated": "2026-12-01T12:11:49.939239+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "oficina informacion turistica necochea amplia horario 21 hs partir diciembre",
+      "title": "La Oficina de Información Turística de Necochea amplía su horario a 8‑21 hs a partir del 1 de diciembre",
+      "score": 0.907,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T11:01:00+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "La Oficina de Información Turística de Necochea amplía su horario a 8‑21 hs a partir del 1 de diciembre",
+          "url": "https://necocheanews.com.ar/la-oficina-de-informacion-turistica-de-necochea-amplia-su-horario-a-8-21-hs-a-partir-del-1-de-diciembre/",
+          "published_at": "2026-12-01T11:01:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "LOCALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "A partir del martes 1 de diciembre la oficina ubicada en la avenida 2 y calle 87 atenderá al público todos los días de 8 a 21 horas, mientras que el sector administrativo funcionará de lunes a viernes de 8 a 15 horas. Desde la llegada del último mes del año y el inicio de la temporada estival, la Secretaría de Turismo y Desarrollo Productivo decidió ampliar el horario de la Oficina de Información Turística. La medida, impulsada por la área a cargo de Silvia Jensen, busca acompañar la mayor afluencia de visitantes y seguir ofreciendo un servicio de calidad tanto a turistas como a residentes del distrito.",
+          "Nuevo horario de atención – Atención turística: todos los días, de 8 a 21 horas. – Sector administrativo: de lunes a viernes, de 8 a 15 horas."
+        ],
+        "generated": "2026-12-01T12:11:51.080393+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "habra testeos gratuitos confidenciales plaza dardo rocha dia lucha sida",
+      "title": "Habrá testeos gratuitos y confidenciales en la Plaza Dardo Rocha por el Día de la Lucha contra el SIDA",
+      "score": 0.881,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T10:39:31+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Habrá testeos gratuitos y confidenciales en la Plaza Dardo Rocha por el Día de la Lucha contra el SIDA",
+          "url": "https://necocheanews.com.ar/habra-testeos-gratuitos-y-confidenciales-de-vih-y-sifilis-en-la-plaza-dardo-rocha-el-1-de-diciembre/",
+          "published_at": "2026-12-01T10:39:31+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "LOCALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Una jornada de detección gratuita y confidencial se realizará este martes 1 de diciembre en la Plaza Dardo Rocha, en conmemoración del Día Mundial de Lucha contra el SIDA. En el marco del Día Mundial de Lucha contra el SIDA, la Red Sudoeste y la Municipalidad de Necochea organizarán una campaña de pruebas gratuitas de VIH y sífilis el martes 1 de diciembre, de 9 a 12 horas, en la Plaza Dardo Rocha. La iniciativa busca fomentar la prevención y facilitar el acceso a los controles de salud sexual.",
+          "Si el clima impide la realización al aire libre, la actividad no se cancelará; se trasladará al SUM del Centro Vasco, garantizando que los vecinos puedan realizarse los testeos en un espacio cubierto. Los servicios ofrecidos son totalmente confidenciales y no generan costo alguno para los participantes."
+        ],
+        "generated": "2026-12-01T12:11:51.927601+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "cancer prostata 40 hombres posponen examen miedo desinformacion",
+      "title": "Cáncer de próstata: 40 % de los hombres posponen el examen por miedo y desinformación",
+      "score": 0.877,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T10:36:03+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Cáncer de próstata: 40 % de los hombres posponen el examen por miedo y desinformación",
+          "url": "https://necocheanews.com.ar/cancer-de-prostata-40-de-los-hombres-posponen-el-examen-por-miedo-y-desinformacion/",
+          "published_at": "2026-12-01T10:36:03+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "SALUD",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "A pesar de que la detección precoz supera el 90 % de curación, casi la mitad de los casos se diagnostican en etapas avanzadas porque muchos evitan los controles prostáticos. El cáncer de próstata sigue siendo el tumor maligno más frecuente entre los varones y su aparición está estrechamente vinculada a la edad. Los diagnósticos antes de los 50 años son poco comunes; la mayor parte de los casos se registra en hombres mayores de 70 años.",
+          "Sin embargo, alrededor del 40 % de los pacientes retrasan los exámenes, aunque el primer paso consiste en un simple análisis de sangre que mide el antígeno prostático específico (PSA). Según un informe al que tuvo acceso la Agencia Noticias Argentinas, la desinformación, la vergüenza, el temor a recibir un diagnóstico y la creencia errónea de que solo es necesario acudir al médico cuando aparecen molestias son los principales obstáculos para la detección temprana."
+        ],
+        "generated": "2026-12-01T12:11:52.914133+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "boca aguarda recuperacion blanco herrera posible regreso delgado",
+      "title": "Boca aguarda recuperación de Blanco y Herrera y posible regreso de Delgado",
+      "score": 0.817,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T09:45:26+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Boca aguarda recuperación de Blanco y Herrera y posible regreso de Delgado",
+          "url": "https://necocheanews.com.ar/boca-aguarda-recuperacion-de-blanco-y-herrera-y-posible-regreso-de-delgado/",
+          "published_at": "2026-12-01T09:45:26+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "DEPORTES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Los dos defensores que abandonaron el triunfo ante Gimnasia serán evaluados antes de la final de la Copa Argentina contra Platense, mientras el mediocampista Milton Delgado también podría estar disponible. Boca Juniors se prepara para la final de la Copa Argentina que se jugará este miércoles en Santiago del Estero contra Platense. El técnico Rodolfo Arruabarrena tiene tres incógnitas: la condición física de Lautaro Blanco, la de Jagger Herrera y la posible reincorporación de Milton Delgado. Blanco, lateral izquierdo, salió a los 23 minutos del segundo tiempo del partido contra Gimnasia por una molestia en los isquiotibiales.",
+          "El entrenador descartó una lesión, pero por precaución lo sustituyó. Arruabarrena indicó que el jugador será evaluado el lunes y que su participación en la final dependerá de los entrenamientos que restan. En caso de ausencia, Malcom Braida sería el sustituto en la alineación titular."
+        ],
+        "generated": "2026-12-01T12:11:54.062870+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "ponzio elige lateral evalua driussi semifinal river vs independiente",
+      "title": "Ponzio elige lateral y evalúa a Driussi para la semifinal de River vs Independiente",
+      "score": 0.816,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T09:44:57+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Ponzio elige lateral y evalúa a Driussi para la semifinal de River vs Independiente",
+          "url": "https://necocheanews.com.ar/ponzio-elige-lateral-y-evalua-a-driussi-para-la-semifinal-de-river-vs-independiente/",
+          "published_at": "2026-12-01T09:44:57+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "DEPORTES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "River se prepara para la semifinal del Torneo Clausura contra Independiente y el técnico Leonardo Ponzio tiene dos dudas clave: quién será el lateral izquierdo titular y si Sebastián Driussi podrá jugar desde el arranque. El puesto de lateral izquierdo está en disputa entre Marcos Acuña y Francisco Ortega. Acuña, campeón del mundo, superó la molestia muscular que lo dejó fuera contra Lanús y volvió a entrar en los minutos finales del triunfo ante Instituto.",
+          "Ortega, por su parte, ha tenido buenas actuaciones recientes y le genera al cuerpo técnico una verdadera disyuntiva. Acuña aporta experiencia, solidez en los duelos individuales y precisión en los últimos metros, mientras que Ortega ofrece mayor velocidad, profundidad y amplitud por la banda. La decisión también depende del rival, ya que Independiente cuenta con Santiago Montiel como principal amenaza ofensiva por ese sector."
+        ],
+        "generated": "2026-12-01T12:11:55.191948+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "milei presento acuerdo millonario ypf exportar gas vaca muerta",
+      "title": "Milei presentó un acuerdo millonario de YPF para exportar gas de Vaca Muerta",
+      "score": 0.815,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T09:43:53+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Milei presentó un acuerdo millonario de YPF para exportar gas de Vaca Muerta",
+          "url": "https://necocheanews.com.ar/milei-firma-acuerdo-de-us29-000-millones-para-exportar-gas-de-vaca-muerta/",
+          "published_at": "2026-12-01T09:43:53+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "ECONOMIA",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El presidente encabezó la firma del FID del proyecto Argentina LNG, que reunirá a YPF, ENI y XRG y prevé una inversión de casi 30.000 millones de dólares hasta 2031. El lunes, el presidente Javier Milei encabezó la ceremonia de firma de la Decisión Final de Inversión (FID) del megaproyecto Argentina LNG, destinado a exportar gas de la cuenca de Vaca Muerta. El acto se realizó en el Palacio Libertad y contó con la presencia de la secretaría general de la Presidencia, Karina Milei, el jefe de Gabinete Diego Santilli y los ministros y secretarios vinculados al sector energético.",
+          "El proyecto, que será ejecutado por YPF, la compañía italiana ENI y XRG (la rama internacional de inversiones energéticas de ADNOC, de Abu Dabi), se enmarca dentro del Régimen de Incentivo para Grandes Inversiones (RIGI). La suscripción del FID constituye el último paso de una serie de decisiones que deben completarse antes de la consolidación definitiva del contrato."
+        ],
+        "generated": "2026-12-01T12:11:56.336839+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
     },
     {
       "key": "demian goni estara argentina sur centro beach handball",
       "title": "Demian Goñi estará con Argentina en el Sur-Centro de beach handball",
-      "score": 0.003,
+      "score": 0.74,
       "sources_count": 2,
       "first_seen": "2026-11-30T19:22:56+00:00",
       "image": "https://cdnartic.ar/CKd1517zpf7hu6_135juqHEBrSs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/de_alta_mira_a_defender_los_colores_de_la_seleccion_demian_goni.webp",
@@ -565,232 +631,292 @@
           "Deportes locales Añadir como fuente en Demian Goñi estará con Argentina en el Sur-Centro de beach handball El jugador de Alta Mira integrará la Selección Argentina Sub-18 en el torneo clasificatorio al Mundial U19 de 2027 30 de noviembre de 2026 | 16:22 De Alta Mira, a defender los colores de la Selección. Demian Goñi Ads El jugador local Demian Goñi tendrá un importante compromiso con la Selección Argentina de beach handball y estará presente en el Torneo Sur-Centro Sub-18 , que se disputará desde este miércoles hasta el sábado en Punta Rocas , Perú .",
           "El certamen otorgará plazas para el próximo Mundial Sub-19 de 2027 y contará con la participación de cinco seleccionados de Sudamérica ."
         ],
-        "generated": "2026-12-01T01:00:18.889606+00:00"
+        "generated": "2026-12-01T12:11:58.408399+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.001
+      "apariciones": 14,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 1.0
     },
     {
-      "key": "150 vecinos comenzaron nuevo curso gratuito manipulacion alimentos",
-      "title": "Más de 150 vecinos comenzaron el nuevo curso gratuito de Manipulación de Alimentos",
-      "score": 0.003,
-      "sources_count": 2,
-      "first_seen": "2026-11-30T15:38:52+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/30-11-FOTO-inicio-Curso-de-manipulacion.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Más de 150 vecinos comenzaron el nuevo curso gratuito de Manipulación de Alimentos",
-          "url": "https://tsnnecochea.com.ar/locales/mas-de-150-vecinos-comenzaron-el-nuevo-curso-gratuito-de-manipulacion-de-alimentos-243711/",
-          "published_at": "2026-11-30T19:40:13+00:00",
-          "first_seen": "2026-11-30T20:00:01.209410+00:00",
-          "category": "comunidad",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/30-11-FOTO-inicio-Curso-de-manipulacion.webp"
-        },
-        {
-          "portal": "Necochea News",
-          "title": "Manipulación segura de alimentos: más de 150 vecinos inician curso gratuito en el Salón de Actos de Necochea",
-          "url": "https://necocheanews.com.ar/manipulacion-segura-de-alimentos-mas-de-150-vecinos-inician-curso-gratuito-en-el-salon-de-actos-de-necochea/",
-          "published_at": "2026-11-30T15:38:52+00:00",
-          "first_seen": "2026-11-30T16:00:01.455127+00:00",
-          "category": "LOCALES",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | comunidad | Bromotología Más de 150 vecinos comenzaron el nuevo curso gratuito de Manipulación de Alimentos Serán tres clases consecutivas hasta el venidero miércoles en el Salón de Actos municipal. Por Redacción TSN 30/11/2026 · 04:40 PM Agregar TSN Necochea en La Municipalidad de Necochea, a través de la Dirección de Bromatología e Higiene, puso en marcha este lunes una nueva edición del Curso de Manipulación Segura de Alimentos , uno de los servicios de capacitación más requeridos por los vecinos y vecinas. El inicio tuvo lugar en el Salón de Actos “Domingo J.",
-          "Taraborelli”, que se vio colmado con más de 150 participantes interesados en acceder a esta formación, que el Estado municipal ofrece de manera gratuita y abierta a la comunidad. La capacitación se desarrolla en tres clases consecutivas, con continuidad este martes 1 y miércoles 2 de diciembre, de 9 a 11.30."
-        ],
-        "generated": "2026-12-01T01:00:31.220621+00:00"
-      },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.003
-    },
-    {
-      "key": "tragedia ruta 88 conductor nego declarar familia victimas reunio dinero despedirlas",
-      "title": "Tragedia en la Ruta 88: el conductor se negó a declarar y la familia de las víctimas reunió el dinero para despedirlas",
-      "score": 0.002,
+      "key": "martes diciembre 2026",
+      "title": "Martes 1º de diciembre de 2026",
+      "score": 0.622,
       "sources_count": 1,
-      "first_seen": "2026-11-30T19:33:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/ce6b64ed34dab97ebbb7666bfa1d1549da2528df.jpg",
+      "first_seen": "2026-12-01T03:20:00+00:00",
+      "image": "https://cdnartic.ar/kdIf_CZAiD0n9J0ZAPUeip7gRMQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2023/08/qepd.jpg",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Tragedia en la Ruta 88: el conductor se negó a declarar y la familia de las víctimas reunió el dinero para despedirlas",
-          "url": "https://nden.com.ar/nota/38878/tragedia-en-la-ruta-88-el-conductor-se-nego-a-declarar-y-la-familia-de-las-victimas-reunio-el-dinero-para-despedirlas",
-          "published_at": "2026-11-30T19:33:00+00:00",
-          "first_seen": "2026-11-30T20:00:01.209410+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/ce6b64ed34dab97ebbb7666bfa1d1549da2528df.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Las víctimas eran tía y sobrino Tragedia en la Ruta 88: el conductor se negó a declarar y la familia de las víctimas reunió el dinero para despedirlas"
-        ],
-        "generated": "2026-12-01T01:01:00.930306+00:00"
-      },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.003
-    },
-    {
-      "key": "registraron cachorro puma cerca parque miguel lillo piden extremar precauciones",
-      "title": "Detectaron un cachorro de puma cerca del Parque Miguel Lillo y piden extremar los cuidados",
-      "score": 0.001,
-      "sources_count": 2,
-      "first_seen": "2026-11-30T18:34:47+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/11/351f45baa0bc0ccffef131960023db79598a5dc9.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Detectaron un cachorro de puma cerca del Parque Miguel Lillo y piden extremar los cuidados",
-          "url": "https://necocheadigital.com/nota/120328/detectaron-un-cachorro-de-puma-cerca-del-parque-miguel-lillo-y-piden-extremar-los-cuidados/",
-          "published_at": null,
-          "first_seen": "2026-11-30T19:30:00.532732+00:00",
-          "category": null,
-          "image": null
+          "portal": "Ecos Diarios",
+          "title": "Martes 1º de diciembre de 2026",
+          "url": "https://elecos.com.ar/martes-1o-de-diciembre-de-2026-1",
+          "published_at": "2026-12-01T03:20:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "95",
+          "image": "https://cdnartic.ar/kdIf_CZAiD0n9J0ZAPUeip7gRMQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2023/08/qepd.jpg"
         },
         {
-          "portal": "Diario NQ",
-          "title": "Registraron un cachorro de puma cerca del Parque Miguel Lillo y piden extremar las precauciones",
-          "url": "https://diarionq.com.ar/registraron-un-cachorro-de-puma-cerca-del-parque-miguel-lillo-y-piden-extremar-las-precauciones/",
-          "published_at": "2026-11-30T18:34:47+00:00",
-          "first_seen": "2026-11-30T19:00:01.353994+00:00",
-          "category": "Destacadas",
-          "image": null
+          "portal": "Ecos Diarios",
+          "title": "Martes 1º de diciembre de 2026",
+          "url": "https://elecos.com.ar/martes-1o-de-diciembre-de-2026",
+          "published_at": "2026-12-01T03:20:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "clasificados",
+          "image": "https://elecos.cdnartic.ar/ecosdiarios-static/images/logo.png"
         }
       ],
       "summary": {
         "paragraphs": [
-          "La presencia de un cachorro de puma en inmediaciones del Parque Miguel Lillo generó un llamado de atención por parte de las autoridades municipales, que solicitaron a vecinos y visitantes tomar precauciones al recorrer el sector. El ejemplar fue registrado durante la noche del domingo por integrantes del cuerpo municipal de Guardaparques, que desde entonces recomiendan circular únicamente por los caminos habilitados y evitar ingresar en sectores de vegetación abundante. El director de Guardaparques municipal, Julián Zugazúa, explicó que los pumas tienen hábitos principalmente crepusculares y nocturnos, y suelen desplazarse en busca de alimento.",
-          "Además, señaló que son animales esquivos que generalmente evitan el contacto con las personas. En ese sentido, se remarcó la importancia de no perseguirlos, molestarlos ni intentar acercarse para fotografiarlos o manipularlos."
+          "Fúnebres Añadir como fuente en Martes 1º de diciembre de 2026 1 de diciembre de 2026 | 00:20 Ads SEPELIOS Ads DR. TRIPIANA, Jorge Armando Q.E.P.D. Falleció el 28/11/2026 en la ciudad de Necochea. Las autoridades del Consejo Profesional de Ciencias Económicas de la Provincia de Buenos Aires Delegación Necochea participan con profundo dolor su fallecimiento y acompañan a su flia.",
+          "en este difícil momento, elevando una oración por el eterno descanso de su alma. RECORDATORIO Ads LOPEZ, María Rosalina Q.E.P.D. Falleció el 1/12/21 Al cumplirse el quinto aniversario de su fallecimiento, José María Martoccia ruega y agradece una oración en su memoria."
         ],
-        "generated": "2026-12-01T01:00:22.864699+00:00"
+        "generated": "2026-12-01T12:12:01.208828+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
     },
     {
-      "key": "puerto quequen sera sede congreso horizonte portuario 2040",
-      "title": "Horizonte Portuario 2040 reunirá en Quequén a referentes del sector",
-      "score": 0.0,
-      "sources_count": 4,
-      "first_seen": "2026-11-30T13:34:00+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/Captura-de-pantalla-2024-10-28-134204.jpg",
+      "key": "domingo diciembre 1996",
+      "title": "Domingo 1° de diciembre de 1996",
+      "score": 0.622,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T03:20:00+00:00",
+      "image": "https://cdnartic.ar/I_XxrleZvTRhCizeGfbUVNr0J1w=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/treinta.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Domingo 1° de diciembre de 1996",
+          "url": "https://elecos.com.ar/domingo-1-de-diciembre-de-1996",
+          "published_at": "2026-12-01T03:20:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "20",
+          "image": "https://cdnartic.ar/I_XxrleZvTRhCizeGfbUVNr0J1w=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/treinta.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "30 años Añadir como fuente en Domingo 1° de diciembre de 1996 1 de diciembre de 2026 | 00:20 Ads Instaban a usar agroquímicos cuidando el impacto ambiental Coincidencias entre el ministro Althabe y el intendente Municoy al dejar inaugurada oficialmente la Expo Fértil '96 Ads Eduardo Althabe y Julio Municoy habían coincidido en señalar la responsabilidad que les cabía a los productores agropecuarios en la utilización de productos agroquímicos, de manera tal que no sólo se obtuvieran mejores rendimientos, sino que también se tuviera en cuenta el impacto ambiental que ello implicaba, a los efectos de preservar los recursos naturales.",
+          "El ministro de Asuntos Agrarios bonaerense y el intendente de Necochea habían sido los encargados de dejar inaugurada oficialmente la Expo Fértil '96."
+        ],
+        "generated": "2026-12-01T12:12:02.659361+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "javier milei estoy escribiendo mejor pagina historia argentina",
+      "title": "Javier Milei: “Estoy escribiendo la mejor página de la historia argentina”",
+      "score": 0.608,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T04:01:19+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/milei.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "Horizonte Portuario 2040 reunirá en Quequén a referentes del sector",
-          "url": "https://tsnnecochea.com.ar/locales/horizonte-portuario-2040-reunira-en-quequen-a-referentes-del-sector-243714/",
-          "published_at": "2026-11-30T17:51:07+00:00",
-          "first_seen": "2026-11-30T18:00:00.772354+00:00",
-          "category": "puerto quequén",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/Captura-de-pantalla-2024-10-28-134204.jpg"
-        },
-        {
-          "portal": "Necochea Digital",
-          "title": "Puerto Quequén será sede del Congreso Horizonte Portuario 2040",
-          "url": "https://necocheadigital.com/nota/120323/puerto-quequen-sera-sede-del-congreso-horizonte-portuario-2040/",
-          "published_at": null,
-          "first_seen": "2026-11-30T23:00:00.765853+00:00",
-          "category": null,
-          "image": null
-        },
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Horizonte Portuario 2040 en Quequén: el programa actualizado, los disertantes y los debates que marcarán el congreso",
-          "url": "https://nden.com.ar/nota/38874/horizonte-portuario-2040-en-quequen-el-programa-actualizado-los-disertantes-y-los-debates-que-marcaran-el-congreso",
-          "published_at": "2026-11-30T13:34:00+00:00",
-          "first_seen": "2026-11-30T23:00:00.765853+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/c8d98b1509fb17fd7ce05d4c6b1b0731827f30d8.jpg"
-        },
-        {
-          "portal": "Necochea News",
-          "title": "Horizonte Portuario 2040: Quequén será sede del gran congreso de estrategia portuaria y agroexportadora",
-          "url": "https://necocheanews.com.ar/horizonte-portuario-2040-quequen-sera-sede-del-gran-congreso-de-estrategia-portuaria-y-agroexportadora/",
-          "published_at": "2026-11-30T14:07:15+00:00",
-          "first_seen": "2026-11-30T14:30:00.879910+00:00",
-          "category": "LOCALES",
-          "image": null
+          "title": "Javier Milei: “Estoy escribiendo la mejor página de la historia argentina”",
+          "url": "https://tsnnecochea.com.ar/nacion/javier-milei-estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina-243765/",
+          "published_at": "2026-12-01T04:01:19+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": "Economía",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/milei.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | puerto quequén | Eventos Horizonte Portuario 2040 reunirá en Quequén a referentes del sector Bajo el lema “Pensar hoy los puertos del mañana”, el congreso se realizará los días 10 y 11 de diciembre de 2026. Combinará paneles de debate, actividades institucionales y visitas técnicas, con inscripción previa y cupos limitados.",
-          "Por Redacción TSN 30/11/2026 · 02:51 PM Puerto Quequén se prepara para una intensa actividad: 13 buques y 265 mil toneladas de carga en movimiento Agregar TSN Necochea en Autoridades, empresarios, especialistas del sector agroexportador y portuario y representantes de los trabajadores participarán de Horizonte Portuario 2040, el Congreso Internacional de Estrategia y Futuro Portuario con el objetivo de debatir qué puertos necesitará la Argentina en los próximos años."
+          "TSN Necochea | ‹ VOLVER | Nación | Economía | Economía Javier Milei: “Estoy escribiendo la mejor página de la historia argentina” El Presidente presentó su nuevo libro, “La Moral como Política de Estado”, en el Palacio Libertad. Por Redacción TSN 01/12/2026 · 01:01 AM Agregar TSN Necochea en El presidente Javier Milei afirmó este lunes que está “escribiendo la mejor página de la historia argentina”, aunque reconoció que se trata de “una tarea ingrata y llena de costos”.",
+          "Milei pisó el Palacio Libertad pasadas las 20:30 para presentar su nuevo libro, “La Moral como Política de Estado”, junto con la participación del filósofo y escritor Agapito Maestre y del economista Juan Carlos de Pablo. En su alocución, el mandatario nacional agradeció a quienes formaron parte de su Gobierno, a excepción de dos ex funcionarios: “Le agradezco a todos los que pasaron por el Gobierno salvo a mi primer jefe de Gabinete y a mi primera canciller."
         ],
-        "generated": "2026-12-01T01:00:17.397267+00:00"
+        "generated": "2026-12-01T12:12:03.850657+00:00"
       },
-      "apariciones": 26,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
     },
     {
-      "key": "casi mil participantes 30 disciplinas escuelas deportivas municipales necochea cerraron ano",
-      "title": "Casi mil participantes y más de 30 disciplinas: las Escuelas Deportivas Municipales de Necochea cerraron el año",
-      "score": 0.0,
-      "sources_count": 3,
-      "first_seen": "2026-11-30T12:00:59+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/db46c11372466f99ff22b70cb940405551bc3e09.jpg",
+      "key": "ultimo dia anotarse expo navidena plaza dardo rocha",
+      "title": "Último día para anotarse a la Expo Navideña en la Plaza Dardo Rocha",
+      "score": 0.468,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T03:04:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261201000516_foto-encendido-arbol-navidad-expo2-1.jpg",
       "articles": [
         {
           "portal": "Noticias de Necochea",
-          "title": "Casi mil participantes y más de 30 disciplinas: las Escuelas Deportivas Municipales de Necochea cerraron el año",
-          "url": "https://nden.com.ar/nota/38870/casi-mil-participantes-y-mas-de-30-disciplinas-las-escuelas-deportivas-municipales-de-necochea-cerraron-el-ano",
-          "published_at": "2026-11-30T12:14:00+00:00",
-          "first_seen": "2026-11-30T12:30:00.588096+00:00",
+          "title": "Último día para anotarse a la Expo Navideña en la Plaza Dardo Rocha",
+          "url": "https://nden.com.ar/nota/38882/ultimo-dia-para-anotarse-a-la-expo-navidena-en-la-plaza-dardo-rocha",
+          "published_at": "2026-12-01T03:04:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
           "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/db46c11372466f99ff22b70cb940405551bc3e09.jpg"
-        },
-        {
-          "portal": "Necochea News",
-          "title": "Más de 30 disciplinas y cerca de mil participantes cierran las Escuelas Deportivas Municipales en Necochea",
-          "url": "https://necocheanews.com.ar/mas-de-30-disciplinas-y-cerca-de-mil-participantes-cierran-las-escuelas-deportivas-municipales-en-necochea/",
-          "published_at": "2026-11-30T12:08:54+00:00",
-          "first_seen": "2026-11-30T12:30:00.588096+00:00",
-          "category": "LOCALES",
-          "image": null
-        },
-        {
-          "portal": "Necochea News",
-          "title": "Con más de 30 disciplinas y casi 1000 participantes, las Escuelas Deportivas Municipales cerraron el año",
-          "url": "https://necocheanews.com.ar/franco-colapinto-termina-el-gran-premio-de-qatar-en-el-puesto-13-por-encima-de-su-companero-pierre-gasly/",
-          "published_at": "2026-11-30T12:00:59+00:00",
-          "first_seen": "2026-11-30T12:30:00.588096+00:00",
-          "category": "DEPORTES",
-          "image": null
-        },
-        {
-          "portal": "Diario NQ",
-          "title": "Las Escuelas Deportivas Municipales cerraron el año con más de 30 disciplinas y cerca de mil participantes",
-          "url": "https://diarionq.com.ar/las-escuelas-deportivas-municipales-cerraron-el-ano-con-mas-de-30-disciplinas-y-cerca-de-mil-participantes/",
-          "published_at": "2026-11-30T13:53:52+00:00",
-          "first_seen": "2026-11-30T14:00:00.839768+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/30-11-FOTO-Escuelas-Deportivas-Municipale2.jpg"
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261201000516_foto-encendido-arbol-navidad-expo2-1.jpg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Deporte público y gratuito Casi mil participantes y más de 30 disciplinas: las Escuelas Deportivas Municipales de Necochea cerraron el año El cierre anual de las Escuelas Deportivas se celebró en el Polideportivo Municipal “Edgardo Hugo Yelpo”, con la presencia del director de Deportes y del intendente Rojas. El evento, organizado por la Dirección de Deportes, reunió a todas las disciplinas que forman parte del programa municipal.",
-          "Juan Ignacio Coria, director del área, resaltó que en 2026 la propuesta alcanzó a más de 30 disciplinas y contó con la participación de casi mil vecinos. “El objetivo fue ofrecer una jornada familiar donde cada escuela pudiera compartir sus actividades y disfrutar de distintas propuestas recreativas”, explicó Coria. Durante la jornada, los asistentes pudieron probar actividades de distintas disciplinas en un mismo espacio, fomentando la integración entre las escuelas y la comunidad."
+          "Los pliegos llegaron al Senado Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento"
         ],
-        "generated": "2026-12-01T01:00:28.992321+00:00"
+        "generated": "2026-12-01T12:12:04.596532+00:00"
       },
-      "apariciones": 18,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "corte luz necochea miercoles diciembre calles abarca horario",
+      "title": "Corte de luz en Necochea el miércoles 2 de diciembre: qué calles abarca y en qué horario",
+      "score": 0.465,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T02:59:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261201000021_images-2.jpg",
+      "articles": [
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Corte de luz en Necochea el miércoles 2 de diciembre: qué calles abarca y en qué horario",
+          "url": "https://nden.com.ar/nota/38881/corte-de-luz-en-necochea-el-miercoles-2-de-diciembre-que-calles-abarca-y-en-que-horario",
+          "published_at": "2026-12-01T02:59:00+00:00",
+          "first_seen": "2026-12-01T12:10:56.923737+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261201000021_images-2.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Los pliegos llegaron al Senado Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento"
+        ],
+        "generated": "2026-12-01T12:12:05.368026+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00"
+    },
+    {
+      "key": "realizo cierre anual talleres cultura tamangueyu",
+      "title": "Se realizó el cierre anual de los talleres de cultura en Tamangueyú",
+      "score": 0.457,
+      "sources_count": 1,
+      "first_seen": "2026-11-30T23:38:38+00:00",
+      "image": "https://cdnartic.ar/rN56FB3CCcqzdXWn6-YM19mIsJU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/talleres_tamangueyu.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Se realizó el cierre anual de los talleres de cultura en Tamangueyú",
+          "url": "https://elecos.com.ar/se-realizo-el-cierre-anual-de-los-talleres-de-cultura-en-tamangueyu",
+          "published_at": "2026-11-30T23:53:55+00:00",
+          "first_seen": "2026-12-01T00:00:01.353689+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/rN56FB3CCcqzdXWn6-YM19mIsJU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/talleres_tamangueyu.webp"
+        },
+        {
+          "portal": "Ecos Diarios",
+          "title": "Cierre anual de talleres de teatro en Lobería",
+          "url": "https://elecos.com.ar/cierre-anual-de-talleres-de-teatro-en-loberia",
+          "published_at": "2026-11-30T23:38:38+00:00",
+          "first_seen": "2026-12-01T00:00:01.353689+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/mm8nVkzaMXILPKZEmdHnbVZd9J0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/teatro.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La región y provincia Añadir como fuente en Se realizó el cierre anual de los talleres de cultura en Tamangueyú Se efectuó en el Centro Cultural Ana Nelly Cruz de esa localidad 30 de noviembre de 2026 | 20:53 Cierre. De los talleres de cultura de Tamangueyú Ads El pasado sábado, en el Centro Cultural “Ana Nelly Cruz” de Tamangueyú, se llevó adelante el encuentro para dar cierre al año de talleres culturales de Lobería y Tamangueyú, con amplio acompañamiento del público en una jornada en la que los participantes compartieron parte de lo aprendido y trabajado durante el año en las distintas propuestas.",
+          "Ads La actividad contó con una serie de presentaciones artísticas que incluyeron al Coro, Ensamble de Guitarras, Violín, Pre Banda, Lengua de Señas, Batería, Piano, Guitarra de Lobería y Tamangueyú."
+        ],
+        "generated": "2026-12-01T12:12:07.211994+00:00"
+      },
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 1.0
+    },
+    {
+      "key": "san cayetano contara guardavidas balneario partir diciembre",
+      "title": "San Cayetano contará con guardavidas en el Balneario a partir de diciembre",
+      "score": 0.454,
+      "sources_count": 1,
+      "first_seen": "2026-11-30T23:32:58+00:00",
+      "image": "https://cdnartic.ar/38w4mxDFvUtN4yp5G7CvYGHEiHE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/guardavidas_6.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "San Cayetano contará con guardavidas en el Balneario a partir de diciembre",
+          "url": "https://elecos.com.ar/san-cayetano-contara-con-guardavidas-en-el-balneario-a-partir-de-diciembre",
+          "published_at": "2026-11-30T23:32:58+00:00",
+          "first_seen": "2026-12-01T00:00:01.353689+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/38w4mxDFvUtN4yp5G7CvYGHEiHE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/guardavidas_6.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La región y provincia Añadir como fuente en San Cayetano contará con guardavidas en el Balneario a partir de diciembre El servicio tendrá inicio el proximo viernes en el horario de 10 a 19 30 de noviembre de 2026 | 20:32 Temporada. Se dará inicio al servicio de guardavidas en diciembre Ads La Municipalidad de San Cayetano informó que a partir del próximo viernes 4 de diciembre comenzará el servicio activo de guardavidas en el Balneario. En esta primera etapa, 5 guardavidas cubrirán la bajada principal de la playa en el horario de 10 a 19.",
+          "Ads Con el inicio oficial de la temporada, el 20 de diciembre, se sumarán otros 7 guardavidas para cubrir las dos bajadas habilitadas y el complejo recreativo Aguas del Pinar. Durante los meses de enero y febrero, el servicio ampliará su cobertura una hora más, funcionando de 10:00 a 20:00 en todos los sectores."
+        ],
+        "generated": "2026-12-01T12:12:08.614069+00:00"
+      },
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 1.0
+    },
+    {
+      "key": "cinco cargos judiciales necochea quienes eligio kicillof como define nombramiento",
+      "title": "Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento",
+      "score": 0.382,
+      "sources_count": 1,
+      "first_seen": "2026-12-01T00:39:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130214017_20210426093942-judiciales-necochea.jpg",
+      "articles": [
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento",
+          "url": "https://nden.com.ar/nota/38879/cinco-cargos-judiciales-para-necochea-a-quienes-eligio-kicillof-y-como-se-define-su-nombramiento",
+          "published_at": "2026-12-01T00:39:00+00:00",
+          "first_seen": "2026-12-01T01:00:01.090314+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130214017_20210426093942-judiciales-necochea.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Los pliegos llegaron al Senado Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento"
+        ],
+        "generated": "2026-12-01T12:12:09.374674+00:00"
+      },
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 1.0
+    },
+    {
+      "key": "grave accidente pinamar choco cuatriciclo detectaron alcohol cocaina",
+      "title": "Grave accidente en Pinamar: chocó con un cuatriciclo y detectaron alcohol y cocaína",
+      "score": 0.35,
+      "sources_count": 1,
+      "first_seen": "2026-11-30T23:35:31+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Grave accidente en Pinamar: chocó con un cuatriciclo y detectaron alcohol y cocaína",
+          "url": "https://diarionq.com.ar/grave-accidente-en-pinamar-choco-con-un-cuatriciclo-y-detectaron-alcohol-y-cocaina/",
+          "published_at": "2026-11-30T23:35:31+00:00",
+          "first_seen": "2026-11-30T23:40:13.682196+00:00",
+          "category": "Interés General",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Un hombre de 31 años permanece internado en grave estado y con riesgo de muerte después de protagonizar un accidente mientras circulaba en cuatriciclo por la zona de médanos de La Frontera, en Pinamar. El siniestro ocurrió durante la tarde del domingo en inmediaciones del balneario Más Allá. De acuerdo con las primeras reconstrucciones, el hombre, oriundo de Villa Fiorito, circulaba en un cuatriciclo alquilado cuando habría chocado contra un UTV y posteriormente volcó.",
+          "Como consecuencia del impacto sufrió lesiones de gravedad y fue trasladado inicialmente al Hospital Municipal de Pinamar, donde debió ser intubado. Posteriormente fue derivado al Hospital Interzonal General de Agudos de Mar del Plata, donde permanece internado en terapia intensiva con lesiones en la cabeza y el tórax. Los análisis realizados posteriormente determinaron que el conductor había consumido alcohol y estupefacientes, entre ellos cocaína."
+        ],
+        "generated": "2026-12-01T12:12:16.180811+00:00"
+      },
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "choco auto necochea policia descubrio moto tenia pedido secuestro",
       "title": "Chocó con un auto en Necochea y la Policía descubrió que su moto tenía pedido de secuestro",
-      "score": 0.0,
+      "score": 0.023,
       "sources_count": 2,
       "first_seen": "2026-11-30T12:58:45+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/11/20261130101555_whatsapp-image-2026-11-30-at-09-50-261.jpg",
@@ -816,167 +942,14 @@
       ],
       "summary": {
         "paragraphs": [
-          "Intervención policial Chocó con un auto en Necochea y la Policía descubrió que su moto tenía pedido de secuestro Un choque entre un automóvil y una motocicleta ocurrido en Necochea permitió detectar que uno de los rodados tenía un pedido de secuestro vigente solicitado en Mar del Plata. El siniestro se produjo en la intersección de las calles 111 y 38, dentro de la jurisdicción de la Comisaría Tercera. Personal del Comando de Patrullas acudió al lugar luego de un llamado al 911 y constató que, pese a la colisión, no se habían registrado personas heridas.",
+          "Los pliegos llegaron al Senado Cinco cargos judiciales para Necochea: a quiénes eligió Kicillof y cómo se define su nombramiento Un choque entre un automóvil y una motocicleta ocurrido en Necochea permitió detectar que uno de los rodados tenía un pedido de secuestro vigente solicitado en Mar del Plata. El siniestro se produjo en la intersección de las calles 111 y 38, dentro de la jurisdicción de la Comisaría Tercera. Personal del Comando de Patrullas acudió al lugar luego de un llamado al 911 y constató que, pese a la colisión, no se habían registrado personas heridas.",
           "Durante el procedimiento, los efectivos verificaron la numeración del chasis de la motocicleta, una Honda CG 150 Titán. La consulta permitió establecer que el vehículo registraba un pedido de secuestro vigente solicitado en Mar del Plata. Ante esta situación, la Policía secuestró la motocicleta y aprehendió a su conductor, quien fue trasladado a la Comisaría Tercera."
         ],
-        "generated": "2026-12-01T01:00:46.082424+00:00"
+        "generated": "2026-12-01T12:12:12.879456+00:00"
       },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "dia nacional mate celebra cada 30 noviembre",
-      "title": "Día Nacional del Mate: por qué se celebra cada 30 de noviembre y qué historia hay detrás de esta tradición argentina",
-      "score": 0.0,
-      "sources_count": 2,
-      "first_seen": "2026-11-30T12:12:26+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/ce583baf65862a788fa96f011d88a58d22810221.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Día Nacional del Mate: por qué se celebra cada 30 de noviembre y qué historia hay detrás de esta tradición argentina",
-          "url": "https://nden.com.ar/nota/38872/dia-nacional-del-mate-por-que-se-celebra-cada-30-de-noviembre-y-que-historia-hay-detras-de-esta-tradicion-argentina",
-          "published_at": "2026-11-30T12:31:00+00:00",
-          "first_seen": "2026-11-30T13:00:00.777579+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/ce583baf65862a788fa96f011d88a58d22810221.jpg"
-        },
-        {
-          "portal": "Diario NQ",
-          "title": "Día Nacional del Mate: por qué se celebra cada 30 de noviembre",
-          "url": "https://diarionq.com.ar/dia-nacional-del-mate-por-que-se-celebra-cada-30-de-noviembre/",
-          "published_at": "2026-11-30T12:12:26+00:00",
-          "first_seen": "2026-11-30T12:30:00.588096+00:00",
-          "category": "Destacadas",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Intervención policial Chocó con un auto en Necochea y la Policía descubrió que su moto tenía pedido de secuestro Cada 30 de noviembre se celebra en Argentina el Día Nacional del Mate, una fecha que busca reconocer a una de las infusiones más tradicionales y representativas de la cultura del país. La celebración quedó establecida mediante la Ley 27.117 y recuerda el nacimiento de Andrés “Andresito” Guacurarí y Artigas, quien tuvo un papel destacado en el impulso de la producción y comercialización de la yerba mate.",
-          "Guacurarí consideraba a la yerba como una pieza fundamental para la economía regional y promovió que su cultivo y comercialización permanecieran en manos de las comunidades guaraníes. Con el paso de los años, el mate se convirtió en mucho más que una bebida. Es parte de encuentros familiares, reuniones entre amigos, jornadas de trabajo y momentos cotidianos en prácticamente todo el territorio argentino."
-        ],
-        "generated": "2026-12-01T01:01:00.234189+00:00"
-      },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "avistaron cachorro puma parque miguel lillo necochea hacer encuentro animal",
-      "title": "Avistaron un cachorro de puma en el Parque Miguel Lillo de Necochea: qué hacer ante un encuentro con el animal",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T19:21:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/11/f4e5483dae9b96b36c84a21415e7c4987551b858.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Avistaron un cachorro de puma en el Parque Miguel Lillo de Necochea: qué hacer ante un encuentro con el animal",
-          "url": "https://nden.com.ar/nota/38877/avistaron-un-cachorro-de-puma-en-el-parque-miguel-lillo-de-necochea-que-hacer-ante-un-encuentro-con-el-animal",
-          "published_at": "2026-11-30T19:21:00+00:00",
-          "first_seen": "2026-11-30T19:30:00.532732+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/11/f4e5483dae9b96b36c84a21415e7c4987551b858.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Fauna silvestre y prevención Avistaron un cachorro de puma en el Parque Miguel Lillo de Necochea: qué hacer ante un encuentro con el animal"
-        ],
-        "generated": "2026-12-01T01:01:01.649307+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "octubre rosa cierra ano correcaminata km plaza agosto quequen",
-      "title": "Octubre Rosa cierra el año con la Correcaminata de 6 km en la Plaza 3 de Agosto de Quequén",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T15:37:08+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Octubre Rosa cierra el año con la Correcaminata de 6 km en la Plaza 3 de Agosto de Quequén",
-          "url": "https://necocheanews.com.ar/octubre-rosa-cierra-el-ano-con-la-correcaminata-de-6-km-en-la-plaza-3-de-agosto-de-quequen/",
-          "published_at": "2026-11-30T15:37:08+00:00",
-          "first_seen": "2026-11-30T16:00:01.455127+00:00",
-          "category": "LOCALES",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La tradicional caminata organizada por el Hospital Irurzun reunió a un amplio público, mayormente femenino, y marcó el balance positivo de la campaña de prevención del cáncer de mama en Necochea. Con la Correcaminata como cierre, el programa Octubre Rosa finalizó el pasado domingo una nueva edición que se centró en la concientización y la detección temprana del cáncer de mama. El punto de partida fue la Plaza 3 de Agosto de Quequén, desde donde los participantes recorrieron 6 kilómetros ida y vuelta hasta la Rosa Mística, pese a las altas temperaturas del día.",
-          "Andrea Perestiuk, secretaria de Salud municipal, resaltó que la actividad, organizada por el Servicio de Diagnóstico por Imágenes del Hospital Irurzun, fue el eje central del cierre del programa. “La comunidad respondió con una gran participación, lo que nos permite concluir un año de trabajo y comenzar a planificar las acciones para el próximo”, afirmó."
-        ],
-        "generated": "2026-12-01T01:01:02.663889+00:00"
-      },
-      "apariciones": 21,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "fc holanda jorge newbery finalistas liga senior 35",
-      "title": "FC Holanda y Jorge Newbery son los finalistas de la Liga Senior +35",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T13:42:49+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/aaa287fc-60ed-43a3-87aa-fdb182ea803b.jpg",
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "FC Holanda y Jorge Newbery son los finalistas de la Liga Senior +35",
-          "url": "https://diarionq.com.ar/fc-holanda-y-jorge-newbery-son-los-finalistas-de-la-liga-senior-35/",
-          "published_at": "2026-11-30T13:42:49+00:00",
-          "first_seen": "2026-11-30T14:00:00.839768+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/11/aaa287fc-60ed-43a3-87aa-fdb182ea803b.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Se disputaron las semifinales del Torneo Ceferino Díaz de la Liga Nacional de Clubes Senior (LNCS), que dejaron definidos a los dos equipos que irán por el título. FC Holanda y Jorge Newbery ganaron sus respectivos encuentros y protagonizarán la gran final. La Liga Senior +35 ya tiene a sus finalistas. En el marco del Torneo Ceferino Díaz, se disputaron las semifinales que determinaron que FC Holanda y Jorge Newbery definirán al campeón de la competencia.",
-          "En el primer encuentro, FC Holanda consiguió una importante victoria por 2 a 0 frente a Huracán. Los goles del conjunto ganador fueron convertidos por Andrés Trobo y Mauro Díaz, resultado que le permitió asegurar su lugar en la final. La segunda semifinal tuvo un desarrollo más ajustado y emotivo."
-        ],
-        "generated": "2026-12-01T01:01:05.856157+00:00"
-      },
-      "apariciones": 26,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "dia nacional mate origen beneficios errores comunes prepararlo",
-      "title": "Día Nacional del Mate: su origen, beneficios y los errores más comunes al prepararlo",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-11-30T13:03:28+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Día Nacional del Mate: su origen, beneficios y los errores más comunes al prepararlo",
-          "url": "https://necocheanews.com.ar/dia-nacional-del-mate-2026-30-de-noviembre-se-conmemora-al-caudillo-guarani-andres-guacurari-y-su-legado-en-la-yerba-mate/",
-          "published_at": "2026-11-30T13:03:28+00:00",
-          "first_seen": "2026-11-30T13:30:00.442198+00:00",
-          "category": "ACTUALIDAD",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El 30 de noviembre se celebra en todo el país el Día Nacional del Mate, una fecha instaurada por la Ley 27.117 para reconocer la relevancia cultural, social y productiva de esta infusión tan arraigada en la identidad argentina. Marco legal y origen de la celebración La normativa, aprobada en diciembre de 2014 y promulgada en enero de 2015, complementa la Ley 26.871 de 2013, que declaró al mate como Infusión Nacional.",
-          "Ambas leyes buscan resaltar el valor histórico del mate y su vínculo con la figura de Andrés Guacurarí, conocido como “Andresito”, nacido el 30 de noviembre de 1778. Guacurarí, hijo adoptivo y lugarteniente de José Gervasio Artigas, gobernó la Provincia Grande de Misiones entre 1815 y 1819, impulsando la producción y distribución de la yerba mate y defendiendo los intereses de las comunidades guaraníes."
-        ],
-        "generated": "2026-12-01T01:01:06.780313+00:00"
-      },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-01T01:00:01.090314+00:00",
-      "penalizacion": 0.0
+      "apariciones": 28,
+      "ultima_impresion": "2026-12-01T12:10:56.923737+00:00",
+      "penalizacion": 0.063
     }
   ]
 }
