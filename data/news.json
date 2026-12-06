@@ -1,12 +1,41 @@
 {
-  "generated_at": "2026-12-06T16:30:00.919386+00:00",
+  "generated_at": "2026-12-06T17:00:00.846636+00:00",
   "article_count": 120,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "pasara estacionamiento medido lunes martes",
+      "title": "Qué pasará con el estacionamiento medido este lunes y martes",
+      "score": 1.176,
+      "sources_count": 1,
+      "first_seen": "2026-12-06T16:45:38+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Qué pasará con el estacionamiento medido este lunes y martes",
+          "url": "https://tsnnecochea.com.ar/generales/que-pasara-con-el-estacionamiento-medido-este-lunes-y-martes-244261/",
+          "published_at": "2026-12-06T16:45:38+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
+          "category": "Estacionamiento",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | Estacionamiento | Ciudad Qué pasará con el estacionamiento medido este lunes y martes Desde Relaciones con la Comunidad del municipio informaron al respecto. Por Redacción TSN 06/12/2026 · 01:45 PM Agregar TSN Necochea en La Municipalidad de Necochea informa a la comunidad que los días lunes 7 y martes 8 de diciembre no se implementará el Sistema de Estacionamiento Medido (SEM) , con motivo de los feriados nacionales, conforme a lo dispuesto en la Ordenanza Municipal N.º 8951/16.",
+          "Durante ambas jornadas, los vecinos y visitantes podrán estacionar sus vehículos en las zonas comprendidas por el sistema sin necesidad de activar el estacionamiento medido ni abonar la tarifa correspondiente. Se recuerda que esta disposición responde a lo establecido en la normativa municipal vigente, que contempla la suspensión del cobro del estacionamiento medido durante los días feriados."
+        ],
+        "generated": "2026-12-06T17:00:32.330343+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
+    },
+    {
       "key": "milei va reelecto sociedad no quiere volver pasado",
       "title": "“Milei va a ser reelecto porque la sociedad no quiere volver al pasado”",
-      "score": 1.2,
+      "score": 1.151,
       "sources_count": 1,
       "first_seen": "2026-12-06T16:29:52+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261206-WA0014.webp",
@@ -26,190 +55,190 @@
           "TSN Necochea | ‹ VOLVER | Locales | Javier Milei | La Libertad Avanza “Milei va a ser reelecto porque la sociedad no quiere volver al pasado” Afirmó Valiente tras participar del acto en Rosario Por Redacción TSN 06/12/2026 · 01:29 PM Agregar TSN Necochea en Mariano Valiente, referente de La Libertad Avanza de Necochea participó del acto que encabezó el presidente Javier Milei en Rosario El concejal de nuestra ciudad contó que “Milei le habló a los jóvenes como siempre , recordándoles y agradeciendo que fueron ellos los que lo llevaron a la presidencia , les pidió militar con la misma convicción y firmeza que en el año 2023”.",
           "Luego aseguró que “va a ser reelecto porque la sociedad no quiere volver al pasado” y afirmó que “el año que viene vamos a ganar en primera vuelta por qué la Argentina no soportaría que regresen las mismas caras que nos llevaron a la decadencia ."
         ],
-        "generated": "2026-12-06T16:30:32.317526+00:00"
+        "generated": "2026-12-06T17:00:33.028791+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 1.0
     },
     {
-      "key": "canasta navidena aumento 21 interanual supera 115 000 fiestas 2026",
-      "title": "La canasta navideña aumentó un 21% interanual y supera los $115.000 para las fiestas de 2026",
+      "key": "medanos gigantes bosque frente mar historia parque miguel lillo hombre transformo necochea",
+      "title": "De médanos gigantes a un bosque frente al mar: la historia del Parque Miguel Lillo y el hombre que transformó Necochea",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261204182830_whatsapp-image-2026-12-04-at-18-28-18.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261206101008_captura.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "La canasta navideña aumentó un 21% interanual y supera los $115.000 para las fiestas de 2026",
-          "url": "https://necocheadigital.com/nota/120382/la-canasta-navidena-aumento-un-21-interanual-y-supera-los-115-000-para-las-fiestas-de-2026/",
+          "title": "De médanos gigantes a un bosque frente al mar: la historia del Parque Miguel Lillo y el hombre que transformó Necochea",
+          "url": "https://necocheadigital.com/nota/120384/de-medanos-gigantes-a-un-bosque-frente-al-mar-la-historia-del-parque-miguel-lillo-y-el-hombre-que-transformo-necochea/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Armar la mesa dulce y el brindis para las celebraciones de Navidad y Año Nuevo de 2026 demandará un desembolso promedio de $115.853. Esta cifra representa un incremento del 21% respecto a diciembre del año pasado, cuando la misma selección de artículos costaba $95.401. Los datos surgen del relevamiento anual elaborado por la consultora Focus Market para Naranja X sobre doce productos tradicionales.",
-          "Si bien el promedio general del combo se ubicó apenas por encima del veinte por ciento, el comportamiento en las góndolas mostró una fuerte dispersión entre rubros. De acuerdo con el informe, la mitad de los artículos evaluados registró aumentos superiores al 27%, mientras que otros lograron sostener sus valores respecto de la temporada anterior o presentaron retracciones nominales. Las bebidas espumantes encabezaron el ranking de incrementos de esta temporada navideña."
+          "Lo que hoy es uno de los espacios naturales más emblemáticos de Necochea fue, hace menos de un siglo, un extenso territorio dominado por enormes médanos que avanzaban impulsados por el viento. La arena representaba un obstáculo para el crecimiento de la ciudad y obligó a pensar una intervención que terminaría modificando para siempre el paisaje costero. La transformación comenzó en marzo de 1948, bajo la conducción del ingeniero agrónomo Edgar Alfredo Gatti, quien llegó a Necochea con apenas 24 años y asumió el desafío de desarrollar un proyecto de forestación sobre terrenos arenosos.",
+          "La tarea demandó décadas de trabajo. Durante los primeros dos años, los operarios se concentraron en acondicionar las dunas, algunas de las cuales alcanzaban los 19 metros de altura. Después comenzó una extensa etapa de plantación que se prolongó hasta 1983 y que permitió incorporar aproximadamente 2,5 millones de árboles."
         ],
-        "generated": "2026-12-06T16:30:32.958545+00:00"
+        "generated": "2026-12-06T17:00:34.115884+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
-      "key": "detuvieron necochea hombre 29 anos romper restriccion acercamiento",
-      "title": "Detuvieron en Necochea a un hombre de 29 años por romper una restricción de acercamiento",
+      "key": "celebro 145 anos necochea noche pura musica encuentro",
+      "title": "Se celebró los 145 años de Necochea en una noche a pura música y encuentro",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261204181804_whatsapp-image-2026-12-04-at-18-17-55.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261206100656_05-12-foto-festejos-145-anos-necochea2.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Detuvieron en Necochea a un hombre de 29 años por romper una restricción de acercamiento",
-          "url": "https://necocheadigital.com/nota/120380/detuvieron-en-necochea-a-un-hombre-de-29-anos-por-romper-una-restriccion-de-acercamiento/",
+          "title": "Se celebró los 145 años de Necochea en una noche a pura música y encuentro",
+          "url": "https://necocheadigital.com/nota/120383/se-celebro-los-145-anos-de-necochea-en-una-noche-a-pura-musica-y-encuentro/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Un hombre de 29 años fue aprehendido por efectivos del Comando de Patrullas luego de incumplir una prohibición de acercamiento que se encontraba vigente, en un procedimiento que se originó a partir de un llamado al servicio de emergencias 911 que alertó sobre lo que ocurría en el lugar. Al arribar al sitio indicado, el personal policial entrevistó a los involucrados y verificó las actuaciones correspondientes, constatando que sobre el sospechoso pesaba una medida cautelar de prohibición de acercamiento dispuesta por el Juzgado de Garantías N.º 2.",
-          "Ante la confirmación de que la restricción estaba activa y había sido vulnerada, los uniformados procedieron a su inmediata aprehensión en el lugar, evitando que la situación escalara y dando cumplimiento a las directivas vigentes para este tipo de intervenciones."
+          "Después de dos postergaciones por cuestiones climáticas, Necochea pudo celebrar este sábado su 145° aniversario con una convocatoria multitudinaria en la Plaza Dardo Rocha. Miles de vecinos y visitantes disfrutaron de una tarde-noche que combinó música en vivo, gastronomía, ferias y actividades para toda la familia. El buen tiempo acompañó durante toda la jornada y permitió que el espacio céntrico se fuera llenando progresivamente.",
+          "Desde las primeras horas de la tarde, los paseos gastronómicos, las ferias de emprendedores, los puestos de indumentaria y artículos y los sectores de juegos infantiles recibieron a un público que se acercó para compartir la celebración. La música tuvo un lugar central en la propuesta. Sobre el escenario principal se presentaron La Rutera, Clavija Sachera y Los Borbotones, con repertorios que recorrieron la cumbia, el folclore y el rock nacional."
         ],
-        "generated": "2026-12-06T16:30:34.071616+00:00"
+        "generated": "2026-12-06T17:00:34.777808+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
-      "key": "uca advierte deterioro condiciones sociales cuestiona medicion oficial pobreza",
-      "title": "La UCA advierte sobre el deterioro de las condiciones sociales y cuestiona la medición oficial de la pobreza",
+      "key": "documento compromete laborde firmo hacerse cargo danos frenar subasta casino",
+      "title": "El documento que compromete a Laborde: firmó hacerse cargo de los daños por frenar la subasta del Casino",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/b9651426d754222c974c7372f02c1e7293db88fc.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/bcfd805bb22bf916e22565c6938b69c89eade058.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "La UCA advierte sobre el deterioro de las condiciones sociales y cuestiona la medición oficial de la pobreza",
-          "url": "https://necocheadigital.com/nota/120373/la-uca-advierte-sobre-el-deterioro-de-las-condiciones-sociales-y-cuestiona-la-medicion-oficial-de-la-pobreza/",
+          "title": "El documento que compromete a Laborde: firmó hacerse cargo de los daños por frenar la subasta del Casino",
+          "url": "https://necocheadigital.com/nota/120376/el-documento-que-compromete-a-laborde-firmo-hacerse-cargo-de-los-danos-por-frenar-la-subasta-del-casino/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Un nuevo informe del Observatorio de la Deuda Social Argentina de la Universidad Católica Argentina (UCA) volvió a poner en discusión la evolución de la pobreza en el país y las herramientas utilizadas para medirla. Según el relevamiento correspondiente al tercer trimestre de 2026, el 43,4% de la población se encontraba en situación de pobreza, frente al 36,3% registrado en el mismo período de 2025.",
-          "El dato representa un incremento interanual de 7,1 puntos porcentuales y abrió un nuevo cruce entre el Gobierno nacional y la institución académica. La ministra de Capital Humano, Sandra Pettovello, cuestionó la medición de la UCA y sostuvo que las únicas cifras oficiales son las elaboradas por el Instituto Nacional de Estadística y Censos (Indec)."
+          "Con esas palabras, el acta que María Susana Laborde firmó el 9 de febrero de 2026 dejó constancia de quién respondería si la suspensión de la subasta del Complejo Casino de Necochea ocasionaba daños. El juzgado había concedido la medida a pedido suyo el 6 de febrero. Faltaban dos días para la fecha del remate cuando Laborde se presentó en la Secretaría del Juzgado en lo Contencioso Administrativo N.º 1 de Necochea y prestó juramento. El documento dice que Laborde “se hace responsable de los daños y perjuicios que pudiere ocasionar la medida cautelar solicitada y ordenada en las presentes actuaciones”.",
+          "Su firma dejó asentado que conocía esa posibilidad y aceptaba responder si el perjuicio se producía. En diciembre, la secretaria de Legal y Técnica municipal, Paula Faramiñán, señaló esa caución entre los fundamentos de la intimación al pago. Entre la firma del acta y el reclamo hubo una apelación."
         ],
-        "generated": "2026-12-06T16:30:34.714147+00:00"
+        "generated": "2026-12-06T17:00:35.451592+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
-      "key": "diciembre llega agenda cargada eventos expectativas turismo necochea",
-      "title": "Diciembre llega con una agenda cargada de eventos y expectativas para el turismo en Necochea",
+      "key": "fopea cuestiono difusion video milei representa ataques fisicos periodistas",
+      "title": "FOPEA cuestionó la difusión de un video de Milei que representa ataques físicos contra periodistas",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/e21ceb8e24a9073bf7d4ec27030c9b2f99afa7ab.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/f082eed8714f148f6850f5c27fcdb358ded3e9aa.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Diciembre llega con una agenda cargada de eventos y expectativas para el turismo en Necochea",
-          "url": "https://necocheadigital.com/nota/120372/diciembre-llega-con-una-agenda-cargada-de-eventos-y-expectativas-para-el-turismo-en-necochea/",
+          "title": "FOPEA cuestionó la difusión de un video de Milei que representa ataques físicos contra periodistas",
+          "url": "https://necocheadigital.com/nota/120375/fopea-cuestiono-la-difusion-de-un-video-de-milei-que-representa-ataques-fisicos-contra-periodistas/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Necochea comienza a transitar diciembre con una agenda de actividades que combina propuestas culturales, deportivas y recreativas, mientras crecen las expectativas por el inicio de la temporada de verano. Luego de un fin de semana con una importante presencia de visitantes, desde el área municipal de Turismo destacaron el movimiento generado por distintos acontecimientos y anticiparon nuevas convocatorias para las próximas semanas.",
-          "La secretaria de Turismo y Desarrollo Productivo, Silvia Jensen, realizó un balance positivo durante una entrevista en el programa Voces de la Tarde , que conduce Jorge Gómez por Radio Noticias Necochea 97.3 FM y que también se puede ver y escuchar en YouTube, ingresando a RN-Voces de Necochea . La funcionaria mencionó especialmente el concurso de pesca, que reunió a participantes de distintas localidades de la región, y el safari, que convocó visitantes de otros puntos del país."
+          "El Foro de Periodismo Argentino (FOPEA) manifestó su repudio a la difusión de un video generado con inteligencia artificial que el presidente Javier Milei compartió en su cuenta oficial de la red social X. En la producción, el mandatario aparece caracterizado como un superhéroe que golpea y ataca con un escudo a distintos periodistas argentinos. El material había sido publicado el miércoles por la cuenta de la Juventud Nacional de La Libertad Avanza para promocionar un congreso partidario en Rosario y fue replicado por Milei durante esa misma noche.",
+          "Entre los comunicadores representados en las escenas de agresión aparecen Nelson Castro, Luis Novaresio, Ernesto Tenembaum, Diego Iglesias, Manu Jove, Julia Mengolini, Jorge Rial y Pedro Rosemblat. El video finaliza con un mensaje que sostiene que los periodistas atacan al Presidente desde el comienzo de su gestión y convoca a salir a la calle para defenderlo."
         ],
-        "generated": "2026-12-06T16:30:35.360981+00:00"
+        "generated": "2026-12-06T17:00:36.093480+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
-      "key": "ricardo doumecq milieu asumio presidencia sociedad francesa necochea",
-      "title": "Ricardo Doumecq Milieu asumió la presidencia de la Sociedad Francesa de Necochea",
+      "key": "necochea recibio reconocimiento unicef politicas destinadas ninez adolescencia",
+      "title": "Necochea recibió un reconocimiento de UNICEF por sus políticas destinadas a la niñez y adolescencia",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/077acfde7963ad19b42434eb7d287fba003bd882.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/ccbaa307eb957aead374f0c59afa699d5f34f557.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Ricardo Doumecq Milieu asumió la presidencia de la Sociedad Francesa de Necochea",
-          "url": "https://necocheadigital.com/nota/120381/ricardo-doumecq-milieu-asumio-la-presidencia-de-la-sociedad-francesa-de-necochea/",
+          "title": "Necochea recibió un reconocimiento de UNICEF por sus políticas destinadas a la niñez y adolescencia",
+          "url": "https://necocheadigital.com/nota/120374/necochea-recibio-un-reconocimiento-de-unicef-por-sus-politicas-destinadas-a-la-ninez-y-adolescencia/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La Sociedad Francesa de Socorros Mutuos de Necochea renovó sus autoridades y designó a Ricardo Ernesto Doumecq Milieu como nuevo presidente de la institución, en el marco de la reorganización de su Consejo Directivo. La distribución de los cargos quedó establecida durante una reunión realizada el 5 de noviembre de 2026 en la sede de la entidad, ubicada en avenida 59 N° 2862, según consta en el Acta 1554. De esta manera, Alejandro Silva, quien se desempeñó como presidente durante dos mandatos consecutivos, continuará vinculado a la conducción institucional como primer vocal titular, acompañando esta nueva etapa de trabajo. La nueva comisión directiva quedó conformada de la siguiente manera: Presidente: Ricardo Ernesto Doumecq Milieu.",
-          "Secretario: Francisco José María Damiano Alcorta. Tesorero: Enrique Gustavo Damiano Alcorta. Vocales titulares: Alejandro Silva."
+          "La Municipalidad de Necochea recibió un reconocimiento de UNICEF Argentina por el trabajo que desarrolla en favor de la promoción y protección de los derechos de niños, niñas y adolescentes, en el marco del programa Municipios Unidos por la Niñez y la Adolescencia (MUNA). El reconocimiento fue recibido por el intendente Arturo Rojas, acompañado por la secretaria de Desarrollo Humano y Políticas Sociales, Sandra Antenucci; la directora de Atención Primaria de Salud, Carina Mazeris; y los integrantes del equipo técnico municipal de MUNA, Jessica Silin y Yamil Suárez.",
+          "La distinción pone en valor el compromiso del distrito con el desarrollo de políticas públicas orientadas a las infancias y adolescencias, a través de la planificación y el trabajo conjunto de distintas áreas del Estado municipal."
         ],
-        "generated": "2026-12-06T16:30:36.023277+00:00"
+        "generated": "2026-12-06T17:00:36.742677+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
-      "key": "abren participacion ciudadana ambiental dos concesiones turisticas parque miguel lillo grutas",
-      "title": "Abren la participación ciudadana ambiental por dos concesiones turísticas en el Parque Miguel Lillo y las Grutas",
+      "key": "carne vacuna mantiene precios crece demanda pollo cerdo",
+      "title": "La carne vacuna mantiene sus precios y crece la demanda de pollo y cerdo",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-06T16:30:00.919386+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261203170800_glamping-un-nuevo-modelo-que-se-impone-en-el-mundo.jpg",
+      "first_seen": "2026-12-06T17:00:00.846636+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/1f9bf81db2f152b0e97ecbc97587014b1908f8d3.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Abren la participación ciudadana ambiental por dos concesiones turísticas en el Parque Miguel Lillo y las Grutas",
-          "url": "https://necocheadigital.com/nota/120370/abren-la-participacion-ciudadana-ambiental-por-dos-concesiones-turisticas-en-el-parque-miguel-lillo-y-las-grutas/",
+          "title": "La carne vacuna mantiene sus precios y crece la demanda de pollo y cerdo",
+          "url": "https://necocheadigital.com/nota/120371/la-carne-vacuna-mantiene-sus-precios-y-crece-la-demanda-de-pollo-y-cerdo/",
           "published_at": null,
-          "first_seen": "2026-12-06T16:30:00.919386+00:00",
+          "first_seen": "2026-12-06T17:00:00.846636+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La Municipalidad habilitó dos instancias de participación ciudadana ambiental vinculadas con futuras concesiones turísticas en el Parque Miguel Lillo y en el sector de campings, camino a Las Grutas. A través de este mecanismo, vecinos e instituciones interesadas podrán acceder a los estudios técnicos de ambos emprendimientos y elevar observaciones —de carácter no vinculante— de manera previa a la emisión de las respectivas declaraciones de impacto ambiental.",
-          "Las convocatorias quedaron formalizadas mediante los decretos municipales 3716/26 y 3717/26, y estarán bajo la sustanciación técnica de la Dirección General de Gestión Ambiental, organismo encargado de analizar los planteos y elaborar los informes finales. Los dos proyectos en evaluación Las iniciativas sometidas a consulta pública comprenden intervenciones en dos sectores estratégicos del frente parque-costero."
+          "En un escenario económico que obliga a las familias a ajustar sus gastos, el consumo de carne muestra cambios en las preferencias de los compradores. La carne vacuna mantiene sus precios desde hace aproximadamente seis meses y, según algunos comerciantes del sector, incluso experimentó una reducción cercana al 10%. Al mismo tiempo, el pollo y el cerdo ganan espacio en las compras cotidianas. Así lo explicó Gabriel Vallejos, titular de la carnicería Al Corte, durante una entrevista en el programa Voces de la Tarde , que conduce Jorge Gómez por Radio Noticias Necochea 97.3 FM.",
+          "El ciclo también puede verse y escucharse a través de YouTube, ingresando al canal RN-Voces de Necochea . “Hace mucho tiempo que no aumenta. De hecho, ha bajado”, afirmó el comerciante al describir el comportamiento de los precios de la carne vacuna."
         ],
-        "generated": "2026-12-06T16:30:36.685062+00:00"
+        "generated": "2026-12-06T17:00:37.401714+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00"
     },
     {
       "key": "hombre increpo manifestantes marcha orgullo mar plata genero repudio redes",
       "title": "Un hombre increpó a manifestantes en la Marcha del Orgullo de Mar del Plata y generó repudio en las redes",
-      "score": 0.973,
+      "score": 0.933,
       "sources_count": 1,
       "first_seen": "2026-12-06T16:10:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/d66c398d18e19137655c1a5482059a15ae6f7217.jpg",
@@ -228,16 +257,16 @@
         "paragraphs": [
           "Diversidad y derechos humanos Un hombre increpó a manifestantes en la Marcha del Orgullo de Mar del Plata y generó repudio en las redes"
         ],
-        "generated": "2026-12-06T16:30:39.241625+00:00"
+        "generated": "2026-12-06T17:00:40.220524+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "buscan uma peluzzo adolescente 15 anos desaparecida mar plata",
       "title": "Buscan a Uma Peluzzo, una adolescente de 15 años desaparecida en Mar del Plata",
-      "score": 0.962,
+      "score": 0.923,
       "sources_count": 1,
       "first_seen": "2026-12-06T16:02:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/5ef9984eea14448ecf15cd55c4e08147c73e1d67.jpg",
@@ -256,16 +285,16 @@
         "paragraphs": [
           "Liga Profesional de Fútbol Domingo de semifinales del Torneo Clausura: a qué hora juegan River, Independiente, Rosario Central y Boca"
         ],
-        "generated": "2026-12-06T16:30:40.340980+00:00"
+        "generated": "2026-12-06T17:00:40.875631+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "artistas felices tocar fiesta ciudad necochea siempre pone algun condimento especial",
       "title": "Artistas felices por tocar en la fiesta de la ciudad: “Necochea siempre pone algún condimento especial”",
-      "score": 0.169,
+      "score": 0.089,
       "sources_count": 1,
       "first_seen": "2026-12-06T14:30:10+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/05-12-FOTO-La-Rutera.webp",
@@ -285,16 +314,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | aniversario | 145° Aniversario Artistas felices por tocar en la fiesta de la ciudad: “Necochea siempre pone algún condimento especial” Entre las múltiples propuestas para festejar el aniversario de la ciudad, la parte musical no puede faltar y los protagonistas de La Rutera y Clavija Sachera dejaron sus sensaciones. Por Redacción TSN 06/12/2026 · 11:30 AM Agregar TSN Necochea en La primera jornada de festejos por el 145° aniversario de Necochea también tuvo como protagonistas a los artistas que pasaron por el escenario principal , quienes disfrutaron del encuentro con el público y destacaron el acompañamiento de la gente y la organización de este tipo de celebraciones.",
           "Uno de ellos fue Damián Almirón, cantante de La Rutera , quien expresó su agradecimiento: “Siempre agradecer al municipio de Necochea y a todo el público que siempre banca ."
         ],
-        "generated": "2026-12-06T16:30:37.513741+00:00"
+        "generated": "2026-12-06T17:00:38.509218+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.092
     },
     {
       "key": "provincia municipio redoblamos esfuerzos destaco rojas agradecer kicillof",
       "title": "“La Provincia y el Municipio redoblamos los esfuerzos”, destacó Rojas al agradecer a Kicillof",
-      "score": 0.165,
+      "score": 0.087,
       "sources_count": 1,
       "first_seen": "2026-12-06T14:11:36+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/04-12-FOTO-Rojas-Conectar-Igualdad-Bonerense-1.webp",
@@ -314,16 +343,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Computadoras | Acto “La Provincia y el Municipio redoblamos los esfuerzos”, destacó Rojas al agradecer a Kicillof Por la entrega de 45 computadoras en el marco del programa Conectar Igualdad Bonaerense Por Redacción TSN 06/12/2026 · 11:11 AM Agregar TSN Necochea en En el marco de la entrega de 45 netbooks del programa Conectar Igualdad Bonaerense, el intendente Arturo Rojas agradeció el compromiso del Gobierno provincial y destacó el alcance de la iniciativa más allá de la entrega de dispositivos tecnológicos.",
           "«Quiero resaltar el compromiso del gobernador Axel Kicillof porque esto es algo más que la entrega de una netbook, significa la posibilidad de conectarse, estudiar y poder investigar, en una etapa clave que es la finalización de la secundaria."
         ],
-        "generated": "2026-12-06T16:30:38.591640+00:00"
+        "generated": "2026-12-06T17:00:39.559225+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.092
     },
     {
       "key": "mujer perdio control vehiculo choco planta calle 72",
       "title": "Una mujer perdió el control de su vehículo y chocó contra una planta en calle 72",
-      "score": 0.025,
+      "score": 0.013,
       "sources_count": 1,
       "first_seen": "2026-12-06T13:12:00+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261206-WA0009-scaled.webp",
@@ -343,16 +372,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | accidente | Siniestro vial Una mujer perdió el control de su vehículo y chocó contra una planta en calle 72 Ocurrió entre 69 y 71. Fue atendida en el sitio por equipos de emergencia que trabajaron junto a Tránsito y la Policía. Por Redacción TSN 06/12/2026 · 10:12 AM Agregar TSN Necochea en Un accidente de tránsito se registró durante la mañana de este domingo en Necochea, cuando una conductora perdió el control de su vehículo y terminó colisionando contra una planta en la vía pública.",
           "​El siniestro ocurrió sobre calle 72, entre 69 y 71 . Por causas que se investigan, el automóvil se desvió de su trayectoria e impactó de lleno contra el arbolado de la cuadra. ​Tras el choque, la mujer fue asistida en el lugar por personal de Defensa Civil , quienes le brindaron las primeras atenciones de contención y auxilio."
         ],
-        "generated": "2026-12-06T16:30:41.045760+00:00"
+        "generated": "2026-12-06T17:00:41.576959+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "dia barco pasajeros llego primera vez aguas quequen",
       "title": "El día que un barco de pasajeros llegó por primera vez a las aguas de Quequén",
-      "score": 0.025,
+      "score": 0.013,
       "sources_count": 1,
       "first_seen": "2026-12-06T13:03:45+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/11/FOTO-buque-Maria-Victoria.webp",
@@ -372,45 +401,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | Efemérides locales El día que un barco de pasajeros llegó por primera vez a las aguas de Quequén Conocé la historia del Astrida hace 94 años. Por Redacción TSN 06/12/2026 · 10:03 AM FOTO Ilustrativa Agregar TSN Necochea en El 6 de diciembre de 1932, el buque “Astrida” , de bandera belga, atracó en Puerto Quequén procedente de Bahía Blanca y quedó registrado en la historia portuaria como la primera embarcación de pasajeros en ingresar a sus aguas.",
           "La historia de Puerto Quequén está atravesada por la llegada y partida de embarcaciones de distintos orígenes, tamaños y propósitos. Algunas dejaron su huella por sus características, otras por las circunstancias de su navegación y también están aquellas que protagonizaron acontecimientos que, con el paso del tiempo, merecen ser recuperados."
         ],
-        "generated": "2026-12-06T16:30:41.741419+00:00"
+        "generated": "2026-12-06T17:00:42.257836+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "chocaron dos motos 26 63 persona derivada hospital",
-      "title": "Chocaron dos motos en 26 y 63 y una persona fue derivada al hospital",
-      "score": 0.023,
-      "sources_count": 1,
-      "first_seen": "2026-12-06T11:56:27+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261206-WA0007.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Chocaron dos motos en 26 y 63 y una persona fue derivada al hospital",
-          "url": "https://tsnnecochea.com.ar/generales/chocaron-dos-motos-en-26-y-63-y-una-persona-fue-derivada-al-hospital-244248/",
-          "published_at": "2026-12-06T11:56:27+00:00",
-          "first_seen": "2026-12-06T13:19:01.071188+00:00",
-          "category": "accidente",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261206-WA0007.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | accidente | Accidente Chocaron dos motos en 26 y 63 y una persona fue derivada al hospital Ocurrió en la esquina de 26 y 63. En el operativo de asistencia trabajaron áreas de Tránsito, Defensa Civil y el servicio de emergencias. Por Redacción TSN 06/12/2026 · 08:56 AM Agregar TSN Necochea en Un accidente de tránsito entre dos motocicletas se registró durante la madrugada de este domingo en la intersección de calles 26 y 63 .",
-          "​Como consecuencia del impacto, una de las personas involucradas fue trasladada al Hospital Municipal para recibir atención médica. ​Por otra parte, una de las motocicletas había sido retirada del lugar por un familiar de la persona accidentada debido a la falta de documentación . Sin embargo, posteriormente fue recuperada por personal policial de civil ."
-        ],
-        "generated": "2026-12-06T16:30:42.425242+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "river boca buscan llegar final clausura horarios probables formaciones",
       "title": "River y Boca buscan llegar a la final del Clausura: horarios y probables formaciones",
-      "score": 0.02,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T12:19:46+00:00",
       "image": null,
@@ -430,16 +430,16 @@
           "River recibirá a Independiente a las 19 hs en el Monumental y Boca visitará a Rosario Central a las 22 hs en el Gigante de Arroyito; ambos encuentros se emitirán en vivo por ESPN Premium y TNT Sports. Las semifinales del Torneo Clausura 2026 se jugarán este domingo 6 de diciembre y definirán a los dos finalistas del fútbol argentino. Cada cruce será a partido único; en caso de empate se disputará tiempo suplementario y, de persistir la igualdad, la definición será por penales.",
           "River y Rosario Central tienen la ventaja de la localía por haber obtenido mejor posición en la fase de zonas. River – Independiente River llegó a la instancia tras vencer 1‑0 a Instituto con gol de Gonzalo Montiel. Independiente eliminó a Vélez en penales después de empatar 1‑1 en los 120 minutos."
         ],
-        "generated": "2026-12-06T16:30:43.543618+00:00"
+        "generated": "2026-12-06T17:00:43.393571+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "domingo semifinales torneo clausura hora juegan river independiente rosario central boca",
       "title": "Domingo de semifinales del Torneo Clausura: a qué hora juegan River, Independiente, Rosario Central y Boca",
-      "score": 0.02,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T12:18:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/414d2318900f84b4e11bd079b9807aee5ddc6a49.jpg",
@@ -458,16 +458,16 @@
         "paragraphs": [
           "Liga Profesional de Fútbol Domingo de semifinales del Torneo Clausura: a qué hora juegan River, Independiente, Rosario Central y Boca"
         ],
-        "generated": "2026-12-06T16:30:44.186490+00:00"
+        "generated": "2026-12-06T17:00:44.047024+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "gobierno propone crear mercado compra venta cupones tarjetas credito",
       "title": "El Gobierno propone crear un mercado de compra y venta de cupones de tarjetas de crédito",
-      "score": 0.019,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T12:14:16+00:00",
       "image": null,
@@ -487,16 +487,16 @@
           "El Ejecutivo envió al Congreso un proyecto de Ley de Competitividad Financiera que crea un título electrónico para negociar los derechos de cobro de las ventas con tarjeta, con el objetivo de acelerar la disponibilidad de fondos y bajar costos de financiamiento. El Gobierno nacional, con la firma del presidente Javier Milei, presentó al Congreso una iniciativa que permitiría a los comercios vender en el mercado de capitales los derechos de cobro derivados de las operaciones con tarjetas de crédito.",
           "La propuesta contempla la creación de un título valor electrónico que representaría el crédito generado por cada venta autorizada y que podría negociarse en los mercados regulados por la Comisión Nacional de Valores (CNV) o a través de sistemas informáticos autorizados por el Banco Central (BCRA). Actualmente, los establecimientos deben esperar entre ocho y dieciocho días para que los fondos de las ventas con tarjeta estén disponibles."
         ],
-        "generated": "2026-12-06T16:30:45.406448+00:00"
+        "generated": "2026-12-06T17:00:45.175949+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "barra musica entretenimiento san cayetano prepara nuevo espacio nocturno balneario",
       "title": "Barra, música y entretenimiento: San Cayetano prepara un nuevo espacio nocturno en su balneario",
-      "score": 0.019,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T12:01:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261206090314_whatsapp-image-2026-12-04-at-12-53-04-pm-1-1024x576.jpg",
@@ -515,16 +515,16 @@
         "paragraphs": [
           "Obras y temporada de verano Barra, música y entretenimiento: San Cayetano prepara un nuevo espacio nocturno en su balneario"
         ],
-        "generated": "2026-12-06T16:30:46.107805+00:00"
+        "generated": "2026-12-06T17:00:46.276309+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "multitud acompano inicio festejos 145 anos necochea",
       "title": "Una multitud acompañó el inicio de los festejos por los 145 años de Necochea",
-      "score": 0.019,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T11:54:34+00:00",
       "image": null,
@@ -544,16 +544,16 @@
           "Tras dos postergaciones por el clima, miles de vecinos y turistas disfrutaron de música, gastronomía y actividades familiares en la plaza central. La fiesta continuará el domingo a partir de las 18 hs. Necochea celebró este sábado su primera gran jornada de festejos por los 145 años de la ciudad, con la Plaza Dardo Rocha como escenario principal.",
           "La cita, que había sido pospuesta en dos oportunidades desde octubre por razones climáticas, reunió a un público numeroso que bailó y cantó al ritmo de varios artistas. Desde la tarde, los diferentes espacios se fueron llenando: los paseos gastronómicos, las ferias de emprendedores y de indumentaria, y las áreas de juegos para los más pequeños atrajeron a un flujo constante de visitantes. Muchos aprovecharon el buen tiempo para pasar la mañana en la playa y, al caer la tarde, se dirigieron a la plaza, que se fue colmando progresivamente."
         ],
-        "generated": "2026-12-06T16:30:47.220083+00:00"
+        "generated": "2026-12-06T17:00:47.485493+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "plaza colmada musica baile necochea finalmente celebro aniversario fiesta continua domingo",
       "title": "Una plaza colmada, música y baile: Necochea finalmente celebró su aniversario y la fiesta continúa este domingo",
-      "score": 0.019,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-06T11:52:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/9ab12f03ffbaa0577664a09d22137426f846deaf.jpg",
@@ -572,16 +572,16 @@
         "paragraphs": [
           "145° aniversario de Necochea Una plaza colmada, música y baile: Necochea finalmente celebró su aniversario y la fiesta continúa este domingo"
         ],
-        "generated": "2026-12-06T16:30:47.887899+00:00"
+        "generated": "2026-12-06T17:00:48.139304+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "milei agito campana reeleccion rosario cierre congreso nacional juventud libertaria",
       "title": "Milei agitó la campaña por su reelección en Rosario, en el cierre del Congreso Nacional de la Juventud libertaria",
-      "score": 0.017,
+      "score": 0.009,
       "sources_count": 1,
       "first_seen": "2026-12-06T10:39:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/b2db9d40469f93e7a352f0ae264c5e0b0d278142.jpg",
@@ -600,11 +600,11 @@
         "paragraphs": [
           "La Libertad Avanza rumbo a 2027 Milei agitó la campaña por su reelección en Rosario, en el cierre del Congreso Nacional de la Juventud libertaria"
         ],
-        "generated": "2026-12-06T16:30:49.872375+00:00"
+        "generated": "2026-12-06T17:00:50.149260+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "comenzaron festejos 145 aniversario necochea",
@@ -638,10 +638,10 @@
           "La ciudad Añadir como fuente en Comenzaron los festejos por el 145° aniversario de Necochea En la plaza Dardo Rocha, con espectáculos, actividades recreativas, folclore, emprendedores y propuestas gastronómicas 5 de diciembre de 2026 | 19:04 En la Plaza Dardo Rocha. Comenzaron los festejos por el 145 aniversario de la ciudad Ads Con el acompañamiento del sol y las altas temperaturas, se desarrolló este sábado la primera jornada de los festejos por el 145° aniversario de Necochea , que tienen como escenario la plaza Dardo Rocha.",
           "Luego de las postergaciones por cuestiones climáticas, las actividades continuarán este domingo, con propuestas gratuitas para toda la familia. Ads Los festejos continuarán durante la tarde noche del sábado y el domingo Durante el sábado, el espacio público se organizó en distintas plazas temáticas , con actividades culturales, deportivas, recreativas y vinculadas al turismo y al desarrollo local."
         ],
-        "generated": "2026-12-06T16:30:49.174087+00:00"
+        "generated": "2026-12-06T17:00:49.446603+00:00"
       },
-      "apariciones": 25,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 26,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -667,10 +667,10 @@
           "La ciudad Añadir como fuente en Laborde recibe el reclamo, Rivero pide la escupidera y Quequén pone Por Pedro Caracol 6 de diciembre de 2026 | 02:09 Ads Cuando llegué a la Shell de 79 y 6, mi amigo ya estaba en la mesa de siempre. Apenas me senté, nos trajeron los dos cafés. Para mí, el mejor café se toma ahí. Y lo de ayer en la playa fue espectacular.",
           "Fui con idea de quedarme un rato y terminé levantando la reposera a las siete. —Las primeras dos fui a ver cómo estaba. La tercera ya me daba vergüenza volver seco."
         ],
-        "generated": "2026-12-06T16:30:50.346967+00:00"
+        "generated": "2026-12-06T17:00:50.630105+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -696,10 +696,10 @@
           "30 años Añadir como fuente en Viernes 6 de diciembre de 1996 6 de diciembre de 2026 | 02:05 Ads El radicalismo iba a crear un proyecto radical para explotar el servicio de agua y cloacas Calificaban de \"responsabilidad única e indelegable\" del municipio el manejo del recurso del agua potable. Ads El bloque de concejales de la Unión Cívica Radical de Necochea presentaría un proyecto de ordenanza por el cual se creaba \"el programa de Obras Sanitarias\", tendiente a lograr una conversión general en la prestación del servicio.",
           "La iniciativa sería puesta a consideración del Concejo Deliberante en los días siguientes y definía el recurso de agua potable dentro del distrito de Necochea como de \"responsabilidad única e indelegable\" de la Municipalidad."
         ],
-        "generated": "2026-12-06T16:30:50.822128+00:00"
+        "generated": "2026-12-06T17:00:51.112300+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -734,10 +734,10 @@
           "Clasificados Añadir como fuente en Domingo 6 de diciembre de 2026 6 de diciembre de 2026 | 02:04 Ads Ads Ads Ads Temas diario AUTOR Ecos Diarios Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads Fúnebres Añadir como fuente en Domingo 6 de diciembre de 2026 6 de diciembre de 2026 | 02:03 Ads SEPELIOS Ads ALEMANI Rosario Gregoria Q.E.P.D. Falleció en Necochea a los 95 años.",
           "Su hija Nora Estela Arcomano Sus nietos Emanuel, Luciano ,María Eugenia Vallota, y sus bisnietos Isabella, Faustino y Justina, participan de su fallecimiento elevando una oración al cielo para su eterno descanso CORINO, Carlos A. Falleció el 5 de diciembre de 2026 a los 78 años. Con profundo amor te despedimos tu esposa Cristina Urrestarazu, tus hijos Alejandro, Emiliano y Maricel, tu hijo político Maxi, tu hermana Blanca, tus nietos Selene, Leandro, Zoe, Franco y demás familiares y amigos."
         ],
-        "generated": "2026-12-06T16:30:51.788942+00:00"
+        "generated": "2026-12-06T17:00:52.085117+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -763,10 +763,10 @@
           "Comentarios Añadir como fuente en Disciplina Maximiliano Caloni - Redacción 6 de diciembre de 2026 | 01:48 Ads La historia del Complejo Casino parece no terminar nunca. Cuando la subasta finalmente se concretó, después de meses de controversias políticas y judiciales, podía suponerse que comenzaba otra etapa: la de definir el futuro del edificio, conocer los alcances del proyecto privado y discutir qué hacer con uno de los espacios más emblemáticos de la ciudad. Sin embargo, el expediente todavía tenía una cuenta pendiente.",
           "Y ahora el Departamento Ejecutivo decidió pasarla a nombre de María Susana Laborde . Ads La intimación municipal para que la vecina pague más de 208 millones de pesos y otros 61.546 dólares por los perjuicios que, según el cálculo oficial, provocó la suspensión judicial de la subasta abre un capítulo inesperado."
         ],
-        "generated": "2026-12-06T16:30:52.270059+00:00"
+        "generated": "2026-12-06T17:00:52.571507+00:00"
       },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 17,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -792,10 +792,10 @@
           "Deportes locales Añadir como fuente en Fran Maier y Nacho Archieri ya están en cuartos de final del torneo de Eximia Padel Le ganaron 6-2 y 6-3 a De Reatti y Pato y terminaron primeros e invictos en la Zona A. Hoy, Brian Codagnone y Lucas Miraglia juegan con Cortese y Mayerna por el primer puesto de la Zona B. 6 de diciembre de 2026 | 00:46 Nacho Archieri y Fran Maier Ads Fran Maier y el loberense Nacho Archieri ya están en los cuartos de final del torneo de Primera Libre que se juega en Padel Drive.",
           "Anoche le ganaron 6-2 y 6-3 a Maximiliano De Reatti y Tirso Pato y terminaron la Zona A con dos victorias y sin sets en contra. El viernes habían vencido 6-0 y 6-1 a Thiago Darretta y Jeremías Lacarra. Ads Hoy, a las 12.45, Brian Codagnone y Lucas Miraglia buscan el primer puesto de la Zona B contra Luca Cortese y Thiago Mayerna, otra pareja que llega invicta."
         ],
-        "generated": "2026-12-06T16:30:52.784808+00:00"
+        "generated": "2026-12-06T17:00:53.085415+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -821,10 +821,10 @@
           "El complejo Toledo es sede de una importante competencia que reúne a 15 parejas y destacados exponentes del pádel nacional e internacional. Daniel Dupuy y Exequiel “Pitú” Prado, integrantes de la organización, visitaron los estudios de Nec Radio y brindaron detalles del certamen, que se extenderá hasta el lunes con semifinales y finales. Necochea vuelve a tener un torneo de pádel de primer nivel.",
           "El complejo Toledo, ubicado en la zona de calles 58 y 75, es escenario de una competencia de primera categoría que reúne a 15 parejas y cuenta con la participación de destacados jugadores que habitualmente compiten en circuitos nacionales e internacionales. El certamen, que se desarrolla durante este fin de semana largo, representa una de las propuestas deportivas más importantes del año para la disciplina en la ciudad, teniendo en cuenta que no es habitual contar con jugadores de este nivel compitiendo en Necochea."
         ],
-        "generated": "2026-12-06T16:30:54.855570+00:00"
+        "generated": "2026-12-06T17:00:55.145661+00:00"
       },
-      "apariciones": 25,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 26,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -850,10 +850,10 @@
           "El Círculo de Periodistas Deportivos de Necochea confirmó nuevas distinciones que se entregarán el sábado 12 de diciembre, desde las 11, en el Teatro Municipal “Luis Sandrini”, en el marco de la Fiesta del Deporte “Juan Alberto Poteca”. Continúan los preparativos para la 27ª Fiesta del Deporte “Juan Alberto Poteca”, organizada por el Círculo de Periodistas Deportivos de Necochea, que tendrá su primera ceremonia correspondiente al año 2026 el próximo sábado 12 de diciembre.",
           "En esta oportunidad, desde la organización dieron a conocer nuevas incorporaciones al listado de Menciones Especiales y Reconocimientos que se entregarán durante el acto previsto para las 11 horas en el Teatro Municipal “Luis Sandrini”."
         ],
-        "generated": "2026-12-06T16:30:57.081316+00:00"
+        "generated": "2026-12-06T17:00:57.347976+00:00"
       },
-      "apariciones": 25,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 26,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     },
     {
@@ -879,10 +879,10 @@
           "Una investigación por lesiones graves y abuso de arma de fuego derivó en un allanamiento realizado por personal de la DDI Necochea, donde fueron secuestrados motovehículos, municiones, teléfonos celulares, cocaína y otros elementos de interés para la causa. El hecho que dio origen a la investigación ocurrió en inmediaciones de las calles 90 bis y 69, donde un hombre resultó herido por disparos de arma de fuego. Según se estableció durante las primeras actuaciones, un sujeto se presentó en el domicilio de la víctima y, tras preguntarle por su apodo, efectuó varios disparos.",
           "Luego del ataque, escapó junto a otro hombre a bordo de una motocicleta. Como consecuencia de los disparos, la víctima sufrió heridas en la zona del tórax y el abdomen. Un llamado al sistema de emergencias 911 alertó posteriormente sobre las detonaciones y dio inicio a la intervención policial."
         ],
-        "generated": "2026-12-06T16:30:58.824442+00:00"
+        "generated": "2026-12-06T17:00:59.621964+00:00"
       },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-06T16:30:00.919386+00:00",
+      "apariciones": 28,
+      "ultima_impresion": "2026-12-06T17:00:00.846636+00:00",
       "penalizacion": 0.0
     }
   ]
