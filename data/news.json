@@ -1,186 +1,608 @@
 {
-  "generated_at": "2026-12-08T16:30:02.398210+00:00",
+  "generated_at": "2026-12-09T00:56:56.456621+00:00",
   "article_count": 120,
   "fetch_errors": [],
   "stories": [
     {
-      "key": "acoplado desprendio camion provoco grave choque ruta 226 hay 20 heridos",
-      "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261208122927_choque-balcarce.jpg",
+      "key": "pino gran porte cayo salon circulo recreativo jubilados parque miguel lillo",
+      "title": "Un pino de gran porte cayó sobre el salón del Círculo Recreativo de Jubilados",
+      "score": 2.217,
+      "sources_count": 2,
+      "first_seen": "2026-12-08T21:49:46+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/581228fb05f4516466ade751d940a52f8afc2b88.webp",
       "articles": [
         {
+          "portal": "TSN Necochea",
+          "title": "Un pino de gran porte cayó sobre el salón del Círculo Recreativo de Jubilados",
+          "url": "https://tsnnecochea.com.ar/locales/un-pino-de-gran-porte-cayo-sobre-el-salon-del-circulo-recreativo-de-jubilados-244515/",
+          "published_at": "2026-12-08T21:49:46+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "centro recreativo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/581228fb05f4516466ade751d940a52f8afc2b88.webp"
+        },
+        {
           "portal": "Necochea Digital",
-          "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
-          "url": "https://necocheadigital.com/nota/120399/un-acoplado-se-desprendio-de-un-camion-y-provoco-un-grave-choque-en-la-ruta-226-hay-20-heridos/",
+          "title": "Un pino de gran porte cayó sobre el salón del Círculo Recreativo de Jubilados del Parque Miguel Lillo",
+          "url": "https://necocheadigital.com/nota/120402/un-pino-de-gran-porte-cayo-sobre-el-salon-del-circulo-recreativo-de-jubilados-del-parque-miguel-lillo/",
           "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Un grave accidente de tránsito se registró durante la noche del lunes sobre la ruta nacional 226, en cercanías de Balcarce, cuando un acoplado se desprendió de un camión y terminó impactando contra una combi que circulaba en sentido contrario. El siniestro dejó un saldo de 20 personas heridas. El hecho ocurrió a la altura del kilómetro 104, en inmediaciones de la Estancia La Morocha. Según la información difundida por medios de la zona, el camión se desplazaba en dirección a Balcarce cuando, por motivos que se investigan, perdió el acoplado.",
-          "El vehículo terminó chocando contra una combi que viajaba hacia 25 de Mayo y cuyos ocupantes serían oriundos de esa localidad. La magnitud del impacto motivó un importante despliegue de emergencia. En el lugar trabajaron cinco dotaciones de Bomberos Voluntarios, efectivos policiales, personal de Tránsito y equipos de asistencia médica."
+          "TSN Necochea | ‹ VOLVER | Locales | centro recreativo | En el Parque Miguel Lillo Un pino de gran porte cayó sobre el salón del Círculo Recreativo de Jubilados El incidente ocurrió durante la tarde de este martes feriado. Si bien el desplome provocó importantes roturas en la mampostería y el cielorraso del edificio, no se registraron personas heridas. Personal de Guardaparques trabaja en el lugar.",
+          "Por Redacción TSN 08/12/2026 · 06:49 PM Agregar TSN Necochea en Un pino de grandes dimensiones se desplomó durante la tarde de este martes feriado sobre las instalaciones del Círculo Recreativo de Jubilados , ubicado en el sector del Parque Miguel Lillo de Necochea, generando serios daños edilicios. De acuerdo con los primeros reportes del lugar, el ejemplar cayó pesadamente directamente sobre la estructura del salón principal, provocando importantes roturas en la mampostería y el cielorraso del inmueble."
         ],
-        "generated": "2026-12-08T16:30:35.489707+00:00"
+        "generated": "2026-12-09T00:57:30.350790+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "remis trasladaba menor hospital choco frente vivienda avenida 59 98",
-      "title": "Un remís que trasladaba a una menor al hospital chocó contra el frente de una vivienda en avenida 59 y 98",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207224552_img-4439.jpg",
+      "key": "rige doble alerta amarilla tormentas fuertes necochea quequen",
+      "title": "Rige doble alerta amarilla por tormentas fuertes para Necochea y Quequén",
+      "score": 1.796,
+      "sources_count": 2,
+      "first_seen": "2026-12-08T19:50:00+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/02/Captura-de-pantalla-2025-02-20-100207.jpg",
       "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "Un remís que trasladaba a una menor al hospital chocó contra el frente de una vivienda en avenida 59 y 98",
-          "url": "https://necocheadigital.com/nota/120397/un-remis-que-trasladaba-a-una-menor-al-hospital-choco-contra-el-frente-de-una-vivienda-en-avenida-59-y-98/",
-          "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
+          "portal": "TSN Necochea",
+          "title": "Rige doble alerta amarilla por tormentas fuertes para Necochea y Quequén",
+          "url": "https://tsnnecochea.com.ar/locales/rige-doble-alerta-amarilla-por-tormentas-fuertes-para-necochea-y-quequen-244507/",
+          "published_at": "2026-12-08T20:30:01+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "Alerta amarilla",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/02/Captura-de-pantalla-2025-02-20-100207.jpg"
+        },
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Nueva alerta por tormentas en Necochea y Quequén: cuándo podrían ser fuertes",
+          "url": "https://nden.com.ar/nota/38954/nueva-alerta-por-tormentas-en-necochea-y-quequen-cuando-podrian-ser-fuertes",
+          "published_at": "2026-12-08T19:50:00+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
           "category": null,
-          "image": null
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208165047_20260730164739-20250307112020-alerta-necochea.png"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Según las primeras informaciones, el vehículo trasladaba de urgencia a una nena hacia el Hospital Municipal. Por motivos que se intentan establecer, al intentar doblar en la mencionada esquina, el conductor perdió el control del rodado y chocó contra el paredón de una propiedad. Como consecuencia del impacto, efectivos policiales trasladaron a la menor al centro de salud, mientras que el conductor recibió asistencia en el lugar y posteriormente fue derivado en una ambulancia.",
-          "En el operativo intervinieron efectivos policiales, personal de Bomberos y agentes de Tránsito, quienes trabajaron en el lugar para asistir a los involucrados y ordenar la circulación. Por el momento, no trascendieron detalles sobre el estado de salud de los trasladados."
+          "TSN Necochea | ‹ VOLVER | Locales | Alerta amarilla | El tiempo Rige doble alerta amarilla por tormentas fuertes para Necochea y Quequén El Servicio Meteorológico Nacional advirtió por la llegada de lluvias y tormentas durante la tarde y noche de este martes, acumulando mayor intensidad durante el miércoles. Por Redacción TSN 08/12/2026 · 05:30 PM Tormenta en la playa de Necochea Agregar TSN Necochea en El Servicio Meteorológico Nacional (SMN) renovó los avisos de alerta amarilla para la Costa de Necochea, Lobería, San Cayetano y Tres Arroyos ante el avance de un sistema de inestabilidad que afectará a la región durante las próximas 48 horas .",
+          "Tromenta en Necochea ​ Tarde y noche inestable este martes ​Para el transcurso de la tarde y la noche de este martes , el organismo oficial emitió el primer alerta amarillo ."
         ],
-        "generated": "2026-12-08T16:30:36.552231+00:00"
+        "generated": "2026-12-09T00:57:33.136808+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "temporal provoco destrozos distintos sectores obligo retirar gran arbol villa deportista",
-      "title": "El temporal provocó destrozos en distintos sectores y obligó a retirar un gran árbol en Villa del Deportista",
-      "score": 1.1,
+      "key": "javier milei redoblo criticas nelson castro opiniones malvinas",
+      "title": "Javier Milei redobló sus críticas contra Nelson Castro por sus opiniones sobre Malvinas",
+      "score": 1.188,
       "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207100415_whatsapp-image-2026-12-07-at-9-31-15-am.jpg",
+      "first_seen": "2026-12-08T23:51:56+00:00",
+      "image": "https://cdnartic.ar/DATO1-KpAfo0yACpRmaMpXVUwow=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/nelson_castro.jpeg",
       "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "El temporal provocó destrozos en distintos sectores y obligó a retirar un gran árbol en Villa del Deportista",
-          "url": "https://necocheadigital.com/nota/120387/el-temporal-provoco-destrozos-en-distintos-sectores-y-obligo-a-retirar-un-gran-arbol-en-villa-del-deportista/",
-          "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
-          "category": null,
-          "image": null
+          "portal": "Ecos Diarios",
+          "title": "Javier Milei redobló sus críticas contra Nelson Castro por sus opiniones sobre Malvinas",
+          "url": "https://elecos.com.ar/javier-milei-redoblo-sus-criticas-contra-nelson-castro-por-sus-opiniones-sobre-malvinas",
+          "published_at": "2026-12-08T23:51:56+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "nacionales",
+          "image": "https://cdnartic.ar/DATO1-KpAfo0yACpRmaMpXVUwow=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/nelson_castro.jpeg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "El fuerte temporal que azotó a Necochea durante la tarde provocó distintos inconvenientes en varios puntos de la ciudad. Entre los daños registrados se mencionaron voladuras de techos, desprendimientos de mampostería y caída de árboles y ramas, como consecuencia de la intensidad del viento. Uno de los sectores donde fue necesaria una intervención fue Villa del Deportista, una zona caracterizada por su abundante vegetación y la presencia de árboles añejos. Allí, un ciprés de gran porte cayó sobre la calzada y obstruyó por completo la circulación.",
-          "Ante esta situación, personal de Guardaparques trabajó en el lugar con herramientas de gran porte para cortar y retirar el ejemplar. Las tareas contaron también con la colaboración de trabajadores del Corralón municipal, que aportaron una pala para completar el operativo. Una vez finalizados los trabajos, lograron despejar la calle y restablecer la circulación en el sector."
+          "Nacionales Añadir como fuente en Javier Milei redobló sus críticas contra Nelson Castro por sus opiniones sobre Malvinas El presidente Javier Milei y funcionarios de su gabinete cuestionaron duramente al periodista Nelson Castro tras sus declaraciones sobre la soberanía en el Atlántico Sur y la base naval en Ushuaia. 8 de diciembre de 2026 | 20:51 Ads El presidente Javier Milei redobló sus ataques contra la prensa al apuntar directamente contra el conductor Nelson Castro , a quien calificó de mentiroso tras una postura manifestada por el periodista en torno a la causa Malvinas.",
+          "El mandatario compartió una publicación del ministro de Defensa, Carlos Presti, quien cuestionó la opinión del comunicador sobre la imposibilidad de frenar la explotación de recursos en el Atlántico Sur. Ads El jefe de Estado señaló en la red social X: ¿Será casualidad que siempre se equivoca para el mismo lado?"
         ],
-        "generated": "2026-12-08T16:30:37.220136+00:00"
+        "generated": "2026-12-09T00:57:34.788355+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "medanos gigantes bosque frente mar historia parque miguel lillo hombre transformo necochea",
-      "title": "De médanos gigantes a un bosque frente al mar: la historia del Parque Miguel Lillo y el hombre que transformó Necochea",
-      "score": 1.1,
+      "key": "williams racing recordo emotividad debut franco colapinto formula",
+      "title": "Williams Racing recordó con emotividad el debut de Franco Colapinto en la Fórmula 1",
+      "score": 1.187,
       "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261206101008_captura.jpg",
+      "first_seen": "2026-12-08T23:51:17+00:00",
+      "image": "https://cdnartic.ar/PStyz-NesYD3d27GNJhH7Wi_Tfk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/williams_racing.jpg",
       "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "De médanos gigantes a un bosque frente al mar: la historia del Parque Miguel Lillo y el hombre que transformó Necochea",
-          "url": "https://necocheadigital.com/nota/120384/de-medanos-gigantes-a-un-bosque-frente-al-mar-la-historia-del-parque-miguel-lillo-y-el-hombre-que-transformo-necochea/",
-          "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
-          "category": null,
-          "image": null
+          "portal": "Ecos Diarios",
+          "title": "Williams Racing recordó con emotividad el debut de Franco Colapinto en la Fórmula 1",
+          "url": "https://elecos.com.ar/williams-racing-recordo-con-emotividad-el-debut-de-franco-colapinto-en-la-formula-1",
+          "published_at": "2026-12-08T23:51:17+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "maxima-velocidad",
+          "image": "https://cdnartic.ar/PStyz-NesYD3d27GNJhH7Wi_Tfk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/williams_racing.jpg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Lo que hoy es uno de los espacios naturales más emblemáticos de Necochea fue, hace menos de un siglo, un extenso territorio dominado por enormes médanos que avanzaban impulsados por el viento. La arena representaba un obstáculo para el crecimiento de la ciudad y obligó a pensar una intervención que terminaría modificando para siempre el paisaje costero. La transformación comenzó en marzo de 1948, bajo la conducción del ingeniero agrónomo Edgar Alfredo Gatti, quien llegó a Necochea con apenas 24 años y asumió el desafío de desarrollar un proyecto de forestación sobre terrenos arenosos.",
-          "La tarea demandó décadas de trabajo. Durante los primeros dos años, los operarios se concentraron en acondicionar las dunas, algunas de las cuales alcanzaban los 19 metros de altura. Después comenzó una extensa etapa de plantación que se prolongó hasta 1983 y que permitió incorporar aproximadamente 2,5 millones de árboles."
+          "maxima velocidad Añadir como fuente en Williams Racing recordó con emotividad el debut de Franco Colapinto en la Fórmula 1 La escudería británica publicó un mensaje especial para el piloto argentino al cumplirse dos años de su última carrera en la temporada de estreno dentro de la máxima categoría. 8 de diciembre de 2026 | 20:51 Ads Al finalizar el año de la Fórmula 1 , tanto pilotos como escuderías iniciaron un periodo de receso que se extenderá hasta la pretemporada de enero de 2027. En este contexto, Williams sorprendió a sus seguidores con un posteo dedicado a Franco Colapinto para rememorar un momento significativo de su trayectoria.",
+          "Ads A través de su cuenta oficial de Instagram, el equipo británico recordó la última competencia del argentino en su primera temporada. “Un sueño hecho realidad para Franco."
         ],
-        "generated": "2026-12-08T16:30:37.915139+00:00"
+        "generated": "2026-12-09T00:57:35.256187+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "documento compromete laborde firmo hacerse cargo danos frenar subasta casino",
-      "title": "El documento que compromete a Laborde: firmó hacerse cargo de los daños por frenar la subasta del Casino",
-      "score": 1.1,
+      "key": "samir nasri critico titularidad enzo fernandez manchester city",
+      "title": "Samir Nasri criticó la titularidad de Enzo Fernández en Manchester City",
+      "score": 1.185,
       "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/bcfd805bb22bf916e22565c6938b69c89eade058.jpg",
+      "first_seen": "2026-12-08T23:50:14+00:00",
+      "image": "https://cdnartic.ar/QxK4yteLQ7Wi5mTGqVZgyKOx5GI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/cherki.JPG",
       "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "El documento que compromete a Laborde: firmó hacerse cargo de los daños por frenar la subasta del Casino",
-          "url": "https://necocheadigital.com/nota/120376/el-documento-que-compromete-a-laborde-firmo-hacerse-cargo-de-los-danos-por-frenar-la-subasta-del-casino/",
-          "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
-          "category": null,
-          "image": null
+          "portal": "Ecos Diarios",
+          "title": "Samir Nasri criticó la titularidad de Enzo Fernández en Manchester City",
+          "url": "https://elecos.com.ar/samir-nasri-critico-la-titularidad-de-enzo-fernandez-en-manchester-city",
+          "published_at": "2026-12-08T23:50:14+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "deportes-nacional",
+          "image": "https://cdnartic.ar/QxK4yteLQ7Wi5mTGqVZgyKOx5GI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/cherki.JPG"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Con esas palabras, el acta que María Susana Laborde firmó el 9 de febrero de 2026 dejó constancia de quién respondería si la suspensión de la subasta del Complejo Casino de Necochea ocasionaba daños. El juzgado había concedido la medida a pedido suyo el 6 de febrero. Faltaban dos días para la fecha del remate cuando Laborde se presentó en la Secretaría del Juzgado en lo Contencioso Administrativo N.º 1 de Necochea y prestó juramento. El documento dice que Laborde “se hace responsable de los daños y perjuicios que pudiere ocasionar la medida cautelar solicitada y ordenada en las presentes actuaciones”.",
-          "Su firma dejó asentado que conocía esa posibilidad y aceptaba responder si el perjuicio se producía. En diciembre, la secretaria de Legal y Técnica municipal, Paula Faramiñán, señaló esa caución entre los fundamentos de la intimación al pago. Entre la firma del acta y el reclamo hubo una apelación."
+          "Deportes nacionales Añadir como fuente en Samir Nasri criticó la titularidad de Enzo Fernández en Manchester City El exjugador francés cuestionó la preferencia del entrenador Enzo Maresca por el mediocampista argentino y aseguró que Rayan Cherki aporta mayor creatividad al equipo. 8 de diciembre de 2026 | 20:50 Ads El exmediocampista Samir Nasri lanzó duras críticas hacia la gestión del plantel en el Manchester City , centrando su análisis en la relación entre el entrenador Enzo Maresca y el futbolista argentino Enzo Fernández.",
+          "Durante su participación en el programa Canal Football Club, el exjugador francés afirmó que Rayan Cherki compite en desventaja por la preferencia del director técnico hacia el exjugador de River. Ads Nasri explicó que la frustración de su compatriota es comprensible al quedar fuera de los planes del entrenador."
         ],
-        "generated": "2026-12-08T16:30:38.594409+00:00"
+        "generated": "2026-12-09T00:57:36.641552+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "avanza proyecto conectar necochea via aerea buenos aires",
-      "title": "Avanza el proyecto para conectar Necochea por vía aérea con Buenos Aires",
+      "key": "arbol navidad volvio iluminar plaza dardo rocha",
+      "title": "El Árbol de Navidad volvió a iluminar la Plaza Dardo Rocha",
+      "score": 1.141,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T23:22:43+00:00",
+      "image": "https://cdnartic.ar/S8ieBjt52wffPtOaXZ3TEpImSbQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/arbol_navidad.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "El Árbol de Navidad volvió a iluminar la Plaza Dardo Rocha",
+          "url": "https://elecos.com.ar/el-arbol-de-navidad-volvio-a-iluminar-la-plaza-dardo-rocha",
+          "published_at": "2026-12-08T23:22:43+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/S8ieBjt52wffPtOaXZ3TEpImSbQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/arbol_navidad.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La ciudad Añadir como fuente en El Árbol de Navidad volvió a iluminar la Plaza Dardo Rocha Con una propuesta musical, la entrada de los pastores y una Expo Navideña, vecinos y familias participaron del encuentro 8 de diciembre de 2026 | 20:22 La Plaza Dardo Rocha fue escenario de la celebración por el encendido del Árbol de Navidad Ads La Plaza Dardo Rocha fue escenario de la celebración por el encendido del Árbol de Navidad , una actividad que reunió a vecinos y familias alrededor de la estructura instalada sobre calle 56 y avenida 59. El encuentro incluyó música, la tradicional entrada de los pastores, el pesebre y una Expo Navideña con emprendedores y feriantes locales, que conformaron un paseo para recorrer y compartir.",
+          "Ads La programación comenzó a las 20 con la presentación Fito Pinzone , quien interpretó un fragmento de la Misa Criolla , que acompañó la entrada de los pastores."
+        ],
+        "generated": "2026-12-09T00:57:38.033032+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "smn emitio dos alertas amarillas tormentas necochea quequen",
+      "title": "El SMN emitió dos alertas amarillas por tormentas para Necochea y Quequén",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-08T16:30:02.398210+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261204180628_04-12-foto-humming-airways2.jpg",
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/bac43dc7ca2148a76b306217739815b29d8e5933.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Avanza el proyecto para conectar Necochea por vía aérea con Buenos Aires",
-          "url": "https://necocheadigital.com/nota/120379/avanza-el-proyecto-para-conectar-necochea-por-via-aerea-con-buenos-aires/",
+          "title": "El SMN emitió dos alertas amarillas por tormentas para Necochea y Quequén",
+          "url": "https://necocheadigital.com/nota/120401/el-smn-emitio-dos-alertas-amarillas-por-tormentas-para-necochea-y-quequen/",
           "published_at": null,
-          "first_seen": "2026-12-08T16:30:02.398210+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La iniciativa, considerada estratégica para mejorar la conectividad del distrito, ya superó una primera etapa de relevamiento de mercado y actualmente busca reunir la demanda necesaria para confirmar el inicio de las operaciones, previsto tentativamente para febrero de 2027 . Participaron del encuentro la responsable del proyecto de la ruta a Necochea, Valentina Sandoval, y el fundador y CEO de la aerolínea regional, Francisco Simón Errecart .",
-          "También estuvieron presentes los secretarios municipales de Gobierno, Jorge Martínez, y de Turismo y Desarrollo Productivo, Silvia Jensen, junto al presidente del Consorcio de Gestión de Puerto Quequén, Ernesto Povilaitis . Tras la reunión, Sandoval destacó el interés del Intendente en que se concrete esta conexión y explicó que la empresa lleva casi cuatro meses relevando el potencial de la ciudad ."
+          "La primera advertencia tiene vigencia durante la tarde y la noche de este martes 8 de diciembre. Según el informe difundido por la Dirección Provincial de Defensa Civil, el sector costero que comprende a Necochea y Quequén se encuentra dentro del área bajo alerta. Para esta jornada se prevén precipitaciones acumuladas de entre 10 y 30 milímetros, aunque esos valores podrían ser superados de manera puntual.",
+          "En tanto, el organismo también emitió una segunda alerta amarilla para este miércoles 9 de diciembre, que vuelve a incluir a Necochea y Quequén, junto con otros municipios de la región. Para este miércoles se esperan tormentas de variada intensidad, algunas fuertes, que podrían estar acompañadas por abundantes precipitaciones en cortos períodos, frecuente actividad eléctrica, ocasional caída de granizo y ráfagas intensas."
         ],
-        "generated": "2026-12-08T16:30:39.739851+00:00"
+        "generated": "2026-12-09T00:57:38.703351+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00"
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "investigan posibles vinculos duenos suizo argentina financiamiento libro milei",
+      "title": "Investigan posibles vínculos entre los dueños de Suizo Argentina y el financiamiento del libro de Milei",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/55e093b653ecce952b7ee4f0ac6df64b2282169f.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Investigan posibles vínculos entre los dueños de Suizo Argentina y el financiamiento del libro de Milei",
+          "url": "https://necocheadigital.com/nota/120400/investigan-posibles-vinculos-entre-los-duenos-de-suizo-argentina-y-el-financiamiento-del-libro-de-milei/",
+          "published_at": null,
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La publicación y presentación del libro La moral como política de Estado , de Javier Milei, volvió a poner bajo la lupa una investigación judicial que busca determinar quiénes financiaron los costos de producción y promoción de la obra. El expediente tramita ante el juzgado federal de Daniel Rafecas y apunta a esclarecer si la familia Kovalivker, vinculada a la droguería Suizo Argentina e investigada en la causa por presuntas irregularidades en la Agencia Nacional de Discapacidad (ANDIS), aportó dinero para cubrir esos gastos. Uno de los principales puntos de interés es la relación entre Eduardo Kovalivker y Andrés Mego, titular de la editorial Hojas del Sur, responsable de publicar el libro presidencial.",
+          "La investigación intenta reconstruir los movimientos económicos entre ambos y establecer si existieron aportes externos detrás de las operaciones. La obra está compuesta por tres tomos, comercializados a un precio de 35.000 pesos cada uno."
+        ],
+        "generated": "2026-12-09T00:57:39.953802+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "rojas destaco esfuerzo temporal importante pudo dar continuidad todos festejos",
+      "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/e43e10813e650d6875ff01863a554116eecc0190.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
+          "url": "https://necocheadigital.com/nota/120398/rojas-destaco-el-esfuerzo-tras-el-temporal-lo-importante-es-que-se-pudo-dar-continuidad-a-todos-los-festejos/",
+          "published_at": null,
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Luego de los destrozos ocasionados por el temporal del domingo, Necochea pudo completar este lunes los festejos por su 145° aniversario con una nueva jornada de actividades en la Plaza Dardo Rocha, que volvió a recibir a numerosas familias y visitantes. La continuidad de la celebración fue posible gracias al trabajo realizado durante las últimas horas por trabajadores municipales, funcionarios, puesteros y distintos sectores vinculados a la organización. Las tareas estuvieron centradas en recuperar los espacios afectados, reparar parte de las instalaciones y garantizar las condiciones necesarias para que el público pudiera disfrutar de las propuestas.",
+          "El intendente Arturo Rojas destacó el esfuerzo colectivo y agradeció a quienes participaron de la recuperación de la plaza. “Con trabajo en conjunto logramos recuperar la plaza y continuar con los festejos”, expresó."
+        ],
+        "generated": "2026-12-09T00:57:40.627755+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "dulce final lucas silva marco goleada river independiente definira clausura",
+      "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207134637_v42dig6qj-1580x750-1.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
+          "url": "https://necocheadigital.com/nota/120395/de-la-dulce-a-la-final-lucas-silva-marco-en-la-goleada-de-river-ante-independiente-y-definira-el-clausura/",
+          "published_at": null,
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Lucas Silva volvió a vivir una noche inolvidable en el estadio Monumental. El futbolista oriundo de La Dulce ingresó en el segundo tiempo y selló con un cabezazo la aplastante victoria de River Plate por 6-1 sobre Independiente, resultado con el que el equipo dirigido por Leonardo Ponzio sacó boleto a la gran final del Torneo Clausura 2026.",
+          "El juvenil de 19 años, formado futbolísticamente en Deportivo La Dulce y recientemente distinguido en la Fiesta del Deporte, saltó a la cancha a los 11 minutos del complemento en reemplazo de Tobías Andrada, cuando el encuentro estaba 3-1. Sobre el cierre del partido, a los 42 minutos, conectó de cabeza un preciso tiro libre ejecutado en forma de centro por Thiago Almada para vencer a Santiago Mele y decretar cifras definitivas."
+        ],
+        "generated": "2026-12-09T00:57:41.291875+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "julian santero remonto plata consagro bicampeon tc dio titulo historico bmw",
+      "title": "Julián Santero remontó en La Plata, se consagró bicampeón del TC y le dio un título histórico a BMW",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207132458_whatsapp-image-2026-12-07-at-13-24-45.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "Julián Santero remontó en La Plata, se consagró bicampeón del TC y le dio un título histórico a BMW",
+          "url": "https://necocheadigital.com/nota/120391/julian-santero-remonto-en-la-plata-se-consagro-bicampeon-del-tc-y-le-dio-un-titulo-historico-a-bmw/",
+          "published_at": null,
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Julián Santero escribió una página dorada en el automovilismo argentino al consagrarse campeón del Turismo Carretera 2026 en el autódromo Roberto Mouras de La Plata. Al mando del BMW M4 del equipo Ambrogio Racing, con motores de Rody Agut, el piloto mendocino de 33 años alcanzó su segundo título en la categoría tras el obtenido en 2024, sellando una definición cargada de adrenalina y golpes de escena. La conquista tiene un doble valor histórico para la categoría más popular del país.",
+          "Por un lado, Santero se convirtió en el primer piloto que logra alzarse con la Copa de Oro habiendo ingresado mediante el sistema de los “3 de Último Minuto”. Por otro, le otorgó a BMW su primer campeonato en su año debut, rompiendo una racha de 45 años sin una marca campeona por fuera de las cuatro tradicionales, algo que no ocurría desde la primera corona de Dodge en 1981."
+        ],
+        "generated": "2026-12-09T00:57:41.961250+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "agujero ozono aleja provincia smn advierte radiacion uv extrema",
+      "title": "El agujero de ozono se aleja de la provincia, pero el SMN advierte por radiación UV extrema",
+      "score": 1.1,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T00:56:56.456621+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207104729_captura.jpg",
+      "articles": [
+        {
+          "portal": "Necochea Digital",
+          "title": "El agujero de ozono se aleja de la provincia, pero el SMN advierte por radiación UV extrema",
+          "url": "https://necocheadigital.com/nota/120389/el-agujero-de-ozono-se-aleja-de-la-provincia-pero-el-smn-advierte-por-radiacion-uv-extrema/",
+          "published_at": null,
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La llegada de diciembre y el avance hacia el verano traen consigo una advertencia para quienes realizan actividades al aire libre: la radiación ultravioleta puede alcanzar niveles extremos en buena parte del territorio bonaerense. La preocupación aparece mientras los organismos científicos siguen los últimos movimientos del agujero de ozono antártico, que durante septiembre de 2026 llegó a registrar una de las mayores extensiones de las últimas décadas. Según las mediciones satelitales citadas en los reportes científicos, el fenómeno alcanzó una superficie de 27,1 millones de kilómetros cuadrados el 18 de septiembre, de acuerdo con registros de la NASA y la NOAA.",
+          "Dos días después, las estimaciones de la Agencia Espacial Europea ubicaron la extensión en 27,3 millones de kilómetros cuadrados. La cifra lo posicionó entre los episodios de mayor superficie de los últimos casi 50 años."
+        ],
+        "generated": "2026-12-09T00:57:42.652030+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "incendio afecto garaje vivienda quequen",
+      "title": "Un incendio afectó el garaje de una vivienda en Quequén",
+      "score": 0.988,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T21:39:09+00:00",
+      "image": "https://cdnartic.ar/wnIhpMJtX10PG2N8FD4Ttm7pofw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/incendio_en_una_vivienda_de_calle_510_entre_535_y_537.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Un incendio afectó el garaje de una vivienda en Quequén",
+          "url": "https://elecos.com.ar/un-incendio-afecto-el-garaje-de-una-vivienda-en-quequen",
+          "published_at": "2026-12-08T21:39:09+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "13",
+          "image": "https://cdnartic.ar/wnIhpMJtX10PG2N8FD4Ttm7pofw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/incendio_en_una_vivienda_de_calle_510_entre_535_y_537.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Policiales Añadir como fuente en Un incendio afectó el garaje de una vivienda en Quequén Ocurrió esta tarde en una casa de calle 510 y 535 8 de diciembre de 2026 | 18:39 Siniestro en una vivienda de Quequén Ads Un incendio registrado esta tarde en una vivienda de Quequén provocó daños materiales en un garaje y en las motocicletas que se encontraban en su interior. La intervención de los Bomberos permitió evitar que las llamas se propagaran al resto de la propiedad. Ads El hecho ocurrió alrededor de las 15.20, en inmediaciones de las calles 535 y 510, donde fue convocado personal del cuartel de Bomberos de Quequén por un incendio de vivienda.",
+          "Al llegar al lugar, los efectivos constataron que el fuego afectaba el sector del garaje, donde había unas motos. Los bomberos trabajaron para controlar el incendio y lograron impedir que se extendiera hacia la vivienda."
+        ],
+        "generated": "2026-12-09T00:57:43.131504+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "accidente permitio recuperar moto robada mar plata",
+      "title": "Un accidente permitió recuperar una moto robada en Mar del Plata",
+      "score": 0.929,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T20:54:55+00:00",
+      "image": "https://cdnartic.ar/o2pkhWtof4MTfbwRD7By35ymo0c=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/una_moto_robada_en_mar_del_plata_fue_recuperada_tras_un_accidente.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Un accidente permitió recuperar una moto robada en Mar del Plata",
+          "url": "https://elecos.com.ar/un-accidente-permitio-recuperar-una-moto-robada-en-mar-del-plata",
+          "published_at": "2026-12-08T20:54:55+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "13",
+          "image": "https://cdnartic.ar/o2pkhWtof4MTfbwRD7By35ymo0c=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/una_moto_robada_en_mar_del_plata_fue_recuperada_tras_un_accidente.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Policiales Añadir como fuente en Un accidente permitió recuperar una moto robada en Mar del Plata Motociclista de 21 años sufrió lesiones en el choque en 519 y 528 8 de diciembre de 2026 | 17:54 Choque en 519 y 528, en Quequén Ads Un motociclista de 21 años sufrió lesiones de consideración al protagonizar un accidente de tránsito en Quequén. Al verificar los datos del rodado en el que circulaba, la Policía constató que tenía un pedido de secuestro activo por un robo ocurrido en Mar del Plata. Ads El siniestro se registró en la intersección de 519 y 528, donde, por causas que se tratan de establecer, colisionaron una camioneta Toyota RAV4 y una motocicleta Honda XR 150 que circulaba sin patente colocada.",
+          "Como consecuencia del impacto, el conductor de la moto sufrió lesiones de consideración y debió ser trasladado al Hospital Municipal Dr. Emilio Ferreyra para recibir atención médica."
+        ],
+        "generated": "2026-12-09T00:57:44.525699+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "bomberos sofocaron incendio vivienda quequen no hubo heridos",
+      "title": "​Bomberos sofocaron un incendio en una vivienda de Quequén: no hubo heridos",
+      "score": 0.87,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T21:05:45+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-18.02.06.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "​Bomberos sofocaron un incendio en una vivienda de Quequén: no hubo heridos",
+          "url": "https://tsnnecochea.com.ar/locales/incendio-en-una-vivienda-de-quequen-solo-se-registraron-danos-materiales-244511/",
+          "published_at": "2026-12-08T21:05:45+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "bomberos",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-18.02.06.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | bomberos | Siniestro ​Bomberos sofocaron un incendio en una vivienda de Quequén: no hubo heridos El hecho ocurrió pasadas las 15:20 en la zona de calles 535 y 510. El personal de bomberos acudió de urgencia y logró sofocar el foco ígneo sin que se reportaran personas heridas. Por Redacción TSN 08/12/2026 · 06:05 PM Agregar TSN Necochea en Un incendio se registró este martes alrededor de las 15:20 en una vivienda ubicada en calles 535 y 510, en Quequén . Tras el alerta, una dotación de Bomberos Quequén acudió rápidamente al lugar y trabajó para controlar las llamas.",
+          "Como consecuencia del siniestro, se produjeron daños materiales en el sector del garaje, donde se encontraban varias motocicletas en su interior. Afortunadamente, no se registraron personas heridas y el rápido accionar de los bomberos permitió evitar que el fuego se propagara al resto de la vivienda. El hecho dejó únicamente pérdidas materiales."
+        ],
+        "generated": "2026-12-09T00:57:45.725975+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "limpian acondicionan sedes comisarias trabajos altura hidrolavadora",
+      "title": "Limpian y acondicionan las sedes de las comisarías: trabajos en altura y con hidrolavadora",
+      "score": 0.763,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T19:30:54+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-15.22.53.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Limpian y acondicionan las sedes de las comisarías: trabajos en altura y con hidrolavadora",
+          "url": "https://tsnnecochea.com.ar/generales/limpian-y-acondicionan-las-sedes-de-las-comisarias-trabajos-en-altura-y-con-hidrolavadora-244496/",
+          "published_at": "2026-12-08T19:30:54+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "comisarías",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-15.22.53.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | comisarías | Solidaridad Limpian y acondicionan las sedes de las comisarías: trabajos en altura y con hidrolavadora Compromiso y trabajo de las ONG brisa Solidaria y de la Agrupación Marítima del Sudeste Por Redacción TSN 08/12/2026 · 04:30 PM Agregar TSN Necochea en Continúan los trabajos de mejoramiento y puesta en valor de distintas instituciones de la ciudad. En esta oportunidad, se están llevando adelante tareas de mantenimiento, reparación y acondicionamiento edilicio en la Comisaría Primera, Comisaría Tercera y la Jefatura Departamental.",
+          "Estas tareas son impulsadas por Martín Salcedo , junto a integrantes de la Agrupación Marítima del Sudeste y la ONG Brisa Solidaria, quienes vienen aportando esfuerzo, compromiso y voluntad para mejorar las condiciones de los edificios donde diariamente trabajan hombres y mujeres al servicio de la comunidad."
+        ],
+        "generated": "2026-12-09T00:57:46.478059+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "travesia alfredo marcenac llega edicion 20 desafio duplas rio quequen",
+      "title": "La travesía Alfredo Marcenac llega a su edición 20 con un desafío en duplas en el río Quequén",
+      "score": 0.705,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T20:45:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208175014_20260103130708-235aec573640b9fa9be71a1b81bf479767998bf0.jpg",
+      "articles": [
+        {
+          "portal": "Noticias de Necochea",
+          "title": "La travesía Alfredo Marcenac llega a su edición 20 con un desafío en duplas en el río Quequén",
+          "url": "https://nden.com.ar/nota/38956/la-travesia-alfredo-marcenac-llega-a-su-edicion-20-con-un-desafio-en-duplas-en-el-rio-quequen",
+          "published_at": "2026-12-08T20:45:00+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208175014_20260103130708-235aec573640b9fa9be71a1b81bf479767998bf0.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TRAS EL SINIESTRO EN BALCARCE Piden una cadena de oración por Nadia Saldivia, una de las heridas en el choque de la ruta 226"
+        ],
+        "generated": "2026-12-09T00:57:47.168341+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "piden cadena oracion nadia saldivia heridas choque ruta 226",
+      "title": "Piden una cadena de oración por Nadia Saldivia, una de las heridas en el choque de la ruta 226",
+      "score": 0.68,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T20:19:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/b50e4207fa0c0f09188d1b314be7a06685be405f.jpg",
+      "articles": [
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Piden una cadena de oración por Nadia Saldivia, una de las heridas en el choque de la ruta 226",
+          "url": "https://nden.com.ar/nota/38955/piden-una-cadena-de-oracion-por-nadia-saldivia-una-de-las-heridas-en-el-choque-de-la-ruta-226",
+          "published_at": "2026-12-08T20:19:00+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/b50e4207fa0c0f09188d1b314be7a06685be405f.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TRAS EL SINIESTRO EN BALCARCE Piden una cadena de oración por Nadia Saldivia, una de las heridas en el choque de la ruta 226"
+        ],
+        "generated": "2026-12-09T00:57:49.192198+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "aprehendieron sujeto amenazo policia machete 60 centimetros",
+      "title": "Aprehendieron a un sujeto que amenazó a la policía con un machete de 60 centímetros",
+      "score": 0.675,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T18:02:21+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/938079893_1180155401180803_6746170352950832036_n.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Aprehendieron a un sujeto que amenazó a la policía con un machete de 60 centímetros",
+          "url": "https://tsnnecochea.com.ar/locales/un-hombre-iba-por-al-via-publica-armado-con-un-machete-fue-aprehendido-244493/",
+          "published_at": "2026-12-08T18:02:21+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "Comando de Patrullas",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/938079893_1180155401180803_6746170352950832036_n.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Comando de Patrullas | Peligroso Aprehendieron a un sujeto que amenazó a la policía con un machete de 60 centímetros El sujeto de 41 años fue reducido por el Comando de Patrullas en 98 bis y 55, luego de golpear puertas en la zona y salir del patio trasero de una vivienda con un arma blanca de 60 centímetros. Por Redacción TSN 08/12/2026 · 03:02 PM Agregar TSN Necochea en Un hombre de 41 años fue aprehendido tras intentar atacar a efectivos policiales con un machete de aproximadamente 60 centímetros de largo en el sector de calles 98 bis y 55 .",
+          "​El procedimiento se inició tras un alerta al 911 , en el que vecinos informaron sobre la presencia de un individuo que se encontraba golpeando las puertas de distintos domicilios de la zona. ​Al arribar al lugar, personal del Comando de Patrullas de Necochea observó al sujeto salir del patio trasero de una vivienda."
+        ],
+        "generated": "2026-12-09T00:57:50.438260+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
+    },
+    {
+      "key": "necochea sera sede lanzamiento operativo sol sol proximo 18 diciembre",
+      "title": "Necochea será sede del lanzamiento del Operativo Sol a Sol el próximo 18 de diciembre",
+      "score": 0.655,
+      "sources_count": 1,
+      "first_seen": "2026-12-08T17:40:42+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/12/operativo-sol-2023jpg.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Necochea será sede del lanzamiento del Operativo Sol a Sol el próximo 18 de diciembre",
+          "url": "https://tsnnecochea.com.ar/locales/necochea-sera-sede-del-lanzamiento-del-operativo-sol-a-sol-2026-27-244491/",
+          "published_at": "2026-12-08T17:40:42+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": "Axel Kicillof",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/12/operativo-sol-2023jpg.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Axel Kicillof | Seguridad Necochea será sede del lanzamiento del Operativo Sol a Sol el próximo 18 de diciembre Se espera la llegada de entre 120 y 140 efectivos policiales para reforzar la seguridad durante la temporada de verano, con foco principal en la Villa Balnearia. Por Redacción TSN 08/12/2026 · 02:40 PM Agregar TSN Necochea en El secretario de Gobierno, Jorge Martínez , informó que el próximo 18 de diciembre se realizará en Necochea el lanzamiento del Operativo Sol a Sol , el dispositivo de seguridad que despliega el Gobierno bonaerense durante la temporada estival.",
+          "​Según adelantó el funcionario en diálogo con Estación K2 , se espera la llegada de entre 120 y 140 efectivos policiales para reforzar la prevención en el distrito durante los meses de mayor afluencia turística. Además, Martínez manifestó sus expectativas ante la posible presencia del gobernador Axel Kicillof en el acto central."
+        ],
+        "generated": "2026-12-09T00:57:51.689613+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
       "key": "necochense demian goni campeon argentina peru celebro segundo titulo ano",
       "title": "El necochense Demián Goñi fue campeón con Argentina en Perú y celebró su segundo título del año",
-      "score": 0.919,
+      "score": 0.454,
       "sources_count": 1,
       "first_seen": "2026-12-08T15:29:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208122958_5e84fec8932ce1a780716ebd7cebc6c6b88e535c.jpg",
@@ -199,190 +621,72 @@
         "paragraphs": [
           "SINIESTRO VIAL CERCA DE BALCARCE Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva"
         ],
-        "generated": "2026-12-08T16:30:49.845446+00:00"
+        "generated": "2026-12-09T00:57:52.411774+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 1.0
     },
     {
-      "key": "remisero salvo vida bebe ahora pide ayuda arreglar vehiculo choque",
-      "title": "Un remisero salvó la vida de una bebé y ahora pide ayuda para arreglar su vehículo tras un choque",
-      "score": 0.614,
+      "key": "incendio afecto servicio local necochea donde atendera miercoles",
+      "title": "Un incendio afectó al Servicio Local de Necochea: dónde atenderá desde este miércoles",
+      "score": 0.442,
       "sources_count": 1,
-      "first_seen": "2026-12-08T14:39:52+00:00",
-      "image": "https://cdnartic.ar/r4AHYJFMt-Oc7CX-lpESMJiAD7E=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fabian_roldan.webp",
+      "first_seen": "2026-12-08T15:09:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208121516_14-05-foto-servicio-local-1.jpg",
       "articles": [
         {
-          "portal": "Ecos Diarios",
-          "title": "Un remisero salvó la vida de una bebé y ahora pide ayuda para arreglar su vehículo tras un choque",
-          "url": "https://elecos.com.ar/un-remisero-salvo-la-vida-de-una-bebe-y-ahora-pide-ayuda-para-arreglar-su-vehiculo-tras-un-choque",
-          "published_at": "2026-12-08T14:39:52+00:00",
-          "first_seen": "2026-12-08T15:30:00.435764+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/r4AHYJFMt-Oc7CX-lpESMJiAD7E=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fabian_roldan.webp"
+          "portal": "Noticias de Necochea",
+          "title": "Un incendio afectó al Servicio Local de Necochea: dónde atenderá desde este miércoles",
+          "url": "https://nden.com.ar/nota/38952/un-incendio-afecto-al-servicio-local-de-necochea-donde-atendera-desde-este-miercoles",
+          "published_at": "2026-12-08T15:09:00+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208121516_14-05-foto-servicio-local-1.jpg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "La ciudad Añadir como fuente en Un remisero salvó la vida de una bebé y ahora pide ayuda para arreglar su vehículo tras un choque Fabián Roldán, un trabajador del volante, auxilió a una joven cuya hermana de 19 días se encontraba en grave estado, pero sufrió un accidente vial durante el traslado de urgencia al hospital y ahora solicita colaboración para reparar su herramienta de trabajo. 8 de diciembre de 2026 | 11:39 Fabián Roldán, relatando su historia a Ecos Diarios Ads La historia de solidaridad y esfuerzo tiene como protagonista a Fabián Roldán , un remisero que no dudó en priorizar la vida de una recién nacida por sobre su propia seguridad.",
-          "El hecho ocurrió durante una jornada de trabajo habitual, cuando una mujer se acercó desesperada solicitando ayuda urgente, ya que su hermana, una beba de apenas 19 días de vida, presentaba un cuadro crítico de salud."
+          "SINIESTRO VIAL CERCA DE BALCARCE Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva"
         ],
-        "generated": "2026-12-08T16:30:34.808135+00:00"
+        "generated": "2026-12-09T00:57:53.136333+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.55
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
-      "key": "momento choque 59 98 bebe trasladado hospital ferreyra",
-      "title": "El momento del choque en 59 y 98: el bebé fue trasladado al Hospital Ferreyra",
-      "score": 0.601,
+      "key": "hizo esperar rojas encabezo corte torta 145 kilos aniversario necochea",
+      "title": "“Se hizo esperar”: Rojas encabezó el corte de la torta de 145 kilos por el aniversario de Necochea",
+      "score": 0.436,
       "sources_count": 1,
-      "first_seen": "2026-12-08T15:22:34+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-12.18.15.webp",
+      "first_seen": "2026-12-08T14:59:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208120040_07-12-foto-festejos-necochea2.jpg",
       "articles": [
         {
-          "portal": "TSN Necochea",
-          "title": "El momento del choque en 59 y 98: el bebé fue trasladado al Hospital Ferreyra",
-          "url": "https://tsnnecochea.com.ar/locales/el-momento-del-choque-en-59-y-98-el-bebe-fue-trasladado-al-hospital-ferreyra-244484/",
-          "published_at": "2026-12-08T15:22:34+00:00",
-          "first_seen": "2026-12-08T15:30:00.435764+00:00",
-          "category": "accidente",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-12.18.15.webp"
+          "portal": "Noticias de Necochea",
+          "title": "“Se hizo esperar”: Rojas encabezó el corte de la torta de 145 kilos por el aniversario de Necochea",
+          "url": "https://nden.com.ar/nota/38951/se-hizo-esperar-rojas-encabezo-el-corte-de-la-torta-de-145-kilos-por-el-aniversario-de-necochea",
+          "published_at": "2026-12-08T14:59:00+00:00",
+          "first_seen": "2026-12-09T00:56:56.456621+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208120040_07-12-foto-festejos-necochea2.jpg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | accidente | Imagenes El momento del choque en 59 y 98: el bebé fue trasladado al Hospital Ferreyra El padre descendió rápidamente del automóvil con el pequeño en brazos y se dirigió hacia un patrullero que se encontraba en el lugar. Por Redacción TSN 08/12/2026 · 12:22 PM Agregar TSN Necochea en Se conocieron imágenes del momento en que un remis impactó contra el paredón de una vivienda en la intersección de calles 59 y 98. El vehículo trasladaba de urgencia a un bebé de apenas 19 días de vida. Tras el impacto, el padre descendió rápidamente del automóvil con el pequeño en brazos y se dirigió hacia un patrullero que se encontraba en el lugar.",
-          "Ante la situación, efectivos policiales trasladaron al bebé junto a su padre al Hospital Municipal Dr. Emilio Ferreyra , donde el recién nacido recibió atención médica. Afortunadamente, el pequeño se encuentra estable."
+          "SINIESTRO VIAL CERCA DE BALCARCE Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva"
         ],
-        "generated": "2026-12-08T16:30:40.783526+00:00"
+        "generated": "2026-12-09T00:57:53.802707+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.55
-    },
-    {
-      "key": "jorge newbery campeon torneo clausura 35 futbol senior",
-      "title": "Jorge Newbery es campeón del Torneo Clausura +35 de fútbol senior",
-      "score": 0.323,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T14:08:34+00:00",
-      "image": "https://cdnartic.ar/fBswJao3-zE_6Eb9RfnDgaTVwK0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/liga_nacional_de_clubes_senior_region_necochea_3.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Jorge Newbery es campeón del Torneo Clausura +35 de fútbol senior",
-          "url": "https://elecos.com.ar/jorge-newbery-es-campeon-del-torneo-clausura-35-de-futbol-senior",
-          "published_at": "2026-12-08T14:08:34+00:00",
-          "first_seen": "2026-12-08T15:00:00.861614+00:00",
-          "category": "11",
-          "image": "https://cdnartic.ar/fBswJao3-zE_6Eb9RfnDgaTVwK0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/liga_nacional_de_clubes_senior_region_necochea_3.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Deportes locales Añadir como fuente en Jorge Newbery es campeón del Torneo Clausura +35 de fútbol senior El “Aurinegro” venció por penales a FC Holanda tras empatar sin goles en tiempo regular y se quedó con el título 8 de diciembre de 2026 | 11:08 Ads Jorge Newbery se consagró campeón del Torneo Clausura “Ceferino Díaz” de fútbol senior +35 de la Liga Nacional de Clubes Senior Región Necochea , luego de vencer a FC Holanda en la definición por penales, tras igualar 0-0 en el tiempo regular. El “ Aurinegro ” se impuso por 4-2 desde los doce pasos en el Estadio Williams Gabriele del Club Gimnasia y obtuvo el segundo título de la temporada.",
-          "Ads En un encuentro parejo de principio a fin, el conjunto loberense contó con las situaciones más peligrosas durante los 80 minutos de juego."
-        ],
-        "generated": "2026-12-08T16:30:42.009815+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.303
-    },
-    {
-      "key": "oriana sabatini revelo planifico propio funeral dejo instrucciones detalladas",
-      "title": "Oriana Sabatini reveló que planificó su propio funeral y dejó instrucciones detalladas",
-      "score": 0.321,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T14:03:07+00:00",
-      "image": "https://cdnartic.ar/6OXjGbEMD9KLLsT6c7KiPF5A0YU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/oriana_sabatini.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Oriana Sabatini reveló que planificó su propio funeral y dejó instrucciones detalladas",
-          "url": "https://elecos.com.ar/oriana-sabatini-revelo-que-planifico-su-propio-funeral-y-dejo-instrucciones-detalladas",
-          "published_at": "2026-12-08T14:03:07+00:00",
-          "first_seen": "2026-12-08T15:00:00.861614+00:00",
-          "category": "104",
-          "image": "https://cdnartic.ar/6OXjGbEMD9KLLsT6c7KiPF5A0YU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/oriana_sabatini.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Espectáculos y arte Añadir como fuente en Oriana Sabatini reveló que planificó su propio funeral y dejó instrucciones detalladas La cantante y actriz confesó que organiza su despedida desde hace años en las notas de su celular, al tiempo que profundizó sobre su interés por la tanatopraxia. 8 de diciembre de 2026 | 11:03 Oriana Sabatini. Planificó su propio funeral y guardó las instrucciones en las notas del teléfono celular Ads La cantante y actriz Oriana Sabatini sorprendió al revelar que tiene organizado su propio funeral. La artista explicó que guarda las instrucciones en las notas de su celular para que alguien pueda encontrarlas en el futuro.",
-          "Durante su participación en el programa Resumido , dialogó con Diego Leuco sobre su vínculo con la muerte y aseguró que planificar su despedida es un ejercicio de lucidez. Ads Obvio, lo tengo organizado hace años. Ahora lo tengo con muchos más detalles."
-        ],
-        "generated": "2026-12-08T16:30:43.243563+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.303
-    },
-    {
-      "key": "arbolito navidad arma diciembre argentina",
-      "title": "¿Por qué el arbolito de Navidad se arma el 8 de diciembre en Argentina?",
-      "score": 0.311,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T14:39:39+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/ERKQMBD7FVEHVPIOVRI6UVQQCM.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "¿Por qué el arbolito de Navidad se arma el 8 de diciembre en Argentina?",
-          "url": "https://tsnnecochea.com.ar/generales/por-que-el-arbolito-de-navidad-se-arma-el-8-de-diciembre-en-argentina-244482/",
-          "published_at": "2026-12-08T14:39:39+00:00",
-          "first_seen": "2026-12-08T15:00:00.861614+00:00",
-          "category": "arbolito",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/ERKQMBD7FVEHVPIOVRI6UVQQCM.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | arbolito | Tradición ¿Por qué el arbolito de Navidad se arma el 8 de diciembre en Argentina? La fecha se comparte con el Día de la Inmaculada Concepción de María, pero la tradición de su armado se relacionada con la llegada de la inmigración europea.",
-          "Por Redacción TSN 08/12/2026 · 11:39 AM Mañana se arma al arbolito de Navidad Agregar TSN Necochea en Este 8 de diciembre se celebra el Día de la Inmaculada Concepción de María , así como también es la fecha elegida para el armado del árbol de Navidad , una tradición que se remonta a la llegada de la inmigración europea. Se trata de una jornada movilizante para muchos ante la celebración de ambas fechas, sin embargo, el armado del arbolito está relacionado más a una tradición y no a una fecha religiosa."
-        ],
-        "generated": "2026-12-08T16:30:44.776331+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.303
-    },
-    {
-      "key": "arbol navidad feng shui donde ubicarlo colores usar segun tu objetivo",
-      "title": "Árbol de Navidad y Feng Shui: dónde ubicarlo y qué colores usar según tu objetivo",
-      "score": 0.262,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T12:34:52+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261208_113412_Google.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Árbol de Navidad y Feng Shui: dónde ubicarlo y qué colores usar según tu objetivo",
-          "url": "https://tsnnecochea.com.ar/generales/arbol-de-navidad-y-feng-shui-donde-ubicarlo-y-que-colores-usar-segun-tu-objetivo-244479/",
-          "published_at": "2026-12-08T12:34:52+00:00",
-          "first_seen": "2026-12-08T15:00:00.861614+00:00",
-          "category": "8 de diciembre",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261208_113412_Google.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | | 8 de diciembre | Tradición Árbol de Navidad y Feng Shui: dónde ubicarlo y qué colores usar según tu objetivo ​Descubrí dónde ubicar el árbol de Navidad según el Feng Shui este 8 de diciembre. Guía de colores y adornos para atraer abundancia, amor y salud a tu hogar. Por Redacción TSN 08/12/2026 · 09:34 AM Agregar TSN Necochea en ​Cada 8 de diciembre se arma en la Argentina y en diversas partes del mundo el tradicional árbol de Navidad .",
-          "Sin embargo, para quienes siguen los principios del Feng Shui , la ubicación del arbolito y los colores elegidos no son un detalle menor, ya que esta disciplina busca armonizar los ambientes para potenciar el bienestar y el equilibrio de la energía vital en el hogar. ​Dónde colocar el arbolito según tus objetivos para 2027 ​Según la experta en Feng Shui Patricia Traversa , cada sector de la vivienda cuenta con una energía propia."
-        ],
-        "generated": "2026-12-08T16:30:50.975495+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.303
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00"
     },
     {
       "key": "siniestro vial quequen permitio detectar moto buscada robo mar plata",
       "title": "Un siniestro vial en Quequén permitió detectar una moto buscada por robo en Mar del Plata",
-      "score": 0.261,
+      "score": 0.426,
       "sources_count": 1,
       "first_seen": "2026-12-08T14:43:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/3d25743484d896ff868eb313c117238e7252c09d.jpg",
@@ -401,288 +705,11 @@
         "paragraphs": [
           "SINIESTRO VIAL CERCA DE BALCARCE Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva"
         ],
-        "generated": "2026-12-08T16:30:51.677603+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.303
-    },
-    {
-      "key": "inhabilitan vida conductor choco 64 alcohol video",
-      "title": "Inhabilitan de por vida al conductor que chocó con 1,64 de alcohol: el video",
-      "score": 0.167,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T14:19:33+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261208_111917_Chrome.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Inhabilitan de por vida al conductor que chocó con 1,64 de alcohol: el video",
-          "url": "https://tsnnecochea.com.ar/nacion/inhabilitan-de-por-vida-al-conductor-que-choco-con-164-de-alcohol-el-video-244475/",
-          "published_at": "2026-12-08T14:19:33+00:00",
-          "first_seen": "2026-12-08T14:30:00.421449+00:00",
-          "category": "Alcoholemia cero",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261208_111917_Chrome.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Nación | Alcoholemia cero | Inhabilitación definitiva Inhabilitan de por vida al conductor que chocó con 1,64 de alcohol: el video ​El Ministerio de Transporte de la provincia de Buenos Aires le quitó de forma definitiva la licencia de conducir a Demián Héctor Torres Solalindez. El automovilista había embestido una garita e herido a un peatón en la Ruta 2. Mirá el video del operativo.",
-          "Por Redacción TSN 08/12/2026 · 11:19 AM Agregar TSN Necochea en Tras el dramático siniestro vial registrado en las últimas horas a la altura del kilómetro 43,8 de la Ruta 2 , en la localidad de El Peligro hecho adelantado por TSN Necochea , la Provincia confirmó una sanción ejemplar: la inhabilitación de por vida para conducir contra el responsable del choque, Demián Héctor Torres Solalindez . This browser does not support the video element."
-        ],
-        "generated": "2026-12-08T16:30:45.794545+00:00"
+        "generated": "2026-12-09T00:57:54.478254+00:00"
       },
       "apariciones": 5,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "cartelera verano comienza sumar figuras nacionales",
-      "title": "La cartelera del verano comienza a sumar figuras nacionales",
-      "score": 0.094,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T13:43:45+00:00",
-      "image": "https://cdnartic.ar/rWOrl2DGJQxrUHkwty9-3C_n82s=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/la_renga.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "La cartelera del verano comienza a sumar figuras nacionales",
-          "url": "https://elecos.com.ar/la-cartelera-del-verano-comienza-a-sumar-figuras-nacionales",
-          "published_at": "2026-12-08T13:43:45+00:00",
-          "first_seen": "2026-12-08T14:13:33.330842+00:00",
-          "category": "104",
-          "image": "https://cdnartic.ar/rWOrl2DGJQxrUHkwty9-3C_n82s=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/la_renga.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Espectáculos y arte Añadir como fuente en La cartelera del verano comienza a sumar figuras nacionales Recitales, obras teatrales y festivales integran la programación. El Isoca reunirá 42 propuestas artísticas en febrero 8 de diciembre de 2026 | 10:43 La Renga.",
-          "Será una de las grandes protagonistas de la agenda musical del verano necochense Ads A pocas semanas del inicio del verano, Necochea comienza a definir su cartelera de espectáculos con la llegada de reconocidas figuras del ámbito artístico nacional. A las habituales producciones y elencos locales se sumarán recitales, obras teatrales y propuestas de entretenimiento que tendrán lugar en distintos escenarios de la ciudad durante enero y febrero."
-        ],
-        "generated": "2026-12-08T16:30:43.779586+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.092
-    },
-    {
-      "key": "buscan bicicleta monopatin sustraidos calle 94 apelan ayuda vecinos",
-      "title": "Buscan una bicicleta y un monopatín sustraídos en calle 94 y apelan a la ayuda de los vecinos",
-      "score": 0.09,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T14:05:24+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261208-WA0001.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Buscan una bicicleta y un monopatín sustraídos en calle 94 y apelan a la ayuda de los vecinos",
-          "url": "https://tsnnecochea.com.ar/policiales/buscan-una-bicicleta-y-un-monopatin-sustraidos-en-calle-94-y-apelan-a-la-ayuda-de-los-vecinos-244471/",
-          "published_at": "2026-12-08T14:05:24+00:00",
-          "first_seen": "2026-12-08T14:13:33.330842+00:00",
-          "category": "Calle 94",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261208-WA0001.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Policiales | Calle 94 | Servicios Buscan una bicicleta y un monopatín sustraídos en calle 94 y apelan a la ayuda de los vecinos Un nuevo hecho delictivo afectó a una familia en la zona de calle 94 entre 41 y 43. Ante la seguidilla de robos de este tipo registrados en la ciudad durante las últimas horas, solicitan la colaboración de quienes puedan aportar datos para intentar recuperar los rodados. Por Redacción TSN 08/12/2026 · 11:05 AM Agregar TSN Necochea en Un nuevo hecho de inseguridad se registró durante la tarde de este martes en la ciudad , sumando preocupación entre los vecinos.",
-          "Delincuentes actuaron en calle 94, entre 41 y 43 , de donde sustrajeron un monopatín y una bicicleta . ​El episodio vuelve a encender las alarmas en el sector, ya que en la jornada de ayer se produjo un robo de similares características , lo que evidencia una marcada reiteración de esta modalidad delictiva en las últimas 24 horas."
-        ],
-        "generated": "2026-12-08T16:30:48.060445+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.092
-    },
-    {
-      "key": "aprehendieron hombre amenazaba vecinos machete necochea",
-      "title": "Aprehendieron a un hombre que amenazaba a vecinos con un machete en Necochea",
-      "score": 0.05,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T13:18:31+00:00",
-      "image": "https://cdnartic.ar/Ks0iP3pOeUpW8KOCh3l3xUJl-V0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/aprehendido_2.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Aprehendieron a un hombre que amenazaba a vecinos con un machete en Necochea",
-          "url": "https://elecos.com.ar/aprehendieron-a-un-hombre-que-amenazaba-a-vecinos-con-un-machete-en-necochea",
-          "published_at": "2026-12-08T13:18:31+00:00",
-          "first_seen": "2026-12-08T14:00:01.378688+00:00",
-          "category": "13",
-          "image": "https://cdnartic.ar/Ks0iP3pOeUpW8KOCh3l3xUJl-V0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/aprehendido_2.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Policiales Añadir como fuente en Aprehendieron a un hombre que amenazaba a vecinos con un machete en Necochea Efectivos del Comando de Patrullas detuvieron a un sujeto de 41 años tras un operativo en la zona de calles 98 bis y 55, donde el individuo intentó atacar a los uniformados con un arma blanca de gran tamaño. 8 de diciembre de 2026 | 10:18 El hombre fue aprehendido Ads Un tenso episodio se registró en las últimas horas en la ciudad de Necochea, cuando personal del Comando de Patrullas logró reducir y aprehender a un hombre que se encontraba alterando el orden público y amenazando a los vecinos de la zona.",
-          "El hecho comenzó a desarrollarse tras un alerta recibida a través del sistema de emergencias 911 , que daba cuenta de la presencia de una persona que golpeaba con insistencia las puertas de diversos domicilios particulares, generando una lógica preocupación entre los residentes del sector de calles 98 bis y 55."
-        ],
-        "generated": "2026-12-08T16:30:47.041397+00:00"
-      },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.05
-    },
-    {
-      "key": "indignacion quequen atacan salita salud playa acondicionada verano",
-      "title": "Indignación en Quequén: atacan la salita de salud de la playa acondicionada para el verano",
-      "score": 0.047,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T15:27:56+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-08.27.27.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Indignación en Quequén: atacan la salita de salud de la playa acondicionada para el verano",
-          "url": "https://tsnnecochea.com.ar/locales/vandalismo-en-la-posta-de-salud-de-la-plaza-3-de-agosto-244463/",
-          "published_at": "2026-12-08T15:27:56+00:00",
-          "first_seen": "2026-12-08T13:30:00.710608+00:00",
-          "category": "Grafitis",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-08.27.27.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Grafitis | Vandalismo Indignación en Quequén: atacan la salita de salud de la playa acondicionada para el verano El espacio recién puesto a punto por el municipio para brindar asistencia médica a vecinos y turistas sufrió actos de vandalismo en su estructura. Por Redacción TSN 08/12/2026 · 12:27 PM Agregar TSN Necochea en Un lamentable acto de vandalismo generó indignación en la comunidad al registrarse pintadas y daños en las paredes exteriores de la salita de salud ubicada en la playa de Quequén , a metros de la tradicional Plaza 3 de Agosto .",
-          "​El puesto sanitario había sido recientemente dispuesto y acondicionado por la Municipalidad de Necochea en el marco del operativo de preparación de cara a la temporada de verano ."
-        ],
-        "generated": "2026-12-08T16:30:48.771358+00:00"
-      },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.05
-    },
-    {
-      "key": "choque ruta 226 atendieron 20 personas mujer permanece terapia intensiva",
-      "title": "Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva",
-      "score": 0.021,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T12:56:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208100025_7c5g4iakgrdczcwcaq6skr4uqu.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva",
-          "url": "https://nden.com.ar/nota/38949/choque-en-la-ruta-226-atendieron-a-20-personas-y-una-mujer-permanece-en-terapia-intensiva",
-          "published_at": "2026-12-08T12:56:00+00:00",
-          "first_seen": "2026-12-08T13:30:00.710608+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261208100025_7c5g4iakgrdczcwcaq6skr4uqu.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "SINIESTRO VIAL CERCA DE BALCARCE Choque en la ruta 226: atendieron a 20 personas y una mujer permanece en terapia intensiva"
-        ],
-        "generated": "2026-12-08T16:30:52.377230+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "fuerza salud mental calidad vida claves entrenar cualquier edad segun denis rene",
-      "title": "Fuerza, salud mental y calidad de vida: las claves para entrenar a cualquier edad, según Denis Rene",
-      "score": 0.017,
-      "sources_count": 1,
-      "first_seen": "2026-12-08T03:10:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/de21899536f9776797b6e076c4676024e00b54b7.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Fuerza, salud mental y calidad de vida: las claves para entrenar a cualquier edad, según Denis Rene",
-          "url": "https://nden.com.ar/nota/38946/fuerza-salud-mental-y-calidad-de-vida-las-claves-para-entrenar-a-cualquier-edad-segun-denis-rene",
-          "published_at": "2026-12-08T03:10:00+00:00",
-          "first_seen": "2026-12-08T14:00:01.378688+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/de21899536f9776797b6e076c4676024e00b54b7.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Salud y bienestar Fuerza, salud mental y calidad de vida: las claves para entrenar a cualquier edad, según Denis Rene"
-        ],
-        "generated": "2026-12-08T16:30:58.172886+00:00"
-      },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.05
-    },
-    {
-      "key": "balcarce acoplado desprendio camion choco combi hay 15 heridos",
-      "title": "Un acoplado se soltó de un camión y chocó a una combi dejando 15 heridos en Balcarce",
-      "score": 0.01,
-      "sources_count": 2,
-      "first_seen": "2026-12-08T11:51:16+00:00",
-      "image": "https://cdnartic.ar/znJipUhHRJd6_TsEG_h_Yjk64nQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/choque_ruta_226_balcarce.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Un acoplado se soltó de un camión y chocó a una combi dejando 15 heridos en Balcarce",
-          "url": "https://elecos.com.ar/un-acoplado-se-solto-de-un-camion-y-choco-a-una-combi-dejando-15-heridos-en-balcarce",
-          "published_at": "2026-12-08T12:58:37+00:00",
-          "first_seen": "2026-12-08T13:30:00.710608+00:00",
-          "category": "13",
-          "image": "https://cdnartic.ar/znJipUhHRJd6_TsEG_h_Yjk64nQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/choque_ruta_226_balcarce.webp"
-        },
-        {
-          "portal": "TSN Necochea",
-          "title": "Balcarce: un acoplado se desprendió de un camión, chocó contra una combi y hay 15 heridos",
-          "url": "https://tsnnecochea.com.ar/zona/balcarce-un-acoplado-se-desprendio-de-un-camion-choco-contra-una-combi-y-hay-15-heridos-244458/",
-          "published_at": "2026-12-08T11:51:16+00:00",
-          "first_seen": "2026-12-08T12:00:00.725545+00:00",
-          "category": "accidente",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/360-2.avif"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Policiales Añadir como fuente en Un acoplado se soltó de un camión y chocó a una combi dejando 15 heridos en Balcarce El desprendimiento de un acoplado en plena ruta provocó un grave accidente que involucró a una combi con pasajeros, requiriendo un amplio operativo de emergencia. 8 de diciembre de 2026 | 09:58 El accidente fue en la ruta 226 Ads Un grave accidente de tránsito ocurrió a la altura del kilómetro 104 de la Ruta 226 , en las cercanías de la ciudad de Balcarce. Según informó el medio La Vanguardia, un acoplado se desprendió de un camión en plena noche y embistió de frente a una combi que transportaba pasajeros hacia 25 de Mayo.",
-          "Ads El impacto se produjo a la altura de la estancia La Morocha. Como consecuencia del choque, 15 personas resultaron heridas."
-        ],
-        "generated": "2026-12-08T16:30:34.275408+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.005
-    },
-    {
-      "key": "vecinos necochea sufrieron vuelco ruta 88 altura comandante nicanor otamendi",
-      "title": "Vecinos de Necochea sufrieron un vuelco en la Ruta 88 a la altura de Comandante Nicanor Otamendi",
-      "score": 0.0,
-      "sources_count": 2,
-      "first_seen": "2026-12-07T20:20:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/be5728ad3a54819e92827c4d32c5ad7391394a4c.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Vecinos de Necochea sufrieron un vuelco en la Ruta 88 a la altura de Comandante Nicanor Otamendi",
-          "url": "https://nden.com.ar/nota/38944/vecinos-de-necochea-sufrieron-un-vuelco-en-la-ruta-88-a-la-altura-de-comandante-nicanor-otamendi",
-          "published_at": "2026-12-07T20:20:00+00:00",
-          "first_seen": "2026-12-08T02:55:58.430627+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/be5728ad3a54819e92827c4d32c5ad7391394a4c.jpg"
-        },
-        {
-          "portal": "Diario NQ",
-          "title": "Oriundos de Necochea sufrieron un vuelco en la Ruta 88, a la altura de Otamendi",
-          "url": "https://diarionq.com.ar/oriundos-de-necochea-sufrieron-un-vuelco-en-la-ruta-88-a-la-altura-de-otamendi/",
-          "published_at": "2026-12-07T23:34:44+00:00",
-          "first_seen": "2026-12-08T02:55:58.430627+00:00",
-          "category": "Destacadas",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Siniestro vial Vecinos de Necochea sufrieron un vuelco en la Ruta 88 a la altura de Comandante Nicanor Otamendi Una camioneta en la que viajaban personas oriundas de Necochea protagonizó un vuelco sobre la Ruta 88, en inmediaciones de Nicanor Otamendi. De acuerdo con la información conocida, un desperfecto mecánico habría provocado el accidente mientras el vehículo circulaba por la ruta.",
-          "Tras el inconveniente, la camioneta terminó volcada sobre la cinta asfáltica. El siniestro generó complicaciones en el tránsito en ese sector de la Ruta 88. Afortunadamente, no se registraron personas heridas como consecuencia del vuelco."
-        ],
-        "generated": "2026-12-08T16:30:56.408371+00:00"
-      },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
-      "penalizacion": 0.0
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "estacionamiento medido no estara activo feriados diciembre",
@@ -716,10 +743,10 @@
           "Locales Política Regionales EL ESTACIONAMIENTO MEDIDO NO ESTARÀ ACTIVO DURANTE LOS FERIADOS 7 Y 8 DE DICIEMBRE. Por admin - 7 diciembre, 2026 0 6 Facebook Twitter Pinterest WhatsApp Necochea.- No estará activo el Estacionamiento Medido durante lunes y martes. La Municipalidad de Necochea informó a la comunidad que los días lunes 7 y martes 8 de Diciembre no se implementará el Sistema de Estacionamiento Medido (SEM) , con motivo de los feriados nacionales , conforme a lo dispuesto en la Ordenanza Municipal N.º 8951/16.",
           "Durante ambas jornadas, los vecinos y visitantes podrán estacionar sus vehículos en las zonas comprendidas por el sistema sin necesidad de activar el estacionamiento medido ni abonar la tarifa correspondiente. Se recuerda que esta disposición responde a lo establecido en la normativa municipal vigente, que contempla la suspensión del cobro del estacionamiento medido durante los días feriados."
         ],
-        "generated": "2026-12-08T16:30:59.900138+00:00"
+        "generated": "2026-12-09T00:57:56.502804+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     },
     {
@@ -745,10 +772,10 @@
           "Necochea tendrá este martes 8 de diciembre una jornada marcada por el ascenso de la temperatura y condiciones de inestabilidad durante la tarde y la noche. Según el Servicio Meteorológico Nacional, la temperatura mínima será de 13°C, mientras que la máxima alcanzará los 28°C. Durante la madrugada se espera cielo parcialmente nublado, condición que se mantendría también durante la mañana.",
           "El panorama comenzaría a cambiar por la tarde, período para el cual el organismo nacional anticipa tormentas aisladas. Las condiciones inestables continuarían durante la noche, también con posibilidad de tormentas aisladas. De esta manera, el martes tendrá una primera mitad del día con cielo parcialmente nublado y temperaturas en ascenso, mientras que hacia la tarde aumentará la posibilidad de precipitaciones y actividad tormentosa."
         ],
-        "generated": "2026-12-08T16:31:02.170012+00:00"
+        "generated": "2026-12-09T00:57:58.708209+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     },
     {
@@ -774,10 +801,10 @@
           "Locales Nacionales Regionales A TRAVÈS DE UNA CARTA EL PAPA LEÒN AGRADECIÒ A LA ARGENTINA LOS DÌAS DE SU VISITA EN EL PAÌS. Por admin - 7 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Roma.- Tras su paso por Argentina, la carta de agradecimiento de León XIV al titular del episcopado argentino A través de una misiva enviada al titular del Episcopado, monseñor Marcelo Colombo, el Sumo Pontífice destacó la labor de los voluntarios, las comunidades diocesanas y la hospitalidad recibida durante su gira pastoral de noviembre.",
           "A casi un mes de su visita a la Argentina, el papa León XIV envió una carta al monseñor Marcelo Daniel Colombo, arzobispo de Mendoza y presidente de la Conferencia Episcopal Argentina, para expresar su gratitud tras la gira apostólica que realizó en el país durante noviembre."
         ],
-        "generated": "2026-12-08T16:31:02.791353+00:00"
+        "generated": "2026-12-09T00:57:59.453825+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     },
     {
@@ -803,10 +830,10 @@
           "Locales Nacionales Política Regionales LOS HIJOS DEL PRESIDENTE ALFONSÌN DONARON LA CASA DE CHASCOMÙS AL MUNICIPIO DONDE VIVIÒ CON SU FAMILIA. Por admin - 7 diciembre, 2026 0 5 Facebook Twitter Pinterest WhatsApp Chascomùs .- Una multipartidaria se reunirá en el Km. 0 de la democracia para homenajear a Alfonsín. El municipio de Chascomús, conducido por el massista Javier Gastón, recibirá este 10 de diciembre las llaves de la casa del ex presidente radical para convertirla en Casa Alfonsín – Espacio Cultural y Patrimonial.",
           "Se prevé la presencia de figuras de la política nacional y bonaerense. También participarán dirigentes de ese espacio como Cecilia Moreau y Alexis Guerrera. Por el peronismo federal se espera a Victoria Tolosa Paz, Guillermo Michel y Juan Manuel Olmos."
         ],
-        "generated": "2026-12-08T16:31:03.453046+00:00"
+        "generated": "2026-12-09T00:58:00.047006+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     },
     {
@@ -832,10 +859,10 @@
           "Por Miguel Abálsamo En el diálogo periodístico de la semana pasada con el intendente de Necochea, doctor Arturo Rojas, varios hechos para destacar. El principal: encontrarlo pleno de vitalidad y ganas como el primer día, sabedor de que el plazo constitucional establece un año final de su mandato de ocho.",
           "Creo que tiene —no fue respuesta al reportaje en NEC Radio 98.3— tres objetivos, enmarcados dentro de un dirigente con vasta experiencia, medidor de los tiempos, sabedor de que siempre debe ser el momento justo en política, ni apresurado ni retardatario."
         ],
-        "generated": "2026-12-08T16:31:05.699178+00:00"
+        "generated": "2026-12-09T00:58:01.918959+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     },
     {
@@ -861,10 +888,10 @@
           "Los jóvenes, de entre 15 y 18 años, fueron capturados en distintos puntos del país tras descubrirse una lista con 26 domicilios de famosos y evidencias que apuntan a un mando dentro de la cárcel de Villepinte. La policía de Francia desarticuló una banda de adolescentes que pretendía secuestrar al delantero del Real Madrid, Kylian Mbappé. El operativo, informado por el diario Le Parisien, culminó con la detención de seis menores en diferentes localidades del territorio nacional.",
           "Según la investigación, las órdenes provenían de la cárcel de Villepinte, en el departamento de Seine‑Saint‑Denis. En la celda de Clément L., condenado por proxenetismo, la guardia halló dos teléfonos móviles. El análisis de esos dispositivos reveló una lista con 26 direcciones de personalidades públicas, entre cantantes, empresarios, deportistas, un joyero, un relojero y el rapero Seth Gueko."
         ],
-        "generated": "2026-12-08T16:31:06.797633+00:00"
+        "generated": "2026-12-09T00:58:02.928824+00:00"
       },
-      "apariciones": 32,
-      "ultima_impresion": "2026-12-08T16:30:02.398210+00:00",
+      "apariciones": 33,
+      "ultima_impresion": "2026-12-09T00:56:56.456621+00:00",
       "penalizacion": 0.0
     }
   ]
