@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T01:30:00.486689+00:00",
+  "generated_at": "2026-12-10T02:00:00.409574+00:00",
   "article_count": 120,
   "fetch_errors": [],
   "stories": [
     {
       "key": "suspendieron clases turno manana jueves",
       "title": "Se suspendieron las clases del turno mañana del jueves",
-      "score": 1.154,
-      "sources_count": 1,
+      "score": 4.566,
+      "sources_count": 3,
       "first_seen": "2026-12-10T01:01:54+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/clases.jpg",
       "articles": [
@@ -19,6 +19,24 @@
           "first_seen": "2026-12-10T01:30:00.486689+00:00",
           "category": "clases",
           "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/clases.jpg"
+        },
+        {
+          "portal": "Necochea Digital",
+          "title": "Suspenden las clases del turno mañana de este jueves en Necochea por el alerta meteorológico",
+          "url": "https://necocheadigital.com/nota/120419/suspenden-las-clases-del-turno-manana-de-este-jueves-en-necochea-por-el-alerta-meteorologico/",
+          "published_at": null,
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
+          "category": null,
+          "image": null
+        },
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias",
+          "url": "https://nden.com.ar/nota/38969/suspenden-las-clases-del-jueves-por-la-manana-en-necochea-en-medio-del-alerta-por-lluvias",
+          "published_at": "2026-12-10T01:26:00+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/58f7790cae578396059f55b97dcccd1492eeb0d4.jpg"
         }
       ],
       "summary": {
@@ -26,161 +44,189 @@
           "TSN Necochea | ‹ VOLVER | Educación | clases | Información Se suspendieron las clases del turno mañana del jueves Tanto para nivel inicial como primaria y secundaria. En establecimientos públicos como privados Por Redacción TSN 09/12/2026 · 10:01 PM Cuándo terminan las clases en la provincia de Buenos Aires Agregar TSN Necochea en Suspendieron las clases del turno mañana de este jueves Con motivo del Fuerte temporal de lluvia y viento que aqueja a nuestra ciudad el consejo escolar por recomendaciones de defensa civil decidió suspender las clases del turno mañana del jueves 10 de diciembre.",
           "Por lo cual no habrá clases en ningún establecimiento de nivel inicial primario o secundario ya sea público o privado. CLASES SUSPENSIÓN TEMPORAL Seguinos en redes"
         ],
-        "generated": "2026-12-10T01:30:39.744874+00:00"
+        "generated": "2026-12-10T02:00:34.486256+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 1.0
     },
     {
-      "key": "demian goni consagro campeon sudamericano seleccion argentina beach handball peru",
-      "title": "Demián Goñi se consagró campeón sudamericano con la Selección Argentina de beach handball en Perú",
+      "key": "jornada reflexion juicios verdad concejo deliberante",
+      "title": "Jornada de reflexión “Juicios por la Verdad” en el Concejo Deliberante",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-10T01:30:00.486689+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/bf3410693cfcb4812eb0976c3cc9d99437071f9d.jpg",
+      "first_seen": "2026-12-10T02:00:00.409574+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261209110905_whatsapp-image-2026-12-09-at-11-08-26.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Demián Goñi se consagró campeón sudamericano con la Selección Argentina de beach handball en Perú",
-          "url": "https://necocheadigital.com/nota/120417/demian-goni-se-consagro-campeon-sudamericano-con-la-seleccion-argentina-de-beach-handball-en-peru/",
+          "title": "Jornada de reflexión “Juicios por la Verdad” en el Concejo Deliberante",
+          "url": "https://necocheadigital.com/nota/120408/jornada-de-reflexion-juicios-por-la-verdad-en-el-concejo-deliberante/",
           "published_at": null,
-          "first_seen": "2026-12-10T01:30:00.486689+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El necochense Demián Goñi sumó una nueva conquista internacional con la camiseta nacional al consagrarse campeón del Torneo Sur-Centro Juvenil de beach handball con la Selección Argentina Sub-18. El certamen se disputó del 2 al 5 de diciembre en Punta Rocas, al sur de Lima, Perú, donde el representante del club Alta Mira formó parte de la lista de diez convocados por el entrenador Andrés Bueno en el puesto de lateral. El seleccionado albiceleste completó una campaña perfecta: ganó todos sus encuentros sin ceder un solo set en toda la competencia y defendió con éxito la corona obtenida en Iquique 2024.",
-          "En las semifinales superó al anfitrión Perú por 2-0 (parciales de 28-12 y 16-14) para asegurar su lugar en el partido decisivo y el pasaje al Mundial Sub-19 de 2027. En la final ante Brasil, Argentina mostró solidez defensiva y eficacia en los momentos clave para imponerse en sets corridos por 12-8 y 12-10."
+          "El encuentro se llevará a cabo este miércoles 9 de diciembre a las 19:00 en el recinto del Honorable Concejo Deliberante (HCD), ubicado en Calle 56 Nº 2945 , y cuenta con el acompañamiento del propio cuerpo deliberativo y del programa Concejo Cerca . Un espacio de memoria colectiva y diálogo intergeneracional Bajo la consigna de abrir las puertas del legislativo a los vecinos, la iniciativa propone reconstruir y mantener vigente la memoria sobre aquellos procesos judiciales que marcaron un hito en la búsqueda de verdad y justicia en el distrito.",
+          "Desde la organización destacaron la importancia de fomentar un intercambio activo y plural entre distintas generaciones de necochenses, poniendo en valor el rol institucional que cumplió el recinto hace veinticinco años. La actividad es abierta al público general y busca consolidar un espacio de encuentro comunitario en torno a los derechos humanos y la historia reciente de la ciudad."
         ],
-        "generated": "2026-12-10T01:30:40.412286+00:00"
+        "generated": "2026-12-10T02:00:42.952743+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
     },
     {
-      "key": "reciclaje arbolado urbano entregaron 2000 plantas fiesta ciudad",
-      "title": "Reciclaje y arbolado urbano: se entregaron 2000 plantas en la fiesta de la ciudad",
+      "key": "realizo tradicional encendido arbol navidad plaza",
+      "title": "Se realizó el tradicional encendido del árbol de Navidad en la Plaza",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-10T01:30:00.486689+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261209175705_09-12-foto-gestion-ambiental5.jpg",
+      "first_seen": "2026-12-10T02:00:00.409574+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261209110234_09-12-foto-arbol-de-navidad3.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Reciclaje y arbolado urbano: se entregaron 2000 plantas en la fiesta de la ciudad",
-          "url": "https://necocheadigital.com/nota/120416/reciclaje-y-arbolado-urbano-se-entregaron-2000-plantas-en-la-fiesta-de-la-ciudad/",
+          "title": "Se realizó el tradicional encendido del árbol de Navidad en la Plaza",
+          "url": "https://necocheadigital.com/nota/120407/se-realizo-el-tradicional-encendido-del-arbol-de-navidad-en-la-plaza/",
           "published_at": null,
-          "first_seen": "2026-12-10T01:30:00.486689+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "A lo largo de las dos jornadas realizadas en la Plaza Dardo Rocha por los festejos del 145° Aniversario de Necochea, vecinos y familias se acercaron masivamente al espacio ubicado junto al Punto Limpio para participar de una campaña que combinó el cuidado del ambiente con la promoción del arbolado urbano . La iniciativa consistió en entregar un ejemplar producido en el Vivero Municipal a cada persona que acercara residuos valorizables , como botellas o papel, para su recuperación en el Punto Limpio.",
-          "La respuesta superó las expectativas: se distribuyeron alrededor de 2.000 plantas, unas 1.000 durante el sábado y otras 1.000 el lunes. Desde la Dirección de Gestión Ambiental, dependiente de la Secretaría de Planeamiento, Obras y Servicios Públicos, su titular, Isabel Génova, destacó la participación de la comunidad y el valor educativo de la propuesta ."
+          "Lo que comenzó en 2019, con un árbol mucho más humilde, hoy se transformó en una estructura de más de 15 metros de altura y 860 luces, que volvió a convocar a vecinos y familias en el corazón de la ciudad para compartir el espíritu de las fiestas. Detrás de esta propuesta hubo un trabajo sostenido del área de Cultura, que fue incorporando nuevos elementos y detalles hasta convertir el encendido en un acontecimiento que ya forma parte del calendario navideño de Necochea.",
+          "La celebración tuvo su toque musical con las presentaciones de Fito Pinzone y Facu Moreno, al tiempo que el director de Cultura, Juan Gamba, destacó también la predisposición de la banda Los Borbotones. Al momento de las alocuciones, dirigieron la palabra Juan Gamba; la secretaria de Turismo y Desarrollo Productivo, Silvia Jensen; y el intendente Arturo Rojas, quien resaltó el trabajo de todos los trabajadores municipales ."
         ],
-        "generated": "2026-12-10T01:30:41.097570+00:00"
+        "generated": "2026-12-10T02:00:43.647083+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
     },
     {
-      "key": "aprehendieron hombre 41 anos amenazo policia machete",
-      "title": "Aprehendieron a un hombre de 41 años que amenazó a la policía con un machete",
+      "key": "evento trasciende puertos provincia povilaitis destaco convocatoria horizonte portuario 2040",
+      "title": "“Es un evento que trasciende los puertos de la provincia”: Povilaitis destacó la convocatoria de Horizonte Portuario 2040",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-10T01:30:00.486689+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261209112605_whatsapp-image-2026-12-09-at-11-25-43.jpg",
+      "first_seen": "2026-12-10T02:00:00.409574+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/4703e7b1c558d5c73828f222ca3ba2d5194a7a00.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Aprehendieron a un hombre de 41 años que amenazó a la policía con un machete",
-          "url": "https://necocheadigital.com/nota/120411/aprehendieron-a-un-hombre-de-41-anos-que-amenazo-a-la-policia-con-un-machete/",
+          "title": "“Es un evento que trasciende los puertos de la provincia”: Povilaitis destacó la convocatoria de Horizonte Portuario 2040",
+          "url": "https://necocheadigital.com/nota/120405/es-un-evento-que-trasciende-los-puertos-de-la-provincia-povilaitis-destaco-la-convocatoria-de-horizonte-portuario-2040/",
           "published_at": null,
-          "first_seen": "2026-12-10T01:30:00.486689+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El procedimiento comenzó a desarrollarse a partir de un llamado de emergencia al 911 realizado por vecinos de la zona de calles 98 bis y 55. Quienes se comunicaron alertaron sobre la presencia de un individuo que se encontraba golpeando con insistencia las puertas de distintas viviendas particulares, generando preocupación entre los residentes del sector ante su conducta hostil en la vía pública. Al arribar al lugar indicado para verificar lo sucedido, los efectivos del Comando de Patrullas de Necochea desplegaron un operativo preventivo en las inmediaciones.",
-          "En ese contexto, los uniformados observaron cómo un sujeto salía desde el patio trasero de una vivienda cercana. Al advertir la presencia policial, el hombre adoptó una actitud agresiva y, lejos de deponer su postura, intentó enfrentar directamente a los agentes esgrimiendo el arma blanca de gran tamaño."
+          "Puerto Quequén se prepara para recibir este jueves el congreso internacional “Horizonte Portuario 2040”, un encuentro que reunirá a representantes del sistema portuario, especialistas, empresarios y autoridades nacionales y provinciales para debatir sobre los desafíos y las perspectivas de la actividad marítima y logística. En diálogo con Ecos Diarios, el presidente del Consorcio de Gestión de Puerto Quequén, Ernesto Povilaitis Giovazzino, expresó su satisfacción por la convocatoria alcanzada antes del inicio de la actividad. “Para nosotros es un honor que se haya elegido a Puerto Quequén como anfitrión de este evento”, manifestó.",
+          "Además, destacó que ya hay más de 80 personas inscriptas y remarcó la participación de referentes de reconocimiento internacional. “Es un evento que trasciende los puertos de la provincia de Buenos Aires, vienen personas de reconocido nombre internacional”, señaló."
         ],
-        "generated": "2026-12-10T01:30:41.757084+00:00"
+        "generated": "2026-12-10T02:00:44.325751+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
     },
     {
-      "key": "millones turistas viajaron ultimo fin semana largo aunque cayo gasto individual",
-      "title": "Más de 1,5 millones de turistas viajaron durante el último fin de semana largo, aunque cayó el gasto individual",
+      "key": "acoplado desprendio camion provoco grave choque ruta 226 hay 20 heridos",
+      "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-10T01:30:00.486689+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/3362e0109d35dfd888d04798739ca710b9242ad4.jpg",
+      "first_seen": "2026-12-10T02:00:00.409574+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261208122927_choque-balcarce.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Más de 1,5 millones de turistas viajaron durante el último fin de semana largo, aunque cayó el gasto individual",
-          "url": "https://necocheadigital.com/nota/120406/mas-de-1-5-millones-de-turistas-viajaron-durante-el-ultimo-fin-de-semana-largo-aunque-cayo-el-gasto-individual/",
+          "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
+          "url": "https://necocheadigital.com/nota/120399/un-acoplado-se-desprendio-de-un-camion-y-provoco-un-grave-choque-en-la-ruta-226-hay-20-heridos/",
           "published_at": null,
-          "first_seen": "2026-12-10T01:30:00.486689+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El último fin de semana largo de 2026 dejó un balance favorable para el turismo argentino, con alrededor de 1.510.000 personas que se movilizaron por distintos destinos del país durante el feriado por el Día de la Inmaculada Concepción de María. De acuerdo con el informe de la Confederación Argentina de la Mediana Empresa (CAME), la cantidad de turistas creció un 9,6% en comparación con el mismo período del año pasado. En total, los viajeros generaron un movimiento económico de $399.290 millones en alojamiento, gastronomía, transporte, recreación y compras.",
-          "El resultado ubicó al último descanso extendido del calendario entre los tres feriados con mayor movimiento y nivel de gasto del año, junto con Carnaval y Semana Santa. Uno de los factores que favoreció la actividad fue la posibilidad de contar con cuatro jornadas consecutivas de descanso, frente a los tres días del año anterior."
+          "Un grave accidente de tránsito se registró durante la noche del lunes sobre la ruta nacional 226, en cercanías de Balcarce, cuando un acoplado se desprendió de un camión y terminó impactando contra una combi que circulaba en sentido contrario. El siniestro dejó un saldo de 20 personas heridas. El hecho ocurrió a la altura del kilómetro 104, en inmediaciones de la Estancia La Morocha. Según la información difundida por medios de la zona, el camión se desplazaba en dirección a Balcarce cuando, por motivos que se investigan, perdió el acoplado.",
+          "El vehículo terminó chocando contra una combi que viajaba hacia 25 de Mayo y cuyos ocupantes serían oriundos de esa localidad. La magnitud del impacto motivó un importante despliegue de emergencia. En el lugar trabajaron cinco dotaciones de Bomberos Voluntarios, efectivos policiales, personal de Tránsito y equipos de asistencia médica."
         ],
-        "generated": "2026-12-10T01:30:42.412514+00:00"
+        "generated": "2026-12-10T02:00:44.985489+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
     },
     {
-      "key": "rojas destaco esfuerzo temporal importante pudo dar continuidad todos festejos",
-      "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
+      "key": "dulce final lucas silva marco goleada river independiente definira clausura",
+      "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
       "score": 1.1,
       "sources_count": 1,
-      "first_seen": "2026-12-10T01:30:00.486689+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/e43e10813e650d6875ff01863a554116eecc0190.jpg",
+      "first_seen": "2026-12-10T02:00:00.409574+00:00",
+      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207134637_v42dig6qj-1580x750-1.jpg",
       "articles": [
         {
           "portal": "Necochea Digital",
-          "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
-          "url": "https://necocheadigital.com/nota/120398/rojas-destaco-el-esfuerzo-tras-el-temporal-lo-importante-es-que-se-pudo-dar-continuidad-a-todos-los-festejos/",
+          "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
+          "url": "https://necocheadigital.com/nota/120395/de-la-dulce-a-la-final-lucas-silva-marco-en-la-goleada-de-river-ante-independiente-y-definira-el-clausura/",
           "published_at": null,
-          "first_seen": "2026-12-10T01:30:00.486689+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
           "category": null,
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Luego de los destrozos ocasionados por el temporal del domingo, Necochea pudo completar este lunes los festejos por su 145° aniversario con una nueva jornada de actividades en la Plaza Dardo Rocha, que volvió a recibir a numerosas familias y visitantes. La continuidad de la celebración fue posible gracias al trabajo realizado durante las últimas horas por trabajadores municipales, funcionarios, puesteros y distintos sectores vinculados a la organización. Las tareas estuvieron centradas en recuperar los espacios afectados, reparar parte de las instalaciones y garantizar las condiciones necesarias para que el público pudiera disfrutar de las propuestas.",
-          "El intendente Arturo Rojas destacó el esfuerzo colectivo y agradeció a quienes participaron de la recuperación de la plaza. “Con trabajo en conjunto logramos recuperar la plaza y continuar con los festejos”, expresó."
+          "Lucas Silva volvió a vivir una noche inolvidable en el estadio Monumental. El futbolista oriundo de La Dulce ingresó en el segundo tiempo y selló con un cabezazo la aplastante victoria de River Plate por 6-1 sobre Independiente, resultado con el que el equipo dirigido por Leonardo Ponzio sacó boleto a la gran final del Torneo Clausura 2026.",
+          "El juvenil de 19 años, formado futbolísticamente en Deportivo La Dulce y recientemente distinguido en la Fiesta del Deporte, saltó a la cancha a los 11 minutos del complemento en reemplazo de Tobías Andrada, cuando el encuentro estaba 3-1. Sobre el cierre del partido, a los 42 minutos, conectó de cabeza un preciso tiro libre ejecutado en forma de centro por Thiago Almada para vencer a Santiago Mele y decretar cifras definitivas."
         ],
-        "generated": "2026-12-10T01:30:43.064758+00:00"
+        "generated": "2026-12-10T02:00:45.652780+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00"
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
+    },
+    {
+      "key": "puertos rutas comunidad sandra acuna camargo plantea obras priorizar 2040",
+      "title": "Puertos, rutas y comunidad: Sandra Acuña Camargo plantea qué obras priorizar hacia 2040",
+      "score": 0.33,
+      "sources_count": 1,
+      "first_seen": "2026-12-09T12:41:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209094222_large-sandra-camargo-30861ce6b9.png",
+      "articles": [
+        {
+          "portal": "Noticias de Necochea",
+          "title": "Puertos, rutas y comunidad: Sandra Acuña Camargo plantea qué obras priorizar hacia 2040",
+          "url": "https://nden.com.ar/nota/38960/puertos-rutas-y-comunidad-sandra-acuna-camargo-plantea-que-obras-priorizar-hacia-2040",
+          "published_at": "2026-12-09T12:41:00+00:00",
+          "first_seen": "2026-12-10T02:00:00.409574+00:00",
+          "category": null,
+          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209094222_large-sandra-camargo-30861ce6b9.png"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "INFRAESTRUCTURA Y DESARROLLO Puertos, rutas y comunidad: Sandra Acuña Camargo plantea qué obras priorizar hacia 2040"
+        ],
+        "generated": "2026-12-10T02:01:09.581102+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00"
     },
     {
       "key": "josefina serrano presento me escribo primer libro poesia",
       "title": "Josefina Serrano presentó “Me escribo”, su primer libro de poesía",
-      "score": 0.326,
+      "score": 0.172,
       "sources_count": 1,
       "first_seen": "2026-12-09T23:15:51+00:00",
       "image": "https://cdnartic.ar/JSN36t13QLD4X4xRHfJ5UQIYwGY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/josefina_serrano.webp",
@@ -200,16 +246,16 @@
           "Espectáculos y arte Añadir como fuente en Josefina Serrano presentó “Me escribo”, su primer libro de poesía La actividad tuvo lugar en el Centro Cultural, con Darío Vázquez a cargo de la presentación 9 de diciembre de 2026 | 20:15 Josefina Serrano. Presentó su poemario en el Centro Cultural Ads La escritora Josefina Serrano presentó este miércoles su primer libro de poesía, titulado “Me escribo” , en las instalaciones del Centro Cultural de Necochea y Biblioteca Popular Andrés Ferreyra .",
           "La actividad tuvo lugar a las 19 y contó con la participación de Darío Vázquez , quien estuvo a cargo de la presentación. Ads La publicación representa una nueva etapa para Serrano, quien comparte sus escritos a través de las redes sociales bajo el nombre de “ Josefina y unas palabras ” y que ahora incursiona en el formato impreso con una propuesta de carácter íntimo y personal."
         ],
-        "generated": "2026-12-10T01:30:43.556012+00:00"
+        "generated": "2026-12-10T02:00:46.882983+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "porto logra victoria historica liverpool champions league",
       "title": "El Porto logra una victoria histórica ante el Liverpool en la Champions League",
-      "score": 0.322,
+      "score": 0.17,
       "sources_count": 1,
       "first_seen": "2026-12-09T23:05:15+00:00",
       "image": "https://cdnartic.ar/F5SMNgvIBGL_tlgJQHnAJHkQ00I=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/pepe.jpeg",
@@ -229,16 +275,16 @@
           "Deportes nacionales Añadir como fuente en El Porto logra una victoria histórica ante el Liverpool en la Champions League El equipo portugués rompió su racha negativa en un encuentro marcado por el gol de Florian Wirtz y un error defensivo que definió el resultado en Anfield. 9 de diciembre de 2026 | 20:05 Ads En el marco de la sexta jornada de la UEFA Champions League , el FC Porto consiguió una victoria histórica tras quebrar su tabú frente al Liverpool.",
           "El encuentro, disputado en Anfield, se mantuvo equilibrado hasta que el conjunto local logró romper el cero al cumplirse la primera hora de juego. Ads El tanto que abrió el marcador llegó gracias a una jugada individual de Barcola , quien logró superar a dos defensores antes de asistir al internacional alemán Florian Wirtz ."
         ],
-        "generated": "2026-12-10T01:30:44.032888+00:00"
+        "generated": "2026-12-10T02:00:48.127411+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "real madrid clasifica octavos final nueva edicion champions league",
       "title": "Real Madrid clasifica a octavos de final en una nueva edición de la Champions League",
-      "score": 0.321,
+      "score": 0.17,
       "sources_count": 1,
       "first_seen": "2026-12-09T23:04:28+00:00",
       "image": "https://cdnartic.ar/odVqsTYUFCr5FzM2Dkq8C_3Tv4w=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/posiciones_de_champions_league.jpg",
@@ -258,16 +304,16 @@
           "Deportes nacionales Añadir como fuente en Real Madrid clasifica a octavos de final en una nueva edición de la Champions League El equipo español aseguró su lugar en la siguiente fase del torneo continental tras una victoria clave, mientras los protagonistas analizan el rendimiento y la exigencia física del calendario actual. 9 de diciembre de 2026 | 20:04 Ads El Real Madrid clasificó directo a octavos de final de la Champions League, consolidando su posición en una temporada marcada por la alta intensidad competitiva. El conjunto dirigido por el entrenador Mourinho logró un triunfo fundamental que permite al plantel enfocarse en los próximos cruces del certamen europeo.",
           "Ads Tras el encuentro, el jugador Jude Bellingham destacó el esfuerzo colectivo del equipo. Baño frío esta noche seguro, pero un buen partido del equipo y una victoria muy importante para la Champions."
         ],
-        "generated": "2026-12-10T01:30:44.522966+00:00"
+        "generated": "2026-12-10T02:00:49.405868+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "jugadores chelsea fueron expulsados hotel intentar ingresar grupo personas",
       "title": "Jugadores del Chelsea fueron expulsados de un hotel tras intentar ingresar con un grupo de personas",
-      "score": 0.321,
+      "score": 0.169,
       "sources_count": 1,
       "first_seen": "2026-12-09T23:03:30+00:00",
       "image": "https://cdnartic.ar/xGbjUqb1Q5WHwNWATDzVTlV0zH4=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/hotel.jpg",
@@ -287,16 +333,16 @@
           "Deportes nacionales Añadir como fuente en Jugadores del Chelsea fueron expulsados de un hotel tras intentar ingresar con un grupo de personas Los futbolistas Cole Palmer y Morgan Rogers fueron escoltados por la policía fuera del 1 Hotel Mayfair tras un altercado en la recepción durante la madrugada del lunes. 9 de diciembre de 2026 | 20:03 Ads Los jugadores del Chelsea, Cole Palmer y Morgan Rogers , vivieron un confuso episodio durante la madrugada del lunes en Londres.",
           "Según informó The Sun, ambos futbolistas fueron expulsados del 1 Hotel Mayfair tras intentar registrarse en el establecimiento acompañados por un grupo de 12 mujeres y cuatro hombres. Ads El incidente se produjo alrededor de las 5 de la mañana, poco después de que el equipo lograra una victoria por 3-0 frente al Liverpool."
         ],
-        "generated": "2026-12-10T01:30:45.011153+00:00"
+        "generated": "2026-12-10T02:00:50.210533+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "alerta lluvias intensas fuertes rafagas viento 75 km costa bonaerense noche madrugada jueves",
       "title": "Alerta por lluvias intensas y fuertes ráfagas de viento de hasta 75 km/h en la costa bonaerense durante esta noche y la madrugada del jueves",
-      "score": 0.164,
+      "score": 0.086,
       "sources_count": 1,
       "first_seen": "2026-12-09T23:06:39+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/10/tormenta-campo.jpg",
@@ -316,16 +362,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Defensa Civil | Clima Alerta por lluvias intensas y fuertes ráfagas de viento de hasta 75 km/h en la costa bonaerense durante esta noche y la madrugada del jueves El Servicio Meteorológico Nacional y Defensa Civil de la Provincia advirtieron por precipitaciones sostenidas que podrían superar los 100 milímetros de forma puntual.",
           "Hacia la madrugada del jueves 10 el viento rotará al sudoeste, registrando su mayor intensidad entre las 3:00 y las 10:00."
         ],
-        "generated": "2026-12-10T01:30:46.788869+00:00"
+        "generated": "2026-12-10T02:00:51.362413+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.092
     },
     {
       "key": "continua vigente alerta amarilla lluvias intensas necochea quequen",
       "title": "Continúa vigente la alerta amarilla por lluvias intensas para Necochea y Quequén",
-      "score": 0.078,
+      "score": 0.041,
       "sources_count": 2,
       "first_seen": "2026-12-09T11:24:35+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/08/Captura-de-pantalla-2024-08-07-123031.jpg",
@@ -354,16 +400,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | alerta meteorológica | El tiempo Continúa vigente la alerta amarilla por lluvias intensas para Necochea y Quequén ​Según el parte generado a las 18 horas por el Servicio Meteorológico Nacional (SMN), se mantiene el aviso para la noche de este miércoles y la madrugada del jueves. Se prevén precipitaciones persistentes de entre 30 y 50 milímetros, en el marco de un temporal que azota al sudeste de la provincia de Buenos Aires.",
           "Por Redacción TSN 09/12/2026 · 07:47 PM Foto Julio César - Grupo Fotos de Necochea Agregar TSN Necochea en ​En una actualización emitida a las 18 horas de este miércoles 9 de diciembre , el Servicio Meteorológico Nacional (SMN) ratificó la continuidad de la alerta meteorológica de nivel amarillo para Necochea, Quequén y gran parte del sudeste de la provincia de Buenos Aires , alcanzando también a los distritos vecinos de Lobería, San Cayetano y Tres Arroyos ."
         ],
-        "generated": "2026-12-10T01:30:50.965419+00:00"
+        "generated": "2026-12-10T02:00:55.190017+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "meme cannelli joven promesa golf necochense disfruta cada desafio",
       "title": "Meme Cannelli, una joven promesa del golf necochense que disfruta de cada desafío",
-      "score": 0.071,
+      "score": 0.038,
       "sources_count": 1,
       "first_seen": "2026-12-09T22:31:16+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/dea24aa2-65bb-45ad-a835-684e074b89f6.jpg",
@@ -383,16 +429,16 @@
           "La golfista del Necochea Golf Club pasó por los micrófonos de Zoom El Deportivo y repasó su presente deportivo, su reciente victoria en el Abierto de Damas, sus entrenamientos y los objetivos que se plantea a futuro. Con esfuerzo, acompañamiento familiar y muchas ganas de seguir creciendo, proyecta nuevos desafíos dentro y fuera del país. El golf necochense tiene en Esmeralda “Meme” Cannelli a una de sus jóvenes representantes con mayor proyección.",
           "Con entusiasmo, dedicación y un crecimiento sostenido, la jugadora del Necochea Golf Club atraviesa un gran momento deportivo y continúa sumando experiencias en diferentes competencias. En el espacio dedicado al Necochea Golf Club en Zoom El Deportivo, Meme compartió sus sensaciones luego de quedarse con el primer puesto de su categoría en el Abierto de Damas, disputado en los Links de Quequén, una competencia que reunió a alrededor de 90 jugadoras de distintos clubes y ciudades."
         ],
-        "generated": "2026-12-10T01:30:54.723910+00:00"
+        "generated": "2026-12-10T02:00:58.599040+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "hallaron craneo humano cava loberia",
       "title": "Hallaron un cráneo humano en una cava de Lobería",
-      "score": 0.056,
+      "score": 0.03,
       "sources_count": 2,
       "first_seen": "2026-12-09T21:19:19+00:00",
       "image": "https://cdnartic.ar/Vi7zpCBeZD5WAruf_esJeKmvNdk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/encontraron_un_craneo_en_una_cava_cercana_al_cementerio_de_loberia.webp",
@@ -421,16 +467,16 @@
           "Policiales Añadir como fuente en Hallaron un cráneo humano en una cava de Lobería El fiscal José Cipolletti confirmó que se inició una investigación para establecer las circunstancias en que los restos llegaron allí 9 de diciembre de 2026 | 18:19 Investigan el hallazgo de un cráneo Ads Un cráneo humano fue hallado durante la mañana de este miércoles en una de las cavas ubicadas detrás del Matadero Municipal y del Cementerio de Lobería, en un sector que habitualmente es utilizado como basural a cielo abierto. Ads El descubrimiento motivó la intervención policial y el inicio de una investigación judicial para determinar a quién pertenecen los restos óseos y desde cuándo se encontraban en el lugar.",
           "En diálogo con Ecos Diarios, el fiscal José Cipolletti señaló que la investigación se encuentra en una etapa inicial y que todavía resta establecer información fundamental sobre el cráneo."
         ],
-        "generated": "2026-12-10T01:30:33.415895+00:00"
+        "generated": "2026-12-10T02:00:36.629704+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "macabro hallazgo loberia vecinos encontraron craneo humano basural",
       "title": "Macabro hallazgo en Lobería: vecinos encontraron un cráneo humano en un basural",
-      "score": 0.047,
+      "score": 0.025,
       "sources_count": 1,
       "first_seen": "2026-12-09T22:29:02+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/05/patrullerojpg.webp",
@@ -450,16 +496,16 @@
           "TSN Necochea | ‹ VOLVER | Lobería | Investigación Macabro hallazgo en Lobería: vecinos encontraron un cráneo humano en un basural Ocurrió este miércoles por la mañana en las cavas ubicadas detrás del Matadero Municipal y el Cementerio. Los restos evidencian un marcado paso del tiempo y conservaban la dentadura.",
           "Por Redacción TSN 09/12/2026 · 07:29 PM Agregar TSN Necochea en Un fuerte operativo policial y judicial se activó durante la mañana de este miércoles en la vecina localidad de Lobería, luego de que vecinos encontraran un cráneo humano en un sector de cavas ubicado detrás del Matadero Municipal y del Cementerio local . ​El predio, que suele ser utilizado de manera informal como basural a cielo abierto, fue inmediatamente cercado tras el aviso de los habitantes de la zona a las autoridades."
         ],
-        "generated": "2026-12-10T01:30:47.917388+00:00"
+        "generated": "2026-12-10T02:00:52.502212+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.028
     },
     {
       "key": "pino gran porte cayo salon circulo recreativo jubilados parque miguel lillo",
       "title": "Un pino de gran porte cayó sobre el salón del Círculo Recreativo de Jubilados del Parque Miguel Lillo",
-      "score": 0.021,
+      "score": 0.011,
       "sources_count": 3,
       "first_seen": "2026-12-09T11:09:24+00:00",
       "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/581228fb05f4516466ade751d940a52f8afc2b88.jpg",
@@ -497,16 +543,16 @@
           "El pino cayó pesadamente sobre el salón y provocó importantes daños materiales, entre ellos roturas en la mampostería y el cielorraso del edificio. Afortunadamente, no se registraron personas heridas como consecuencia del incidente. En el lugar trabaja personal de Guardaparques, que interviene ante la caída del ejemplar y las consecuencias ocasionadas en las instalaciones. ESTRATEGIA Y FUTURO PORTUARIO Horizonte Portuario 2040: la agenda y los protagonistas del congreso que comienza este jueves en Quequén",
           "El Centro de Jubilados del Parque Lillo sufrió importantes daños luego de que un árbol cayera sobre el techo del establecimiento. El impacto afectó principalmente al sector del salón comedor, donde parte de la estructura del techo quedó destruida. En el interior se observan placas desprendidas y diferentes daños provocados por la caída del árbol."
         ],
-        "generated": "2026-12-10T01:30:38.584247+00:00"
+        "generated": "2026-12-10T02:00:42.290964+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.008
     },
     {
       "key": "operativo sol lanzaria 18 necochea",
       "title": "El Operativo Sol se lanzaría el 18 en Necochea",
-      "score": 0.005,
+      "score": 0.002,
       "sources_count": 2,
       "first_seen": "2026-12-09T19:35:27+00:00",
       "image": "https://cdnartic.ar/0GrjulFgWmqECRVv5tGL38inOec=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2023/12/operativo_sol_mar_del_plata_2.jpg",
@@ -535,16 +581,16 @@
           "La ciudad Añadir como fuente en El Operativo Sol se lanzaría el 18 en Necochea Desde el municipio trabajan con gobernación sobre los detalles de este acto. Podría estar presente el gobernador Axel Kicillof. 9 de diciembre de 2026 | 16:35 Sede.",
           "Necochea podría ser el lugar donde se lance el Operativo Sol 2027 Ads El Operativo Sol se estaría lanzando en Necochea el próximo 18 de este mes , si el tiempo acompaña, confirmaron desde la Municipalidad de Necochea, aunque por el momento se desconoce en qué lugar se hará. Ads La primera información se dio en la comisión de Seguridad del Concejo Deliberante , cuando el secretario de Gobierno, Jorge Martínez , expresó en potencial que había chances que este acto de la fuerza de seguridad provincial se realice en nuestra ciudad. Luego de unos días, el mismo Martínez le confirmó a Ecos Diarios que “estaba confirmada la fecha, pero depende del clima”."
         ],
-        "generated": "2026-12-10T01:30:35.132729+00:00"
+        "generated": "2026-12-10T02:00:38.584243+00:00"
       },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.003
+      "apariciones": 13,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.001
     },
     {
       "key": "banda envion quequen brillo 145 aniversario necochea como simbolo inclusion crecimiento colectivo",
       "title": "La banda del Envión Quequén brilló en el 145° aniversario de Necochea como símbolo de inclusión y crecimiento colectivo",
-      "score": 0.004,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-09T20:55:13+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/09-12-FOTO-Envion-en-el-Aniversario.webp",
@@ -564,11 +610,11 @@
           "TSN Necochea | ‹ VOLVER | Generales | En la Plaza La banda del Envión Quequén brilló en el 145° aniversario de Necochea como símbolo de inclusión y crecimiento colectivo El grupo musical, integrado por 17 jóvenes y nacido en marzo de este año, se presentó en el escenario central de la Plaza Dardo Rocha. El profesor Siro Oba destacó el aprendizaje de los chicos y el acompañamiento institucional para sostener el taller.",
           "Por Redacción TSN 09/12/2026 · 05:55 PM Agregar TSN Necochea en Entre los distintos espectáculos artísticos que formaron parte de los festejos por el 145° aniversario de Necochea , la presentación de la banda del Envión Quequén ocupó un lugar especial sobre el escenario central de la Plaza Dardo Rocha . Nacido en marzo de este año como un taller de formación, el proyecto logró consolidarse en pocos meses como un espacio de aprendizaje, integración y pertenencia para 17 integrantes , en su mayoría jóvenes."
         ],
-        "generated": "2026-12-10T01:30:52.385940+00:00"
+        "generated": "2026-12-10T02:00:56.618000+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
-      "penalizacion": 0.005
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "15 metros 860 luces encendieron arbol navidad plaza dardo rocha",
@@ -602,10 +648,10 @@
           "Memoria e historia local A 25 años de los Juicios por la Verdad, convocan a un encuentro en el Concejo Finalmente se encendieron las luces del árbol de Navidad instalado en la Plaza Dardo Rocha, en uno de los momentos más esperados de la previa de las fiestas en Necochea. Vecinos y familias se acercaron al lugar para acompañar el encendido y disfrutar de la postal navideña en pleno centro de la ciudad.",
           "La actividad pudo concretarse pese a las condiciones climáticas inestables que marcaron la jornada y que obligaron a realizar el encendido con cierta rapidez. El momento llegó justo a tiempo: pocos minutos después de que el árbol quedara completamente iluminado comenzó a llover sobre la ciudad. La llegada de la lluvia obligó a acelerar el cierre de la actividad y el retiro de quienes todavía permanecían en la plaza."
         ],
-        "generated": "2026-12-10T01:30:57.733621+00:00"
+        "generated": "2026-12-10T02:01:01.065406+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -631,10 +677,10 @@
           "TSN Necochea | ‹ VOLVER | Locales | árbol caído | Temporal Operativo en el Parque Miguel Lillo para retirar un árbol caído sobre el Centro de Jubilados Personal del Corralón Municipal trabaja en el despeje del techo del salón comedor con el objetivo de evaluar los daños estructurales y avanzar con las reparaciones. Por Redacción TSN 09/12/2026 · 03:43 PM Agregar TSN Necochea en ​Personal operativo del Corralón Municipal lleva adelante un despliegue en el Parque Miguel Lillo con el fin de remover el árbol que cayó sobre las instalaciones del Centro de Jubilados ubicado en ese sector de la ciudad.",
           "​De acuerdo con lo informado oficialmente, el ejemplar impactó directamente sobre el techo del salón comedor de la entidad. Ante esta situación, las cuadrillas comunales intervienen en el lugar para asegurar el área y ejecutar las maniobras necesarias para retirar la estructura arbórea sin comprometer aún más la cubierta."
         ],
-        "generated": "2026-12-10T01:30:58.855077+00:00"
+        "generated": "2026-12-10T02:01:02.204158+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -659,10 +705,10 @@
         "paragraphs": [
           "ESTRATEGIA Y FUTURO PORTUARIO Horizonte Portuario 2040: la agenda y los protagonistas del congreso que comienza este jueves en Quequén"
         ],
-        "generated": "2026-12-10T01:30:59.524295+00:00"
+        "generated": "2026-12-10T02:01:03.205832+00:00"
       },
-      "apariciones": 24,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 25,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -688,10 +734,10 @@
           "La concejal María José Hegui, de Nueva Necochea, analizó la puesta en marcha de la normativa que regula la actividad de cuidacoches y planteó la necesidad de avanzar con un registro, identificación visible y mecanismos de control antes de aplicar plenamente las restricciones en las zonas alcanzadas por el Estacionamiento Medido. Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, María José Hegui, concejal de Nueva Necochea , se refirió al conflicto generado alrededor de la aplicación de la ordenanza vinculada con los cuidacoches y sostuvo que la discusión debe contemplar tanto la necesidad de ordenar la actividad como la situación social de quienes dependen de ella para subsistir.",
           "El tema se encuentra actualmente en plena implementación."
         ],
-        "generated": "2026-12-10T01:31:01.934737+00:00"
+        "generated": "2026-12-10T02:01:05.477702+00:00"
       },
-      "apariciones": 26,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 27,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -717,10 +763,10 @@
           "El Cuerpo de Danzas de la Sociedad Española de Socorros Mutuos de Necochea presentará este sábado 12 de diciembre, a las 21, su espectáculo de cierre de año. Cerca de 50 bailarinas, desde niñas de tres años hasta adultas, recorrerán distintas expresiones de la danza española en una gala que resume tres décadas de enseñanza, aprendizaje y vínculos construidos alrededor del baile.",
           "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Lorena Fernández, profesora del Cuerpo de Danzas de la Sociedad Española de Socorros Mutuos de Necochea, junto a Pilar Pitoco , anticipó la presentación de “Reliquia, un legado que el tiempo no puede borrar” , que tendrá lugar este sábado 12 de diciembre a las 21 en el Cine Teatro París. El nombre elegido para el espectáculo no apunta solamente a lo antiguo o tradicional."
         ],
-        "generated": "2026-12-10T01:31:04.371443+00:00"
+        "generated": "2026-12-10T02:01:07.425788+00:00"
       },
-      "apariciones": 26,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 27,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -745,10 +791,10 @@
         "paragraphs": [
           "ESTRATEGIA Y FUTURO PORTUARIO Horizonte Portuario 2040: la agenda y los protagonistas del congreso que comienza este jueves en Quequén"
         ],
-        "generated": "2026-12-10T01:31:05.060468+00:00"
+        "generated": "2026-12-10T02:01:08.123237+00:00"
       },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 28,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -773,10 +819,10 @@
         "paragraphs": [
           "Memoria e historia local A 25 años de los Juicios por la Verdad, convocan a un encuentro en el Concejo"
         ],
-        "generated": "2026-12-10T01:31:05.748042+00:00"
+        "generated": "2026-12-10T02:01:08.859454+00:00"
       },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 28,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -802,10 +848,10 @@
           "El defensor de Villa Díaz Vélez pasó por Zoom El Deportivo y dejó una charla distendida, con anécdotas, humor y reflexiones sobre la final ante Independiente de San Cayetano. Habló de su recorrido por distintos puestos, el crecimiento del equipo, el respaldo familiar y la ilusión de definir el campeonato en casa. Hay jugadores que se destacan por su rendimiento dentro de la cancha y otros que, además, se convierten en referentes por su trayectoria y personalidad.",
           "Jonathan “Pancho” Ríos reúne esas características en Villa Díaz Vélez, donde se ha consolidado como una pieza importante de la estructura defensiva y protagonista de una nueva definición liguista. Después del empate sin goles frente a Independiente de San Cayetano, en el primer encuentro de la final del campeonato, Ríos visitó los estudios de Nec Radio y protagonizó una entrevista que dejó mucho más que el análisis futbolístico del partido."
         ],
-        "generated": "2026-12-10T01:31:08.099823+00:00"
+        "generated": "2026-12-10T02:01:11.684566+00:00"
       },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 30,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -831,10 +877,10 @@
           "Luego de conseguir el ascenso a la categoría A de la Liga Necochea de Fútbol, Juan Pablo Ledesma, realizó un balance de una temporada que superó las expectativas iniciales. El presidente de la institución, destacó el trabajo de Pablo Fernández, la consolidación de los juveniles, el sentido de pertenencia y el crecimiento de otras disciplinas. Además, adelantó que para el próximo año la meta será conformar un plantel competitivo y pelear por el título.",
           "El ascenso a la categoría A fue el gran premio para Gimnasia en una temporada que comenzó con otras expectativas. Lo que desde la dirigencia se había planteado como un año de transición terminó con un logro deportivo muy importante y, fundamentalmente, con la consolidación de una base de jóvenes futbolistas formados en la institución."
         ],
-        "generated": "2026-12-10T01:31:10.394567+00:00"
+        "generated": "2026-12-10T02:01:13.864778+00:00"
       },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 30,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     },
     {
@@ -860,10 +906,10 @@
           "El Intendente Arturo Rojas encabezó la jornada de cierre de los festejos, agradeciendo la colaboración de municipios, trabajadores, puesteros y comerciantes que permitieron recuperar los espacios afectados por la lluvia del domingo. Tras el temporal que azotó la ciudad el pasado domingo, la administración municipal, junto a los empleados, puesteros y diversos actores de la fiesta, logró restablecer la Plaza Dardo Rocha y reanudar las celebraciones del 145° aniversario de Necochea. La reprogramación, facilitada por el día no laborable, permitió concluir la conmemoración con actividades artísticas, gastronómicas, ferias y zonas de recreación para toda la familia.",
           "Corte de la torta y participación popular El tradicional corte de la torta volvió a reunir a vecinos y visitantes. El intendente Rojas, acompañado por su equipo de gobierno, repartió porciones de una torta de 145 kg, una por cada año de historia de la ciudad."
         ],
-        "generated": "2026-12-10T01:31:11.470553+00:00"
+        "generated": "2026-12-10T02:01:14.971043+00:00"
       },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-10T01:30:00.486689+00:00",
+      "apariciones": 17,
+      "ultima_impresion": "2026-12-10T02:00:00.409574+00:00",
       "penalizacion": 0.0
     }
   ]
