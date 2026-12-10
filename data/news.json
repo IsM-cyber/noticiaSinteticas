@@ -1,395 +1,507 @@
 {
-  "generated_at": "2026-12-10T09:00:00.981080+00:00",
-  "article_count": 120,
+  "generated_at": "2026-12-10T18:53:39.903895+00:00",
+  "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
-      "key": "necochea sera sede lanzamiento operativo sol sol proximo 18 diciembre",
-      "title": "Necochea será sede del lanzamiento del Operativo Sol a Sol el próximo 18 de diciembre",
-      "score": 1.688,
+      "key": "operativo preventivo quequen secuestraron arma blanca identificaron joven requerido justicia",
+      "title": "Operativo preventivo en Quequén: secuestraron un arma blanca e identificaron a un joven requerido por la justicia",
+      "score": 2.12,
       "sources_count": 2,
-      "first_seen": "2026-12-10T03:42:00+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261209075957_27-12-foto-presentacion-operativo-sol-a-sol-2024-03.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Necochea será sede del lanzamiento del Operativo Sol a Sol el próximo 18 de diciembre",
-          "url": "https://necocheadigital.com/nota/120404/necochea-sera-sede-del-lanzamiento-del-operativo-sol-a-sol-el-proximo-18-de-diciembre/",
-          "published_at": null,
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": null
-        },
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Necochea recibiría hasta 140 policías y sería sede del lanzamiento del Operativo Sol",
-          "url": "https://nden.com.ar/nota/38970/necochea-recibiria-hasta-140-policias-y-seria-sede-del-lanzamiento-del-operativo-sol",
-          "published_at": "2026-12-10T03:42:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/a5cf7da13145dfdb83a3a703de171d51faa1c73b.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Necochea será el escenario del lanzamiento del Operativo Sol a Sol, el dispositivo de seguridad que el Gobierno de la provincia de Buenos Aires despliega cada verano en los principales destinos turísticos. El acto de presentación se realizará el próximo 18 de diciembre y marcará el inicio del refuerzo policial previsto para la temporada.",
-          "El secretario de Gobierno municipal, Jorge Martínez, confirmó la fecha y adelantó que se espera la llegada de entre 120 y 140 efectivos policiales, que tendrán como objetivo fortalecer las tareas de prevención y seguridad durante los meses de mayor movimiento turístico. En declaraciones a Estación K2, el funcionario también manifestó sus expectativas por la posible presencia del gobernador bonaerense, Axel Kicillof, en el acto que se desarrollará en Necochea."
-        ],
-        "generated": "2026-12-10T09:00:35.734684+00:00"
-      },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
-    },
-    {
-      "key": "evento trasciende puertos provincia povilaitis destaco convocatoria horizonte portuario 2040",
-      "title": "“Es un evento que trasciende los puertos de la provincia”: Povilaitis destacó la convocatoria de Horizonte Portuario 2040",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T09:00:00.981080+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/4703e7b1c558d5c73828f222ca3ba2d5194a7a00.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "“Es un evento que trasciende los puertos de la provincia”: Povilaitis destacó la convocatoria de Horizonte Portuario 2040",
-          "url": "https://necocheadigital.com/nota/120405/es-un-evento-que-trasciende-los-puertos-de-la-provincia-povilaitis-destaco-la-convocatoria-de-horizonte-portuario-2040/",
-          "published_at": null,
-          "first_seen": "2026-12-10T09:00:00.981080+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Puerto Quequén se prepara para recibir este jueves el congreso internacional “Horizonte Portuario 2040”, un encuentro que reunirá a representantes del sistema portuario, especialistas, empresarios y autoridades nacionales y provinciales para debatir sobre los desafíos y las perspectivas de la actividad marítima y logística. En diálogo con Ecos Diarios, el presidente del Consorcio de Gestión de Puerto Quequén, Ernesto Povilaitis Giovazzino, expresó su satisfacción por la convocatoria alcanzada antes del inicio de la actividad. “Para nosotros es un honor que se haya elegido a Puerto Quequén como anfitrión de este evento”, manifestó.",
-          "Además, destacó que ya hay más de 80 personas inscriptas y remarcó la participación de referentes de reconocimiento internacional. “Es un evento que trasciende los puertos de la provincia de Buenos Aires, vienen personas de reconocido nombre internacional”, señaló."
-        ],
-        "generated": "2026-12-10T09:00:36.387095+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00"
-    },
-    {
-      "key": "millones turistas viajaron ultimo fin semana largo aunque cayo gasto individual",
-      "title": "Más de 1,5 millones de turistas viajaron durante el último fin de semana largo, aunque cayó el gasto individual",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T09:00:00.981080+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/3362e0109d35dfd888d04798739ca710b9242ad4.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Más de 1,5 millones de turistas viajaron durante el último fin de semana largo, aunque cayó el gasto individual",
-          "url": "https://necocheadigital.com/nota/120406/mas-de-1-5-millones-de-turistas-viajaron-durante-el-ultimo-fin-de-semana-largo-aunque-cayo-el-gasto-individual/",
-          "published_at": null,
-          "first_seen": "2026-12-10T09:00:00.981080+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El último fin de semana largo de 2026 dejó un balance favorable para el turismo argentino, con alrededor de 1.510.000 personas que se movilizaron por distintos destinos del país durante el feriado por el Día de la Inmaculada Concepción de María. De acuerdo con el informe de la Confederación Argentina de la Mediana Empresa (CAME), la cantidad de turistas creció un 9,6% en comparación con el mismo período del año pasado. En total, los viajeros generaron un movimiento económico de $399.290 millones en alojamiento, gastronomía, transporte, recreación y compras.",
-          "El resultado ubicó al último descanso extendido del calendario entre los tres feriados con mayor movimiento y nivel de gasto del año, junto con Carnaval y Semana Santa. Uno de los factores que favoreció la actividad fue la posibilidad de contar con cuatro jornadas consecutivas de descanso, frente a los tres días del año anterior."
-        ],
-        "generated": "2026-12-10T09:00:37.042858+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00"
-    },
-    {
-      "key": "acoplado desprendio camion provoco grave choque ruta 226 hay 20 heridos",
-      "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T09:00:00.981080+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261208122927_choque-balcarce.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Un acoplado se desprendió de un camión y provocó un grave choque en la ruta 226: hay 20 heridos",
-          "url": "https://necocheadigital.com/nota/120399/un-acoplado-se-desprendio-de-un-camion-y-provoco-un-grave-choque-en-la-ruta-226-hay-20-heridos/",
-          "published_at": null,
-          "first_seen": "2026-12-10T09:00:00.981080+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Un grave accidente de tránsito se registró durante la noche del lunes sobre la ruta nacional 226, en cercanías de Balcarce, cuando un acoplado se desprendió de un camión y terminó impactando contra una combi que circulaba en sentido contrario. El siniestro dejó un saldo de 20 personas heridas. El hecho ocurrió a la altura del kilómetro 104, en inmediaciones de la Estancia La Morocha. Según la información difundida por medios de la zona, el camión se desplazaba en dirección a Balcarce cuando, por motivos que se investigan, perdió el acoplado.",
-          "El vehículo terminó chocando contra una combi que viajaba hacia 25 de Mayo y cuyos ocupantes serían oriundos de esa localidad. La magnitud del impacto motivó un importante despliegue de emergencia. En el lugar trabajaron cinco dotaciones de Bomberos Voluntarios, efectivos policiales, personal de Tránsito y equipos de asistencia médica."
-        ],
-        "generated": "2026-12-10T09:00:37.669054+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00"
-    },
-    {
-      "key": "rojas destaco esfuerzo temporal importante pudo dar continuidad todos festejos",
-      "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T09:00:00.981080+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/e43e10813e650d6875ff01863a554116eecc0190.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "Rojas destacó el esfuerzo tras el temporal: “Lo importante es que se pudo dar continuidad a todos los festejos”",
-          "url": "https://necocheadigital.com/nota/120398/rojas-destaco-el-esfuerzo-tras-el-temporal-lo-importante-es-que-se-pudo-dar-continuidad-a-todos-los-festejos/",
-          "published_at": null,
-          "first_seen": "2026-12-10T09:00:00.981080+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Luego de los destrozos ocasionados por el temporal del domingo, Necochea pudo completar este lunes los festejos por su 145° aniversario con una nueva jornada de actividades en la Plaza Dardo Rocha, que volvió a recibir a numerosas familias y visitantes. La continuidad de la celebración fue posible gracias al trabajo realizado durante las últimas horas por trabajadores municipales, funcionarios, puesteros y distintos sectores vinculados a la organización. Las tareas estuvieron centradas en recuperar los espacios afectados, reparar parte de las instalaciones y garantizar las condiciones necesarias para que el público pudiera disfrutar de las propuestas.",
-          "El intendente Arturo Rojas destacó el esfuerzo colectivo y agradeció a quienes participaron de la recuperación de la plaza. “Con trabajo en conjunto logramos recuperar la plaza y continuar con los festejos”, expresó."
-        ],
-        "generated": "2026-12-10T09:00:38.300709+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00"
-    },
-    {
-      "key": "dulce final lucas silva marco goleada river independiente definira clausura",
-      "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
-      "score": 1.1,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T09:00:00.981080+00:00",
-      "image": "https://necocheadigital.com/uploads/noticias/2/2026/12/20261207134637_v42dig6qj-1580x750-1.jpg",
-      "articles": [
-        {
-          "portal": "Necochea Digital",
-          "title": "De La Dulce a la final: Lucas Silva marcó en la goleada de River ante Independiente y definirá el Clausura",
-          "url": "https://necocheadigital.com/nota/120395/de-la-dulce-a-la-final-lucas-silva-marco-en-la-goleada-de-river-ante-independiente-y-definira-el-clausura/",
-          "published_at": null,
-          "first_seen": "2026-12-10T09:00:00.981080+00:00",
-          "category": null,
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Lucas Silva volvió a vivir una noche inolvidable en el estadio Monumental. El futbolista oriundo de La Dulce ingresó en el segundo tiempo y selló con un cabezazo la aplastante victoria de River Plate por 6-1 sobre Independiente, resultado con el que el equipo dirigido por Leonardo Ponzio sacó boleto a la gran final del Torneo Clausura 2026.",
-          "El juvenil de 19 años, formado futbolísticamente en Deportivo La Dulce y recientemente distinguido en la Fiesta del Deporte, saltó a la cancha a los 11 minutos del complemento en reemplazo de Tobías Andrada, cuando el encuentro estaba 3-1. Sobre el cierre del partido, a los 42 minutos, conectó de cabeza un preciso tiro libre ejecutado en forma de centro por Thiago Almada para vencer a Santiago Mele y decretar cifras definitivas."
-        ],
-        "generated": "2026-12-10T09:00:38.944700+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00"
-    },
-    {
-      "key": "hallaron craneo humano cava loberia",
-      "title": "Hallaron un cráneo humano en una cava de Lobería",
-      "score": 1.086,
-      "sources_count": 2,
-      "first_seen": "2026-12-09T21:19:19+00:00",
-      "image": "https://cdnartic.ar/Vi7zpCBeZD5WAruf_esJeKmvNdk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/encontraron_un_craneo_en_una_cava_cercana_al_cementerio_de_loberia.webp",
+      "first_seen": "2026-12-10T14:14:21+00:00",
+      "image": "https://cdnartic.ar/XEQSaeg-BPUjcHBlNxVhst81PQs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/detenido_en_quequen.webp",
       "articles": [
         {
           "portal": "Ecos Diarios",
-          "title": "Hallaron un cráneo humano en una cava de Lobería",
-          "url": "https://elecos.com.ar/hallaron-un-craneo-humano-en-una-cava-de-loberia",
-          "published_at": "2026-12-09T21:19:19+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
+          "title": "Operativo preventivo en Quequén: secuestraron un arma blanca e identificaron a un joven requerido por la justicia",
+          "url": "https://elecos.com.ar/operativo-preventivo-en-quequen-secuestraron-un-arma-blanca-e-identificaron-a-un-joven-requerido-por-la-justicia",
+          "published_at": "2026-12-10T14:14:21+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
           "category": "13",
-          "image": "https://cdnartic.ar/Vi7zpCBeZD5WAruf_esJeKmvNdk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/encontraron_un_craneo_en_una_cava_cercana_al_cementerio_de_loberia.webp"
+          "image": "https://cdnartic.ar/XEQSaeg-BPUjcHBlNxVhst81PQs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/detenido_en_quequen.webp"
         },
         {
-          "portal": "Noticias de Necochea",
-          "title": "Hallaron un cráneo humano en Lobería: lo analizará un equipo de antropología forense",
-          "url": "https://nden.com.ar/nota/38967/hallaron-un-craneo-humano-en-loberia-lo-analizara-un-equipo-de-antropologia-forense",
-          "published_at": "2026-12-09T22:28:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209193501_whatsapp-image-2026-12-09-at-1-41-38-pm-1.jpg"
+          "portal": "TSN Necochea",
+          "title": "Operativo preventivo en Quequén: secuestraron un arma blanca e identificaron a un joven requerido por la justicia",
+          "url": "https://tsnnecochea.com.ar/locales/operativo-preventivo-en-quequen-secuestraron-un-arma-blanca-e-identificaron-a-un-joven-requerido-por-la-justicia-244684/",
+          "published_at": "2026-12-10T16:20:15+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "arma blanca",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-10.57.15.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Policiales Añadir como fuente en Hallaron un cráneo humano en una cava de Lobería El fiscal José Cipolletti confirmó que se inició una investigación para establecer las circunstancias en que los restos llegaron allí 9 de diciembre de 2026 | 18:19 Investigan el hallazgo de un cráneo Ads Un cráneo humano fue hallado durante la mañana de este miércoles en una de las cavas ubicadas detrás del Matadero Municipal y del Cementerio de Lobería, en un sector que habitualmente es utilizado como basural a cielo abierto. Ads El descubrimiento motivó la intervención policial y el inicio de una investigación judicial para determinar a quién pertenecen los restos óseos y desde cuándo se encontraban en el lugar.",
-          "En diálogo con Ecos Diarios, el fiscal José Cipolletti señaló que la investigación se encuentra en una etapa inicial y que todavía resta establecer información fundamental sobre el cráneo."
+          "Policiales Añadir como fuente en Operativo preventivo en Quequén: secuestraron un arma blanca e identificaron a un joven requerido por la justicia Efectivos del Comando de Patrullas interceptaron a un hombre de 23 años que portaba una cuchilla de 25 centímetros y descubrieron que poseía un pedido de captura activo emitido por el Tribunal Criminal N.º 1 de Necochea. 10 de diciembre de 2026 | 11:14 Aprehensión.",
+          "La policía identificó a un joven que portaba una cuchilla, mientras circulaba por la vía pública | PH: Ecos Diarios Ads En el marco de las tareas de prevención del delito que se desarrollan de manera cotidiana en la vía pública, personal del Comando de Patrullas llevó a cabo un procedimiento de rutina en la ciudad de Quequén. Durante las recorridas preventivas, los agentes identificaron a un joven de 23 años que circulaba por la zona, cuya actitud llamó la atención de los uniformados."
         ],
-        "generated": "2026-12-10T09:00:40.139518+00:00"
+        "generated": "2026-12-10T18:54:38.081770+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "loberia inaugurara isla servicios gaucho tendra nuevo espacio",
-      "title": "Lobería inaugurará una isla de servicios en El Gaucho: qué tendrá el nuevo espacio",
-      "score": 0.667,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T04:08:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261210011017_fb-img-1796875556815.jpg",
+      "key": "trail running sofia girado logro podio cruce saucony 2026",
+      "title": "Trail Running: Sofía Girado logró el podio en El Cruce Saucony 2026",
+      "score": 2.016,
+      "sources_count": 2,
+      "first_seen": "2026-12-10T13:38:13+00:00",
+      "image": "https://cdnartic.ar/t0b9ClqT6L6IEoXbNMxRiSmQzjo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/sofia_girado_el_cruce_saucony_2026_1.webp",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Lobería inaugurará una isla de servicios en El Gaucho: qué tendrá el nuevo espacio",
-          "url": "https://nden.com.ar/nota/38974/loberia-inaugurara-una-isla-de-servicios-en-el-gaucho-que-tendra-el-nuevo-espacio",
-          "published_at": "2026-12-10T04:08:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261210011017_fb-img-1796875556815.jpg"
+          "portal": "Ecos Diarios",
+          "title": "Trail Running: Sofía Girado logró el podio en El Cruce Saucony 2026",
+          "url": "https://elecos.com.ar/trail-running-sofia-girado-logro-el-podio-en-el-cruce-saucony-2026",
+          "published_at": "2026-12-10T13:38:13+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "11",
+          "image": "https://cdnartic.ar/t0b9ClqT6L6IEoXbNMxRiSmQzjo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/sofia_girado_el_cruce_saucony_2026_1.webp"
+        },
+        {
+          "portal": "TSN Necochea",
+          "title": "La necochense Sofía Girado se subió al podio de El Cruce Saucony 2026",
+          "url": "https://tsnnecochea.com.ar/deportes/la-necochense-sofia-girado-se-subio-al-podio-de-el-cruce-saucony-2026-244676/",
+          "published_at": "2026-12-10T15:59:06+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Atleta",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-Sofia-Girado-podio-scaled.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Seguridad para el verano 2026-2027 Necochea recibiría hasta 140 policías y sería sede del lanzamiento del Operativo Sol"
+          "Deportes locales Añadir como fuente en Trail Running: Sofía Girado logró el podio en El Cruce Saucony 2026 La atleta de Necochea fue tercera en su categoría y 11ª entre las mujeres. Manuel Servat también completó la prueba 10 de diciembre de 2026 | 10:38 Sofía Girado, en el tercer lugar del podio dentro del grupo 3 del Cruce Saucony 2026 Ads La necochense Sofía Girado tuvo una destacada actuación en El Cruce Saucony 2026, una de las competencias de trail running más exigentes y convocantes del continente, que reunió a cerca de 6.000 corredores en San Carlos de Bariloche .",
+          "La atleta local completó las tres etapas correspondientes al Grupo 3 y alcanzó el tercer puesto en la categoría femenina de 30 a 34 años, además de ubicarse entre las mejores participantes de la clasificación general. Ads Girado registró un tiempo acumulado de 12 horas, 38 minutos y 32 segundos para completar el recorrido."
         ],
-        "generated": "2026-12-10T09:00:45.297939+00:00"
+        "generated": "2026-12-10T18:54:40.327725+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "navidad banco provincia descuentos 35 financiacion 24 cuotas interes",
-      "title": "Navidad con Banco Provincia: descuentos del 35% y financiación en 24 cuotas sin interés",
-      "score": 0.656,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T03:56:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261210005623_images-63.jpg",
+      "key": "ejecutivo municipal necochea envio concejo deliberante proyecto ordenanza fiscal impositiva 2027",
+      "title": "El Ejecutivo municipal de Necochea envió al Concejo Deliberante el proyecto de Ordenanza de la Fiscal Impositiva 2027",
+      "score": 1.727,
+      "sources_count": 2,
+      "first_seen": "2026-12-10T11:46:42+00:00",
+      "image": "https://cdnartic.ar/ayW7BUcbcx-4TCNJPbxYO4p-6BQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/04/municipalidad_de_necochea_1.jpeg",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Navidad con Banco Provincia: descuentos del 35% y financiación en 24 cuotas sin interés",
-          "url": "https://nden.com.ar/nota/38973/navidad-con-banco-provincia-descuentos-del-35-y-financiacion-en-24-cuotas-sin-interes",
-          "published_at": "2026-12-10T03:56:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261210005623_images-63.jpg"
+          "portal": "Ecos Diarios",
+          "title": "El Ejecutivo municipal de Necochea envió al Concejo Deliberante el proyecto de Ordenanza de la Fiscal Impositiva 2027",
+          "url": "https://elecos.com.ar/el-ejecutivo-municipal-de-necochea-envio-al-concejo-deliberante-la-fiscal-impositiva-2027",
+          "published_at": "2026-12-10T11:46:42+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/ayW7BUcbcx-4TCNJPbxYO4p-6BQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/04/municipalidad_de_necochea_1.jpeg"
+        },
+        {
+          "portal": "TSN Necochea",
+          "title": "Fiscal Impositiva 2027: los cambios clave que propone el Ejecutivo de Necochea",
+          "url": "https://tsnnecochea.com.ar/locales/fiscal-impositiva-2027-los-cambios-clave-que-propone-el-ejecutivo-de-necochea-244671/",
+          "published_at": "2026-12-10T15:47:06+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "concejo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/08/Municipalidad-Necochea.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Seguridad para el verano 2026-2027 Necochea recibiría hasta 140 policías y sería sede del lanzamiento del Operativo Sol"
+          "La ciudad Añadir como fuente en El Ejecutivo municipal de Necochea envió al Concejo Deliberante el proyecto de Ordenanza de la Fiscal Impositiva 2027 Propone cambios en la Tasa Rural, los Derechos de Construcción y las patentes 10 de diciembre de 2026 | 08:46 Análisis. El Ejecutivo municipal envió la Fiscal Impositiva al Concejo Deliberante para que sea analizada y luego tratada en la prórroga de sesiones ordinarias.",
+          "Ads El Departamento Ejecutivo municipal de Necochea envió al Concejo Deliberante un proyecto de modificación de la Ordenanza Fiscal Impositiva para el ejercicio 2027, que deberá ser analizado y tratado por los concejales. Entre las principales modificaciones propuestas se encuentran la afectación del 70% de la Tasa por Servicios Rurales, la reducción de los Derechos de Construcción y la exención del pago de patentes para vehículos con una antigüedad igual o superior a los 30 años ."
         ],
-        "generated": "2026-12-10T09:00:45.955458+00:00"
+        "generated": "2026-12-10T18:54:41.953568+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "18 oros delegacion necochea region gano 45 medallas mar plata",
-      "title": "Con 18 oros, una delegación de Necochea y la región ganó 45 medallas en Mar del Plata",
-      "score": 0.651,
+      "key": "simpson regresan cine nueva pelicula parodia marvel",
+      "title": "Los Simpson regresan al cine con una nueva película y parodia a Marvel",
+      "score": 1.278,
       "sources_count": 1,
-      "first_seen": "2026-12-10T03:51:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/0ad7049cdef220156e2bd8ec0705271cb664a6dc.jpg",
+      "first_seen": "2026-12-10T18:41:06+00:00",
+      "image": "https://cdnartic.ar/uigP1hRMHd9RtkhEzFwRJNO3P7k=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/homero.webp",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Con 18 oros, una delegación de Necochea y la región ganó 45 medallas en Mar del Plata",
-          "url": "https://nden.com.ar/nota/38972/con-18-oros-una-delegacion-de-necochea-y-la-region-gano-45-medallas-en-mar-del-plata",
-          "published_at": "2026-12-10T03:51:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/0ad7049cdef220156e2bd8ec0705271cb664a6dc.jpg"
+          "portal": "Ecos Diarios",
+          "title": "Los Simpson regresan al cine con una nueva película y parodia a Marvel",
+          "url": "https://elecos.com.ar/los-simpson-regresan-al-cine-con-una-nueva-pelicula-y-parodia-a-marvel",
+          "published_at": "2026-12-10T18:41:06+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/uigP1hRMHd9RtkhEzFwRJNO3P7k=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/homero.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Seguridad para el verano 2026-2027 Necochea recibiría hasta 140 policías y sería sede del lanzamiento del Operativo Sol"
+          "Espectáculos y arte Añadir como fuente en Los Simpson regresan al cine con una nueva película y parodia a Marvel Disney y 20th Century Studios confirmaron el estreno de The Simpsons vs. The Future para el 3 de septiembre de 2027 y presentaron un primer adelanto que parodia al universo de superhéroes. 10 de diciembre de 2026 | 15:41 Homero como Capitán América en Los Simpson contra el futuro: la película.",
+          "Ads A casi 20 años de su primera incursión en la pantalla grande, la familia amarilla regresará al cine con una nueva producción titulada The Simpsons vs. El anuncio fue realizado por Disney y 20th Century Studios , quienes compartieron el primer tráiler oficial de la cinta, la cual tiene fecha de estreno confirmada para el 3 de septiembre de 2027. Ads El adelanto, de un minuto de duración, presenta una parodia del universo de Marvel y referencias a la próxima película Avengers: Doomsday."
         ],
-        "generated": "2026-12-10T09:00:46.628080+00:00"
+        "generated": "2026-12-10T18:54:42.518333+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "estudiar mudarse necochea quequen 2027",
-      "title": "Qué estudiar sin mudarse de Necochea o Quequén en 2027",
-      "score": 0.439,
+      "key": "barrios cardozo terminal pesquera integral sitio puerto quequen no otras partes argentina",
+      "title": "Barrios Cardozo y la terminal pesquera integral del sitio 7 de Puerto Quequén: \"No está en otras partes de Argentina\"",
+      "score": 1.259,
       "sources_count": 1,
-      "first_seen": "2026-12-09T23:08:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209200936_whatsapp-image-2025-10-27-at-12-21-08-pm.jpg",
+      "first_seen": "2026-12-10T18:30:37+00:00",
+      "image": "https://cdnartic.ar/wcCx8aqKmTcCMfWCCQfpjrth5gA=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/carlos_barrios_cardozo_ceo_de_cipsa.webp",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Qué estudiar sin mudarse de Necochea o Quequén en 2027",
-          "url": "https://nden.com.ar/nota/38968/que-estudiar-sin-mudarse-de-necochea-o-quequen-en-2027",
-          "published_at": "2026-12-09T23:08:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209200936_whatsapp-image-2025-10-27-at-12-21-08-pm.jpg"
+          "portal": "Ecos Diarios",
+          "title": "Barrios Cardozo y la terminal pesquera integral del sitio 7 de Puerto Quequén: \"No está en otras partes de Argentina\"",
+          "url": "https://elecos.com.ar/barrios-cardozo-y-la-terminal-pesquera-integral-del-sitio-7-de-puerto-quequen-no-esta-en-otras-partes-de-argentina",
+          "published_at": "2026-12-10T18:30:37+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "ecos-puerto",
+          "image": "https://cdnartic.ar/wcCx8aqKmTcCMfWCCQfpjrth5gA=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/carlos_barrios_cardozo_ceo_de_cipsa.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Pronóstico Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias"
+          "Ecos Puerto Añadir como fuente en Barrios Cardozo y la terminal pesquera integral del sitio 7 de Puerto Quequén: \"No está en otras partes de Argentina\" El CEO de CIPSA explicó en el congreso Horizonte Portuario 2040 que la nueva terminal de Puerto Quequén va a reunir en un solo lugar la descarga, la comercialización, el abastecimiento y la reparación de buques pesqueros. Sostuvo que el proyecto busca que el puerto le devuelva actividad económica y social a Necochea. 10 de diciembre de 2026 | 15:30 Carlos Barrios Cardozo, CEO de Cipsa Ads El Complejo Industrial Pesquero S.A.",
+          "(CIPSA) proyecta convertir el sitio 7 de Puerto Quequén en una terminal de pesca integral, donde el barco descargue, se abastezca y se repare sin salir del mismo predio. Así lo explicó Carlos Barrios Cardozo, CEO de la empresa, en el congreso internacional Horizonte Portuario 2040, que se realiza este jueves en Quequén."
         ],
-        "generated": "2026-12-10T09:00:51.549173+00:00"
+        "generated": "2026-12-10T18:54:43.105926+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "alerta lluvias necochea quequen preven 30 50 milimetros miercoles",
-      "title": "Alerta por lluvias en Necochea y Quequén: prevén entre 30 y 50 milímetros para este miércoles",
-      "score": 0.217,
+      "key": "adrian suar confirmo regreso ficcion canal trece elogio presente nicolas repetto",
+      "title": "Adrián Suar confirmó el regreso de la ficción a Canal Trece y elogió el presente de Nicolás Repetto",
+      "score": 1.255,
       "sources_count": 1,
-      "first_seen": "2026-12-09T14:40:00+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209114155_fca7b0661638555ce545137e79113249656bfc64.jpg",
+      "first_seen": "2026-12-10T18:28:27+00:00",
+      "image": "https://cdnartic.ar/z_W8vZ_9fhNmQqHd9W_NaMNbxBY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/adrian_suar.webp",
       "articles": [
         {
-          "portal": "Noticias de Necochea",
-          "title": "Alerta por lluvias en Necochea y Quequén: prevén entre 30 y 50 milímetros para este miércoles",
-          "url": "https://nden.com.ar/nota/38965/alerta-por-lluvias-en-necochea-y-quequen-preven-entre-30-y-50-milimetros-para-este-miercoles",
-          "published_at": "2026-12-09T14:40:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209114155_fca7b0661638555ce545137e79113249656bfc64.jpg"
+          "portal": "Ecos Diarios",
+          "title": "Adrián Suar confirmó el regreso de la ficción a Canal Trece y elogió el presente de Nicolás Repetto",
+          "url": "https://elecos.com.ar/adrian-suar-confirmo-el-regreso-de-la-ficcion-a-canal-trece-y-elogio-el-presente-de-nicolas-repetto",
+          "published_at": "2026-12-10T18:28:27+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/z_W8vZ_9fhNmQqHd9W_NaMNbxBY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/adrian_suar.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Pronóstico Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias"
+          "Espectáculos y arte Añadir como fuente en Adrián Suar confirmó el regreso de la ficción a Canal Trece y elogió el presente de Nicolás Repetto El productor y gerente de contenidos anunció un nuevo formato diario de veinte capítulos y ratificó la continuidad de Mario Pergolini en la señal 10 de diciembre de 2026 | 15:28 Ads Adrián Suar confirmó el regreso de la ficción a Canal Trece mediante un formato de 20 capítulos que se emitirá a diario. El proyecto, que se encuentra en etapa de exploración, se realizará en alianza con una plataforma de streaming cuyo nombre aún no fue revelado.",
+          "Ads Es el puntapié para empezar a aclarar, si Dios quiere, esta posibilidad que en los canales abiertos de a poco tengamos la ficción, que es lo que le falta a la tele abierta. En diálogo con Puro Show, el productor se refirió también al presente de Nicolás Repetto en la pantalla del canal."
         ],
-        "generated": "2026-12-10T09:00:57.440088+00:00"
+        "generated": "2026-12-10T18:54:43.663068+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "suspenden clases turno manana jueves necochea alerta meteorologico",
-      "title": "Se suspendieron las clases del turno mañana del jueves",
-      "score": 0.071,
-      "sources_count": 3,
-      "first_seen": "2026-12-10T01:01:54+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/clases.jpg",
+      "key": "reunion riquelme arruabarrena no renuevan contrato sancayetanense agustin marchesin",
+      "title": "Tras la reunión Riquelme-Arruabarrena, no le renuevan el contrato al sancayetanense Agustín Marchesín",
+      "score": 1.024,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T16:59:14+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/04/Agustin-Marchesin-lesion.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "Se suspendieron las clases del turno mañana del jueves",
-          "url": "https://tsnnecochea.com.ar/educacion/se-suspendieron-las-clases-del-turno-manana-del-jueves-244612/",
-          "published_at": "2026-12-10T01:01:54+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "clases",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/10/clases.jpg"
-        },
+          "title": "Tras la reunión Riquelme-Arruabarrena, no le renuevan el contrato al sancayetanense Agustín Marchesín",
+          "url": "https://tsnnecochea.com.ar/deportes/tras-la-reunion-riquelme-arruabarrena-no-le-renuevan-el-contrato-al-sancayetanense-agustin-marchesin-244698/",
+          "published_at": "2026-12-10T16:59:14+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Agustín Marchesín",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/04/Agustin-Marchesin-lesion.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Deportes | Agustín Marchesín | Boca Tras la reunión Riquelme-Arruabarrena, no le renuevan el contrato al sancayetanense Agustín Marchesín La dirigencia del Xeneize tomó la determinación de no prolongar el vínculo del arquero surgido en Sportivo San Cayetano, que expira a fin de año. Por Redacción TSN 10/12/2026 · 01:59 PM Agregar TSN Necochea en Boca Juniors puso manos a la obra para planificar la temporada 2027 y entre las primeras decisiones que surgieron de las reuniones entre Rodolfo Arruabarrena y Juan Román Riquelme está la de no renovarle contrato a Agustín Marchesín .",
+          "El arquero sancayetanense de 38 años se quedará con el pase en su poder el 31de diciembre y dejará el club dos años después de su arribo."
+        ],
+        "generated": "2026-12-10T18:54:44.797141+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "policia permitio esclarecer robo motocicleta secuestrar estupefacientes",
+      "title": "La Policía permitió esclarecer el robo de una motocicleta y secuestrar estupefacientes",
+      "score": 0.986,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T16:32:08+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-10.57.26.webp",
+      "articles": [
         {
-          "portal": "Necochea Digital",
-          "title": "Suspenden las clases del turno mañana de este jueves en Necochea por el alerta meteorológico",
-          "url": "https://necocheadigital.com/nota/120419/suspenden-las-clases-del-turno-manana-de-este-jueves-en-necochea-por-el-alerta-meteorologico/",
-          "published_at": null,
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": null,
+          "portal": "TSN Necochea",
+          "title": "La Policía permitió esclarecer el robo de una motocicleta y secuestrar estupefacientes",
+          "url": "https://tsnnecochea.com.ar/locales/la-policia-permitio-esclarecer-el-robo-de-una-motocicleta-y-secuestrar-estupefacientes-244688/",
+          "published_at": "2026-12-10T16:32:08+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Allanmientos",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-10.57.26.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Allanmientos | La labor investigativa La Policía permitió esclarecer el robo de una motocicleta y secuestrar estupefacientes En Quequén. También se incautaron 1,8 gramos de cocaína, Por Redacción TSN 10/12/2026 · 01:32 PM Agregar TSN Necochea en Tras una exhaustiva investigación llevada adelante por el Gabinete Técnico Operativo de la Comisaría Tercera de Necochea, se concretaron dos allanamientos con resultados positivos en la localidad de Quequén, en el marco de una causa por robo agravado de motovehículo.",
+          "El hecho que dio origen a la investigación ocurrió a principios de diciembre, cuando una mujer denunció la sustracción de su motocicleta Honda Wave, que había dejado estacionada con medidas de seguridad."
+        ],
+        "generated": "2026-12-10T18:54:45.564100+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "detuvieron sujeto acusado tentativa homicidio allanamiento ddi",
+      "title": "Detuvieron a un sujeto acusado de tentativa de homicidio tras un allanamiento de la DDI",
+      "score": 0.928,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T15:48:30+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261210-WA0004.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Detuvieron a un sujeto acusado de tentativa de homicidio tras un allanamiento de la DDI",
+          "url": "https://tsnnecochea.com.ar/locales/detuvieron-a-un-sujeto-acusado-de-tentativa-de-homicidio-tras-un-allanamiento-de-la-ddi-244672/",
+          "published_at": "2026-12-10T15:48:30+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "allanamiento",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261210-WA0004.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | allanamiento | Investigación Detuvieron a un sujeto acusado de tentativa de homicidio tras un allanamiento de la DDI La medida fue dispuesta por el Juzgado de Garantías a pedido del fiscal Guillermo Sabatini, en el marco de la investigación por una balacera en 90 bis y 69. Por Redacción TSN 10/12/2026 · 12:48 PM Agregar TSN Necochea en Un hombre de 35 años quedó detenido por un ataque a balazos ocurrido en inmediaciones de calles 90 bis y 69 , donde un vecino resultó herido en el tórax y el abdomen.",
+          "​Tras la investigación, personal de la DDI realizó un allanamiento y secuestró dos motocicletas, celulares, municiones, vainas servidas, un correaje policial y cocaína . ​A pedido del fiscal Guillermo Sabatini , el Juzgado de Garantías ordenó la detención del acusado, quien quedó imputado por homicidio en grado de tentativa agravado por el uso de armas ."
+        ],
+        "generated": "2026-12-10T18:54:46.675069+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "tres ciclistas necochenses destacaron jornada ayacucho",
+      "title": "Tres ciclistas necochenses se destacaron en una jornada en Ayacucho",
+      "score": 0.883,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T15:13:08+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-Roberto-Martinez.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Tres ciclistas necochenses se destacaron en una jornada en Ayacucho",
+          "url": "https://tsnnecochea.com.ar/deportes/tres-ciclistas-necochenses-se-destacaron-en-una-jornada-en-ayacucho-244667/",
+          "published_at": "2026-12-10T15:13:08+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Ciclismo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-Roberto-Martinez.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Deportes | Ciclismo | Deporte Tres ciclistas necochenses se destacaron en una jornada en Ayacucho Se trata de Roberto Martínez, Claudio Martínez y Miguel Sánchez. Por Redacción TSN 10/12/2026 · 12:13 PM Roberto Martínez, ganador en Ayacucho Agregar TSN Necochea en La pista del Ayacucho Cicles Club fue escenario el pasado 8 de diciembre de una importante jornada de ciclismo, con competencias en distintas categorías y participación de pedalistas de diferentes localidades de la región.",
+          "Entre ellos, los representantes de Necochea tuvieron actuaciones destacadas, con un primer puesto, un sexto y un octavo lugar. La actividad, organizada por Amigos del Ciclismo, reunió a ciclistas de distintas edades y categorías, desde infantiles hasta las divisiones Master, Damas y Elite."
+        ],
+        "generated": "2026-12-10T18:55:14.375663+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "heroes uruguay reconocidos ciudad recibieron necochenses seleccion costa",
+      "title": "Héroes en Uruguay y reconocidos por su ciudad: recibieron a los necochenses de la Selección de la Costa",
+      "score": 0.833,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T14:30:45+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-1.36.37-PM.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Héroes en Uruguay y reconocidos por su ciudad: recibieron a los necochenses de la Selección de la Costa",
+          "url": "https://tsnnecochea.com.ar/deportes/heroes-en-uruguay-y-reconocidos-por-su-ciudad-recibieron-a-los-necochenses-de-la-seleccion-de-la-costa-244647/",
+          "published_at": "2026-12-10T14:30:45+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Maximiliano Saravia",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-1.36.37-PM.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Deportes | Maximiliano Saravia | Kick boxing Héroes en Uruguay y reconocidos por su ciudad: recibieron a los necochenses de la Selección de la Costa El entrenador del Team Saravia y seis de sus alumnos que viajaron fueron bienvenidos en las oficinas de Turismo. Por Redacción TSN 10/12/2026 · 11:30 AM Agregar TSN Necochea en La secretaria de Turismo y Desarrollo Productivo, Silvia Jensen, recibió esta semana a parte de la delegación de la Selección de la Costa que participó del Uruguay Top Fight, en Montevideo , donde los representantes argentinos obtuvieron importantes resultados.",
+          "El encuentro permitió compartir la experiencia internacional y reconocer el esfuerzo de los deportistas que llevaron el nombre de Necochea a otro país. Durante la visita, Maximiliano Saravia, entrenador y director del Team Saravia y coordinador de la Selección de la Costa , agradeció especialmente el recibimiento de la funcionaria."
+        ],
+        "generated": "2026-12-10T18:55:15.539394+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "hat trick necochense demian goni ano inolvidable pibe alta mira",
+      "title": "El hat-trick del necochense Demian Goñi en un año inolvidable para el pibe de Alta Mira",
+      "score": 0.75,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T13:15:18+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-Demian-Goni-selecc-beach.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "El hat-trick del necochense Demian Goñi en un año inolvidable para el pibe de Alta Mira",
+          "url": "https://tsnnecochea.com.ar/deportes/el-hat-trick-del-necochense-demian-goni-en-un-ano-inolvidable-para-el-pibe-de-alta-mira-244656/",
+          "published_at": "2026-12-10T13:15:18+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Alta Mira",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-Demian-Goni-selecc-beach.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Deportes | Alta Mira | Hándbol El hat-trick del necochense Demian Goñi en un año inolvidable para el pibe de Alta Mira Tras los éxitos con la Selección Argentina indoor y beach, Demian se dio el gusto de coronar un gran 2026 ganando el campeonato de la Asabal con el equipo de sus amores. Por Redacción TSN 10/12/2026 · 10:15 AM Demian Goñi (33) en el campeonato realizado en Perú Agregar TSN Necochea en Demian Goñi atraviesa una temporada soñada.",
+          "Recién llegado de consagrarse campeón sudamericano con la Selección Argentina de Beach Handball en Lima, el joven necochense volvió a levantar una copa, esta vez con los colores de Alta Mira , que se quedó con el Torneo Clausura de Cadetes de Asabal."
+        ],
+        "generated": "2026-12-10T18:55:16.726046+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "goicoechea destaco convocatoria horizonte portuario 2040 nos sorprendio cantidad gente",
+      "title": "Goicoechea destacó la convocatoria de Horizonte Portuario 2040: “Nos sorprendió la cantidad de gente”",
+      "score": 0.677,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T14:12:52+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Goicoechea destacó la convocatoria de Horizonte Portuario 2040: “Nos sorprendió la cantidad de gente”",
+          "url": "https://diarionq.com.ar/horizonte-portuario-2040-supero-las-expectativas-y-ya-proyecta-nuevas-ediciones-en-quequen/",
+          "published_at": "2026-12-10T14:12:52+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Destacadas",
           "image": null
-        },
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Mario Goicoechea destacó la convocatoria que alcanzó el encuentro internacional dedicado al futuro portuario y aseguró que la respuesta del público superó las expectativas de la organización. Durante la jornada también se conocieron avances de proyectos privados vinculados con nueva infraestructura y capacidad de amarre en Puerto Quequén.",
+          "Desde el móvil y charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Mario Goicoechea , uno de los impulsores de Horizonte Portuario 2040, destacó la importante convocatoria que alcanzó el encuentro realizado en Quequén y reconoció que la participación superó las expectativas iniciales. La verdad que se cumplieron las expectativas”, expresó durante uno de los intervalos de la jornada."
+        ],
+        "generated": "2026-12-10T18:55:18.735259+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "feria navidena centro cultural 25 emprendimientos entrada gratuita tarde comprar local",
+      "title": "Feria navideña en el Centro Cultural: 25 emprendimientos, entrada gratuita y una tarde para comprar local",
+      "score": 0.676,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T14:11:56+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Feria navideña en el Centro Cultural: 25 emprendimientos, entrada gratuita y una tarde para comprar local",
+          "url": "https://diarionq.com.ar/feria-navidena-en-el-centro-cultural-25-emprendimientos-entrada-gratuita-y-una-tarde-para-comprar-local/",
+          "published_at": "2026-12-10T14:11:56+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "La ciudad",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El Centro Cultural realizará este sábado una nueva edición de su tradicional feria navideña, con 25 stands de emprendedores locales, propuestas de decoración, pastelería, indumentaria y accesorios. La actividad será de 15 a 20, con entrada libre y gratuita, y busca ofrecer una alternativa diferente para elegir los regalos de las fiestas y acompañar la producción local.",
+          "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Eugenia, representante del Centro Cultural , invitó a la comunidad a participar este sábado de una nueva edición de la Feria Navideña , una propuesta que reunirá a 25 emprendimientos y artesanos locales entre las 15 y las 20. La feria se consolidó con el paso de los años como una de las actividades propias de la institución y tendrá nuevamente una fuerte presencia de proyectos que ya participaron de ediciones anteriores."
+        ],
+        "generated": "2026-12-10T18:55:20.837632+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "horizonte portuario 2040 rojas pidio acuerdos mejorar accesos financiar obras necesita puerto quequen",
+      "title": "Horizonte Portuario 2040: Rojas pidió acuerdos para mejorar los accesos y financiar las obras que necesita Puerto Quequén",
+      "score": 0.664,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T13:59:03+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Horizonte Portuario 2040: Rojas pidió acuerdos para mejorar los accesos y financiar las obras que necesita Puerto Quequén",
+          "url": "https://diarionq.com.ar/horizonte-portuario-2040-rojas-pidio-acuerdos-para-mejorar-los-accesos-y-financiar-las-obras-que-necesita-puerto-quequen/",
+          "published_at": "2026-12-10T13:59:03+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Destacadas",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El intendente Arturo Rojas participó de Horizonte Portuario 2040 y planteó la necesidad de alcanzar consensos entre el sector público, la agroexportación y toda la región para financiar las obras que acompañen el crecimiento de Puerto Quequén. Puso especial énfasis en el deterioro provocado por el tránsito pesado, los accesos y la necesidad de encontrar una salida a la discusión por la tasa portuaria.",
+          "Desde el móvil y charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, el intendente Arturo Rojas analizó los principales desafíos que enfrenta Puerto Quequén de cara a los próximos años, en el marco de Horizonte Portuario 2040 , el encuentro que reúne a representantes públicos y privados vinculados con la actividad portuaria."
+        ],
+        "generated": "2026-12-10T18:55:22.803305+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "newcom necochea volvio destacarse mar sud",
+      "title": "El newcom de Necochea volvió a destacarse en Mar del Sud",
+      "score": 0.586,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T12:28:41+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "El newcom de Necochea volvió a destacarse en Mar del Sud",
+          "url": "https://diarionq.com.ar/el-newcom-de-necochea-volvio-a-destacarse-en-mar-del-sud/",
+          "published_at": "2026-12-10T12:28:41+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Deportes",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Una numerosa delegación de deportistas locales participó de la inauguración del nuevo estadio de usos múltiples, con una destacada actuación de Newconeta y la presencia de Stella Pinzone en el partido de las estrellas. El newcom de Necochea continúa creciendo y sumando protagonismo en distintos encuentros deportivos de la región. El pasado domingo 6 de diciembre, una numerosa delegación de jugadores locales viajó a Mar del Sud para participar de la jornada inaugural del nuevo estadio de usos múltiples, una iniciativa impulsada por el equipo anfitrión Gladiadores del Sud.",
+          "La representación necochense estuvo a cargo de Newconeta , conjunto que entrena en la Escuela N° 35 bajo la dirección técnica de la profesora Constanza Sturla, y que lleva poco tiempo de formación. La actividad se desarrolló entre las 9 y las 18 horas, con la participación de distintos equipos de la zona, distribuidos en dos categorías."
+        ],
+        "generated": "2026-12-10T18:55:24.781549+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "suspenden clases jueves manana necochea medio alerta lluvias",
+      "title": "Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias",
+      "score": 0.583,
+      "sources_count": 2,
+      "first_seen": "2026-12-10T01:26:00+00:00",
+      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/58f7790cae578396059f55b97dcccd1492eeb0d4.jpg",
+      "articles": [
         {
           "portal": "Noticias de Necochea",
           "title": "Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias",
@@ -398,500 +510,230 @@
           "first_seen": "2026-12-10T08:30:01.020484+00:00",
           "category": null,
           "image": "http://nden.com.ar/uploads/noticias/5/2026/12/58f7790cae578396059f55b97dcccd1492eeb0d4.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Educación | clases | Información Se suspendieron las clases del turno mañana del jueves Tanto para nivel inicial como primaria y secundaria. En establecimientos públicos como privados Por Redacción TSN 09/12/2026 · 10:01 PM Cuándo terminan las clases en la provincia de Buenos Aires Agregar TSN Necochea en Suspendieron las clases del turno mañana de este jueves Con motivo del Fuerte temporal de lluvia y viento que aqueja a nuestra ciudad el consejo escolar por recomendaciones de defensa civil decidió suspender las clases del turno mañana del jueves 10 de diciembre.",
-          "Por lo cual no habrá clases en ningún establecimiento de nivel inicial primario o secundario ya sea público o privado. CLASES SUSPENSIÓN TEMPORAL Seguinos en redes"
-        ],
-        "generated": "2026-12-10T09:00:34.024373+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "como estara tiempo jueves necochea quequen",
-      "title": "Cómo estará el tiempo este jueves en Necochea y Quequén",
-      "score": 0.024,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T04:52:57+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/Foto-parque-Neco2026.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Cómo estará el tiempo este jueves en Necochea y Quequén",
-          "url": "https://tsnnecochea.com.ar/locales/como-estara-el-tiempo-este-jueves-en-necochea-y-quequen-23-244633/",
-          "published_at": "2026-12-10T04:52:57+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "humedad",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/Foto-parque-Neco2026.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | humedad | Clima Cómo estará el tiempo este jueves en Necochea y Quequén Se viene una jornada con tiempo variable. Hará calor y puede llover a la mañana Por Redacción TSN 10/12/2026 · 01:52 AM Agregar TSN Necochea en Este jueves 10 de diciembre se presenta en Necochea y Quequén con condiciones meteorológicas cambiantes. El Servicio Meteorológico Nacional (SMN) prevé una jornada con aumento de la temperatura, aunque puede llover durante la mañana.",
-          "La humedad relativa del aire se ubica en un 99 % , mientras que la presión atmosférica se mantiene alta y estable en 997 hectopascales. El comportamiento del tiempo a lo largo del día se estructurará de la siguiente manera: Madrugada: Temperatura de 16°C con el cielo nublado con lluvias fuertes, con Vientos del sector Sudeste con velocidades de hasta 31 km/h. Mañana : La temperatura subirá hasta 19°C."
-        ],
-        "generated": "2026-12-10T09:00:41.216881+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "tromba marina golpeo carguero rio parana",
-      "title": "Una tromba marina golpeó a un carguero en el río Paraná",
-      "score": 0.022,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T04:00:05+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/720-1.avif",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Una tromba marina golpeó a un carguero en el río Paraná",
-          "url": "https://tsnnecochea.com.ar/nacion/una-tromba-marina-golpeo-a-un-carguero-en-el-rio-parana-244617/",
-          "published_at": "2026-12-10T04:00:05+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "Rosario",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/720-1.avif"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Nación | Rosario | Temporal en todo el país Una tromba marina golpeó a un carguero en el río Paraná El impactante fenómeno se produjo cerca de Rosario. Por Redacción TSN 10/12/2026 · 01:00 AM Agregar TSN Necochea en Un impactante fenómeno se registró hoy entre Pueblo Esther y General Lagos, al sur de la ciudad de Rosario, con una formación meteorológica que sorprendió a una embarcación, en medio de una serie de temporales que afectaron a la provincia de Santa Fe durante las últimas horas.",
-          "Las imágenes, que se hicieron virales rápidamente, muestran que la columna de aire en rotación sobre el río Paraná, que impactó sobre un barco carguero, cuya tripulación grabó la tromba marina. Precisamente, una tromba marina es una columna de aire sobre una superficie de agua, similar a un tornado, aunque más pequeña y menos intensa."
-        ],
-        "generated": "2026-12-10T09:00:42.278211+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "alerta lluvias intensas fuertes rafagas viento 75 km costa bonaerense noche madrugada jueves",
-      "title": "Alerta por lluvias intensas y fuertes ráfagas de viento de hasta 75 km/h en la costa bonaerense durante esta noche y la madrugada del jueves",
-      "score": 0.015,
-      "sources_count": 1,
-      "first_seen": "2026-12-09T23:06:39+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/10/tormenta-campo.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Alerta por lluvias intensas y fuertes ráfagas de viento de hasta 75 km/h en la costa bonaerense durante esta noche y la madrugada del jueves",
-          "url": "https://tsnnecochea.com.ar/locales/alerta-por-lluvias-intensas-y-fuertes-rafagas-de-viento-de-hasta-75-km-h-en-la-costa-bonaerense-durante-esta-noche-y-la-madrugada-del-jueves-244609/",
-          "published_at": "2026-12-09T23:06:39+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "Defensa Civil",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/10/tormenta-campo.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Defensa Civil | Clima Alerta por lluvias intensas y fuertes ráfagas de viento de hasta 75 km/h en la costa bonaerense durante esta noche y la madrugada del jueves El Servicio Meteorológico Nacional y Defensa Civil de la Provincia advirtieron por precipitaciones sostenidas que podrían superar los 100 milímetros de forma puntual.",
-          "Hacia la madrugada del jueves 10 el viento rotará al sudoeste, registrando su mayor intensidad entre las 3:00 y las 10:00."
-        ],
-        "generated": "2026-12-10T09:00:47.317719+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "macabro hallazgo loberia vecinos encontraron craneo humano basural",
-      "title": "Macabro hallazgo en Lobería: vecinos encontraron un cráneo humano en un basural",
-      "score": 0.014,
-      "sources_count": 1,
-      "first_seen": "2026-12-09T22:29:02+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/05/patrullerojpg.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Macabro hallazgo en Lobería: vecinos encontraron un cráneo humano en un basural",
-          "url": "https://tsnnecochea.com.ar/loberia/macabro-hallazgo-en-loberia-vecinos-encontraron-un-craneo-humano-en-un-basural-244605/",
-          "published_at": "2026-12-09T22:29:02+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": null,
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/05/patrullerojpg.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Lobería | Investigación Macabro hallazgo en Lobería: vecinos encontraron un cráneo humano en un basural Ocurrió este miércoles por la mañana en las cavas ubicadas detrás del Matadero Municipal y el Cementerio. Los restos evidencian un marcado paso del tiempo y conservaban la dentadura.",
-          "Por Redacción TSN 09/12/2026 · 07:29 PM Agregar TSN Necochea en Un fuerte operativo policial y judicial se activó durante la mañana de este miércoles en la vecina localidad de Lobería, luego de que vecinos encontraran un cráneo humano en un sector de cavas ubicado detrás del Matadero Municipal y del Cementerio local . ​El predio, que suele ser utilizado de manera informal como basural a cielo abierto, fue inmediatamente cercado tras el aviso de los habitantes de la zona a las autoridades."
-        ],
-        "generated": "2026-12-10T09:00:48.010230+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "continua vigente alerta amarilla lluvias intensas necochea quequen",
-      "title": "Continúa vigente la alerta amarilla por lluvias intensas para Necochea y Quequén",
-      "score": 0.013,
-      "sources_count": 2,
-      "first_seen": "2026-12-09T11:24:35+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/08/Captura-de-pantalla-2024-08-07-123031.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Continúa vigente la alerta amarilla por lluvias intensas para Necochea y Quequén",
-          "url": "https://tsnnecochea.com.ar/locales/continua-vigente-la-alerta-amarilla-por-lluvias-intensas-para-necochea-y-quequen-244607/",
-          "published_at": "2026-12-09T22:47:46+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "alerta meteorológica",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/08/Captura-de-pantalla-2024-08-07-123031.jpg"
         },
         {
           "portal": "Diario NQ",
-          "title": "Sigue vigente la alerta amarilla por tormentas para Necochea: se esperan lluvias durante todo el miércoles",
-          "url": "https://diarionq.com.ar/sigue-vigente-la-alerta-amarilla-por-tormentas-para-necochea-se-esperan-lluvias-durante-todo-el-miercoles/",
-          "published_at": "2026-12-09T11:24:35+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
+          "title": "Suspenden las clases del turno mañana este jueves en Necochea",
+          "url": "https://diarionq.com.ar/suspenden-las-clases-del-turno-manana-este-jueves-en-necochea/",
+          "published_at": "2026-12-10T11:18:54+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
           "category": "Destacadas",
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | alerta meteorológica | El tiempo Continúa vigente la alerta amarilla por lluvias intensas para Necochea y Quequén ​Según el parte generado a las 18 horas por el Servicio Meteorológico Nacional (SMN), se mantiene el aviso para la noche de este miércoles y la madrugada del jueves. Se prevén precipitaciones persistentes de entre 30 y 50 milímetros, en el marco de un temporal que azota al sudeste de la provincia de Buenos Aires.",
-          "Por Redacción TSN 09/12/2026 · 07:47 PM Foto Julio César - Grupo Fotos de Necochea Agregar TSN Necochea en ​En una actualización emitida a las 18 horas de este miércoles 9 de diciembre , el Servicio Meteorológico Nacional (SMN) ratificó la continuidad de la alerta meteorológica de nivel amarillo para Necochea, Quequén y gran parte del sudeste de la provincia de Buenos Aires , alcanzando también a los distritos vecinos de Lobería, San Cayetano y Tres Arroyos ."
+          "La Jefatura de Gestión Estatal y Gestión Privada de Necochea informó que este jueves 10 de diciembre se suspenden las clases correspondientes al turno mañana. La determinación fue adoptada luego del asesoramiento de Defensa Civil y en forma conjunta con el Consejo Escolar. La medida alcanza a los establecimientos educativos de gestión estatal y privada del distrito durante el turno mañana.",
+          "La decisión se conoce en medio de las condiciones meteorológicas adversas que afectan a Necochea y la región. Por el momento, la comunicación oficial refiere específicamente al turno mañana, por lo que se aguardarán nuevas informaciones respecto del resto de la jornada escolar."
         ],
-        "generated": "2026-12-10T09:00:50.834748+00:00"
+        "generated": "2026-12-10T18:55:52.309001+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "15 metros 860 luces encendieron arbol navidad plaza dardo rocha",
-      "title": "Más de 15 metros y 860 luces: encendieron el árbol de Navidad en la Plaza Dardo Rocha",
-      "score": 0.011,
-      "sources_count": 2,
-      "first_seen": "2026-12-09T11:08:57+00:00",
-      "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209093129_09-12-foto-arbol-de-navidad3-1536x937.jpg",
-      "articles": [
-        {
-          "portal": "Noticias de Necochea",
-          "title": "Más de 15 metros y 860 luces: encendieron el árbol de Navidad en la Plaza Dardo Rocha",
-          "url": "https://nden.com.ar/nota/38958/mas-de-15-metros-y-860-luces-encendieron-el-arbol-de-navidad-en-la-plaza-dardo-rocha",
-          "published_at": "2026-12-09T12:30:00+00:00",
-          "first_seen": "2026-12-10T08:30:01.020484+00:00",
-          "category": null,
-          "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261209093129_09-12-foto-arbol-de-navidad3-1536x937.jpg"
-        },
-        {
-          "portal": "Diario NQ",
-          "title": "Se encendieron las luces del árbol de Navidad en la Plaza Dardo Rocha",
-          "url": "https://diarionq.com.ar/se-encendieron-las-luces-del-arbol-de-navidad-en-la-plaza-dardo-rocha/",
-          "published_at": "2026-12-09T11:08:57+00:00",
-          "first_seen": "2026-12-10T06:00:00.976272+00:00",
-          "category": "Destacadas",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Pronóstico Suspenden las clases del jueves por la mañana en Necochea en medio del alerta por lluvias Finalmente se encendieron las luces del árbol de Navidad instalado en la Plaza Dardo Rocha, en uno de los momentos más esperados de la previa de las fiestas en Necochea. Vecinos y familias se acercaron al lugar para acompañar el encendido y disfrutar de la postal navideña en pleno centro de la ciudad.",
-          "La actividad pudo concretarse pese a las condiciones climáticas inestables que marcaron la jornada y que obligaron a realizar el encendido con cierta rapidez. El momento llegó justo a tiempo: pocos minutos después de que el árbol quedara completamente iluminado comenzó a llover sobre la ciudad. La llegada de la lluvia obligó a acelerar el cierre de la actividad y el retiro de quienes todavía permanecían en la plaza."
-        ],
-        "generated": "2026-12-10T09:00:56.785823+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "realiza ultima inspeccion obligatoria remises ano",
-      "title": "Se realiza la última inspección obligatoria de remises del año",
-      "score": 0.0,
+      "key": "taekwon do regional brillo mar plata cosecha 45 medallas",
+      "title": "El Taekwon-Do regional brilló en Mar del Plata con una cosecha de 45 medallas",
+      "score": 0.574,
       "sources_count": 1,
-      "first_seen": "2026-12-10T02:34:50+00:00",
-      "image": "https://cdnartic.ar/Bdnd2339WaO3oKCI4sHqvh0_OtI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/remises_se_realizara_un_nuevo_control_del_sector.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Se realiza la última inspección obligatoria de remises del año",
-          "url": "https://elecos.com.ar/se-realiza-la-ultima-inspeccion-obligatoria-de-remises-del-ano",
-          "published_at": "2026-12-10T02:34:50+00:00",
-          "first_seen": "2026-12-10T03:00:00.621773+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/Bdnd2339WaO3oKCI4sHqvh0_OtI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/remises_se_realizara_un_nuevo_control_del_sector.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Se realiza la última inspección obligatoria de remises del año Desde el lunes próximo en el horario de 9 a 13 en la Terminal 9 de diciembre de 2026 | 23:34 Remises. Se realizará un nuevo control del sector Ads La semana próxima, del lunes 14 al viernes 18, se realizará una nueva inspección obligatoria de los vehículos habilitados como remís.",
-          "El operativo corresponderá al sexto y último bimestre del año y será en el horario de 9 a 13. Ads Como es habitual, el lugar de la inspección será el estacionamiento de carga y descarga de la Terminal de Ómnibus, en Av."
-        ],
-        "generated": "2026-12-10T09:00:42.761776+00:00"
-      },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "entregaron 000 plantas cambio residuos reciclables aniversario necochea",
-      "title": "Entregaron 2.000 plantas a cambio de residuos reciclables durante el aniversario de Necochea",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T02:31:38+00:00",
-      "image": "https://cdnartic.ar/lLk_fNwjUPjidTIOMkU6quF4sdo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/plantas_mucho_interes_por_parte_de_la_comunidad.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Entregaron 2.000 plantas a cambio de residuos reciclables durante el aniversario de Necochea",
-          "url": "https://elecos.com.ar/entregaron-2000-plantas-a-cambio-de-residuos-reciclables-durante-el-aniversario-de-necochea",
-          "published_at": "2026-12-10T02:31:38+00:00",
-          "first_seen": "2026-12-10T03:00:00.621773+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/lLk_fNwjUPjidTIOMkU6quF4sdo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/plantas_mucho_interes_por_parte_de_la_comunidad.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Entregaron 2.000 plantas a cambio de residuos reciclables durante el aniversario de Necochea La campaña se realizó en la Plaza Dardo Rocha y estuvo a cargo de Gestión Ambiental y el Vivero Municipal 9 de diciembre de 2026 | 23:31 Plantas. Mucho interés por parte de la comunidad Ads Unas 2.000 plantas producidas en el Vivero Municipal fueron entregadas durante los festejos por el 145° aniversario de Necochea, en el marco de una campaña que promovió la separación de residuos y el arbolado urbano.",
-          "Ads La actividad se desarrolló durante dos jornadas en la Plaza Dardo Rocha, junto al Punto Limpio, donde vecinos y familias podían acercar materiales reciclables, como botellas y papel, y recibir a cambio un ejemplar del vivero. Según informaron desde el área de Gestión Ambiental, se entregaron alrededor de 1.000 plantas el sábado y otras 1.000 el lunes."
-        ],
-        "generated": "2026-12-10T09:00:43.229008+00:00"
-      },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "senado bonaerense busca aprobar ley regular apuestas online",
-      "title": "El Senado bonaerense busca aprobar la ley para regular las apuestas online",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T02:10:46+00:00",
-      "image": "https://cdnartic.ar/xdp71gy4BD_6Fx7qfedIrCJMTL8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/el_senado_bonaerense_postergo_el_tratamiento_del_proyecto_de_ley_que_busca_regular_las_apuestas_online.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "El Senado bonaerense busca aprobar la ley para regular las apuestas online",
-          "url": "https://elecos.com.ar/el-senado-bonaerense-busca-aprobar-la-ley-para-regular-las-apuestas-online",
-          "published_at": "2026-12-10T02:10:46+00:00",
-          "first_seen": "2026-12-10T02:30:00.577105+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/xdp71gy4BD_6Fx7qfedIrCJMTL8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/el_senado_bonaerense_postergo_el_tratamiento_del_proyecto_de_ley_que_busca_regular_las_apuestas_online.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La región y provincia Añadir como fuente en El Senado bonaerense busca aprobar la ley para regular las apuestas online La Cámara alta sesionará este 10 de diciembre con el objetivo de sancionar el proyecto que busca combatir la ludopatía y restringir el acceso de menores a plataformas digitales. 9 de diciembre de 2026 | 23:10 El Senado bonaerense postergó el tratamiento del proyecto de ley que busca regular las apuestas online.",
-          "Ads El Senado de la provincia de Buenos Aires volverá a sesionar este 10 de diciembre con el propósito de tratar el proyecto de ley que establece una regulación para las apuestas online y medidas para prevenir la ludopatía en niños y adolescentes."
-        ],
-        "generated": "2026-12-10T09:00:43.705800+00:00"
-      },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "jonas gutierrez revela museo intimo vinculo diego maradona",
-      "title": "Jonás Gutiérrez revela su museo íntimo y su vínculo con Diego Maradona",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T02:09:16+00:00",
-      "image": "https://cdnartic.ar/jHcfgdTgxGgUZG6nY99BNAi-ZYQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jonas_gutierrez.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Jonás Gutiérrez revela su museo íntimo y su vínculo con Diego Maradona",
-          "url": "https://elecos.com.ar/jonas-gutierrez-revela-su-museo-intimo-y-su-vinculo-con-diego-maradona",
-          "published_at": "2026-12-10T02:09:16+00:00",
-          "first_seen": "2026-12-10T02:30:00.577105+00:00",
-          "category": "deportes-nacional",
-          "image": "https://cdnartic.ar/jHcfgdTgxGgUZG6nY99BNAi-ZYQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jonas_gutierrez.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Deportes nacionales Añadir como fuente en Jonás Gutiérrez revela su museo íntimo y su vínculo con Diego Maradona El ex futbolista repasó su trayectoria en la Selección Argentina y compartió anécdotas sobre su relación con Diego Maradona durante el Mundial de Sudáfrica 2010. 9 de diciembre de 2026 | 23:09 Ads El ex futbolista Jonás Gutiérrez dialogó con el medio Olé sobre su paso por la Selección Argentina bajo las órdenes de Diego Maradona. Durante la entrevista, el deportista destacó la relación afectuosa que entabló con el director técnico durante el Mundial de Sudáfrica 2010.",
-          "Ads En el marco de la apertura de su museo íntimo , Gutiérrez exhibió piezas de gran valor sentimental, entre las que se encuentran las camisetas de Lionel Messi . Estos objetos forman parte de los recuerdos que el jugador conserva de su carrera profesional. La charla se dio en el contexto del capítulo XIV de #PorLaCamiseta ."
-        ],
-        "generated": "2026-12-10T09:00:44.182776+00:00"
-      },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "ley ludopatia pone riesgo continuidad 43 salas bingo buenos aires",
-      "title": "Ley contra la ludopatía pone en riesgo la continuidad de 43 salas de bingo en Buenos Aires",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-10T02:08:23+00:00",
-      "image": "https://cdnartic.ar/yR4BRWUUct8Oyjvs9f7ekcnqAPc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/la_campora.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Ley contra la ludopatía pone en riesgo la continuidad de 43 salas de bingo en Buenos Aires",
-          "url": "https://elecos.com.ar/ley-contra-la-ludopatia-pone-en-riesgo-la-continuidad-de-43-salas-de-bingo-en-buenos-aires",
-          "published_at": "2026-12-10T02:08:23+00:00",
-          "first_seen": "2026-12-10T02:30:00.577105+00:00",
-          "category": "nacionales",
-          "image": "https://cdnartic.ar/yR4BRWUUct8Oyjvs9f7ekcnqAPc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/la_campora.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Nacionales Añadir como fuente en Ley contra la ludopatía pone en riesgo la continuidad de 43 salas de bingo en Buenos Aires Un proyecto de ley que busca combatir el juego compulsivo incluye modificaciones impositivas que, según el sector, amenazan miles de puestos de trabajo y la viabilidad de los establecimientos en la provincia. 9 de diciembre de 2026 | 23:08 Ads En el marco del debate por la necesidad de combatir la ludopatía , restringir las apuestas online entre menores y frenar el juego ilegal, dos artículos de un proyecto de ley en la Legislatura bonaerense generaron preocupación en el sector.",
-          "Los operadores advierten que las modificaciones impositivas podrían tornar inviable la actividad de los 43 establecimientos que funcionan en la provincia. Ads La iniciativa, que obtuvo media sanción el 26 de noviembre de 2024 , cuenta con apoyo en sus medidas de prevención, pero la inclusión de nuevas cargas tributarias abrió un conflicto."
-        ],
-        "generated": "2026-12-10T09:00:44.637890+00:00"
-      },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "meme cannelli joven promesa golf necochense disfruta cada desafio",
-      "title": "Meme Cannelli, una joven promesa del golf necochense que disfruta de cada desafío",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-09T22:31:16+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/dea24aa2-65bb-45ad-a835-684e074b89f6.jpg",
+      "first_seen": "2026-12-10T12:13:36+00:00",
+      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/2.jpg",
       "articles": [
         {
           "portal": "Diario NQ",
-          "title": "Meme Cannelli, una joven promesa del golf necochense que disfruta de cada desafío",
-          "url": "https://diarionq.com.ar/meme-cannelli-una-joven-promesa-del-golf-necochense-que-disfruta-de-cada-desafio/",
-          "published_at": "2026-12-09T22:31:16+00:00",
-          "first_seen": "2026-12-09T23:00:00.956323+00:00",
+          "title": "El Taekwon-Do regional brilló en Mar del Plata con una cosecha de 45 medallas",
+          "url": "https://diarionq.com.ar/el-taekwon-do-regional-brillo-en-mar-del-plata-con-una-cosecha-de-45-medallas/",
+          "published_at": "2026-12-10T12:13:36+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
           "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/dea24aa2-65bb-45ad-a835-684e074b89f6.jpg"
+          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/2.jpg"
         }
       ],
       "summary": {
         "paragraphs": [
-          "La golfista del Necochea Golf Club pasó por los micrófonos de Zoom El Deportivo y repasó su presente deportivo, su reciente victoria en el Abierto de Damas, sus entrenamientos y los objetivos que se plantea a futuro. Con esfuerzo, acompañamiento familiar y muchas ganas de seguir creciendo, proyecta nuevos desafíos dentro y fuera del país. El golf necochense tiene en Esmeralda “Meme” Cannelli a una de sus jóvenes representantes con mayor proyección.",
-          "Con entusiasmo, dedicación y un crecimiento sostenido, la jugadora del Necochea Golf Club atraviesa un gran momento deportivo y continúa sumando experiencias en diferentes competencias. En el espacio dedicado al Necochea Golf Club en Zoom El Deportivo, Meme compartió sus sensaciones luego de quedarse con el primer puesto de su categoría en el Abierto de Damas, disputado en los Links de Quequén, una competencia que reunió a alrededor de 90 jugadoras de distintos clubes y ciudades."
+          "Una delegación de 30 competidores del Centro de Instrucción y la Escuela Henko tuvo una destacada actuación en la Copa Ciudad de Mar del Plata 2026, donde consiguió 18 medallas de oro, 16 de plata y 11 de bronce. El Taekwon-Do de la región volvió a demostrar su crecimiento deportivo con una sobresaliente participación en la Copa Ciudad de Mar del Plata 2026.",
+          "El pasado domingo 6 de diciembre, una delegación integrada por 30 competidores del Centro de Instrucción y la Escuela Henko consiguió un total de 45 medallas, en una actuación que refleja el trabajo sostenido de ambas instituciones. La competencia fue organizada por el Grand Master Alejandro Quadro y contó con la participación de los representantes del Centro de Instrucción, dirigido por el Senior Master Juan Manuel del Valle, VIII Dan, vicepresidente de FEDART – ITF UNION, y de la Escuela Henko, afiliada a la misma organización y conducida por la Sabun Nim Victoria Lissarrague."
         ],
-        "generated": "2026-12-10T09:00:53.775888+00:00"
+        "generated": "2026-12-10T18:55:54.270813+00:00"
       },
-      "apariciones": 24,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "trapitos hegui advirtio nueva ordenanza puede generar conflictos no hay transicion ordenada",
-      "title": "Trapitos: Hegui advirtió que la nueva ordenanza puede generar conflictos si no hay una transición ordenada",
-      "score": 0.0,
+      "key": "arai leoz prepara nuevo desafio profesional necochea",
+      "title": "Araí Leoz se prepara para un nuevo desafío profesional en Necochea",
+      "score": 0.533,
       "sources_count": 1,
-      "first_seen": "2026-12-09T13:48:27+00:00",
+      "first_seen": "2026-12-10T11:20:33+00:00",
+      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/acd62983-626f-4fbc-9ea4-9467821d3773.jpg",
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Araí Leoz se prepara para un nuevo desafío profesional en Necochea",
+          "url": "https://diarionq.com.ar/arai-leoz-se-prepara-para-un-nuevo-desafio-profesional-en-necochea/",
+          "published_at": "2026-12-10T11:20:33+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "Deportes",
+          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/acd62983-626f-4fbc-9ea4-9467821d3773.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La boxeadora necochense será protagonista de la pelea estelar del festival que se realizará este domingo 13 de diciembre en el Club Boca. Enfrentará a la cordobesa Mayra Loyola, en un combate pactado a ocho rounds dentro de la categoría mosca. En diálogo con el programa, repasó su preparación, el crecimiento deportivo durante 2026 y los objetivos que tiene para la próxima temporada.",
+          "La boxeadora necochense Araí Leoz afrontará este domingo 13 de diciembre un nuevo compromiso dentro del campo profesional, cuando se presente en el festival boxístico que tendrá lugar en el Club Boca de Necochea. La deportista será protagonista de la pelea principal de la velada, enfrentando a Mayra Loyola, representante de Córdoba, en un combate pactado a ocho rounds en la categoría mosca. En la previa de esta presentación, Leos visitó los estudios de Nec Radio y contó cómo transita los últimos días de preparación."
+        ],
+        "generated": "2026-12-10T18:56:23.184781+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "gobierno modifico ley educacion podran difundirse evaluaciones escuela",
+      "title": "El Gobierno modificó la Ley de Educación y podrán difundirse las evaluaciones por escuela",
+      "score": 0.525,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T11:09:39+00:00",
       "image": null,
       "articles": [
         {
-          "portal": "Diario NQ",
-          "title": "Trapitos: Hegui advirtió que la nueva ordenanza puede generar conflictos si no hay una transición ordenada",
-          "url": "https://diarionq.com.ar/trapitos-hegui-advirtio-que-la-nueva-ordenanza-puede-generar-conflictos-si-no-hay-una-transicion-ordenada/",
-          "published_at": "2026-12-09T13:48:27+00:00",
-          "first_seen": "2026-12-09T14:00:00.892661+00:00",
-          "category": "La ciudad",
+          "portal": "Necochea News",
+          "title": "El Gobierno modificó la Ley de Educación y podrán difundirse las evaluaciones por escuela",
+          "url": "https://necocheanews.com.ar/titulo-gobierno-nacional-aprueba-el-decreto-1483-2026-y-autoriza-la-publicacion-de-resultados-de-evaluaciones-por-establecimiento-escolar/",
+          "published_at": "2026-12-10T11:09:39+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "EDUCACION",
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "La concejal María José Hegui, de Nueva Necochea, analizó la puesta en marcha de la normativa que regula la actividad de cuidacoches y planteó la necesidad de avanzar con un registro, identificación visible y mecanismos de control antes de aplicar plenamente las restricciones en las zonas alcanzadas por el Estacionamiento Medido. Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, María José Hegui, concejal de Nueva Necochea , se refirió al conflicto generado alrededor de la aplicación de la ordenanza vinculada con los cuidacoches y sostuvo que la discusión debe contemplar tanto la necesidad de ordenar la actividad como la situación social de quienes dependen de ella para subsistir.",
-          "El tema se encuentra actualmente en plena implementación."
+          "Con la modificación de la Ley de Educación Nacional, el Ejecutivo permite difundir los indicadores de las pruebas Aprender identificando a cada escuela y garantiza a los padres el acceso a los resultados de sus hijos, manteniendo la protección de datos personales. El presidente firmó el jueves el Decreto de Necesidad y Urgencia 1483/2026, que altera el artículo 97 de la Ley 26.206 y establece nuevas condiciones para la publicación de los datos e indicadores del sistema educativo argentino.",
+          "La norma, publicada en el Boletín Oficial, tiene como objetivo facilitar el acceso a la información pública, mejorar la calidad de la educación y fomentar la participación de las familias."
         ],
-        "generated": "2026-12-10T09:00:59.379962+00:00"
+        "generated": "2026-12-10T18:56:24.152603+00:00"
       },
-      "apariciones": 44,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "reliquia 30 anos danza espanola subiran escenario cine teatro paris",
-      "title": "“Reliquia”: 30 años de danza española subirán al escenario del Cine Teatro París",
-      "score": 0.0,
+      "key": "iconica campera thriller michael jackson vende 13 millones dolares abu dabi",
+      "title": "La icónica campera de “Thriller” de Michael Jackson se vende por 13,3 millones de dólares en Abu Dabi",
+      "score": 0.512,
       "sources_count": 1,
-      "first_seen": "2026-12-09T13:33:34+00:00",
+      "first_seen": "2026-12-10T10:51:15+00:00",
       "image": null,
       "articles": [
         {
-          "portal": "Diario NQ",
-          "title": "“Reliquia”: 30 años de danza española subirán al escenario del Cine Teatro París",
-          "url": "https://diarionq.com.ar/reliquia-30-anos-de-danza-espanola-subiran-al-escenario-del-cine-teatro-paris/",
-          "published_at": "2026-12-09T13:33:34+00:00",
-          "first_seen": "2026-12-09T14:00:00.892661+00:00",
-          "category": "La ciudad",
+          "portal": "Necochea News",
+          "title": "La icónica campera de “Thriller” de Michael Jackson se vende por 13,3 millones de dólares en Abu Dabi",
+          "url": "https://necocheanews.com.ar/la-iconica-campera-de-thriller-de-michael-jackson-se-vende-por-133-millones-de-dolares-en-abu-dabi/",
+          "published_at": "2026-12-10T10:51:15+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "ESPECTACULOS",
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El Cuerpo de Danzas de la Sociedad Española de Socorros Mutuos de Necochea presentará este sábado 12 de diciembre, a las 21, su espectáculo de cierre de año. Cerca de 50 bailarinas, desde niñas de tres años hasta adultas, recorrerán distintas expresiones de la danza española en una gala que resume tres décadas de enseñanza, aprendizaje y vínculos construidos alrededor del baile.",
-          "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Lorena Fernández, profesora del Cuerpo de Danzas de la Sociedad Española de Socorros Mutuos de Necochea, junto a Pilar Pitoco , anticipó la presentación de “Reliquia, un legado que el tiempo no puede borrar” , que tendrá lugar este sábado 12 de diciembre a las 21 en el Cine Teatro París. El nombre elegido para el espectáculo no apunta solamente a lo antiguo o tradicional."
+          "La chaqueta de cuero rojo y negro que el Rey del Pop lució en el videoclip de 1983 alcanzó un precio récord en una subasta organizada por Julien’s Auctions. Una subasta histórica En el marco de la exposición “Michael Jackson: The Fashion Legacy”, celebrada en el hotel Rosewood de Abu Dabi, la campera fue adquirida por un comprador anónimo por 13,3 millones de dólares. El monto supera ampliamente la cifra alcanzada en la última venta de la misma prenda, realizada en junio de 2011 por 1,8 millones de dólares, y la convierte en la pieza musical más cara jamás vendida en una subasta.",
+          "Diseño y origen La chaqueta fue diseñada por Deborah Nadoolman Landis, vestuarista y esposa del director John Landis, quien dirigió el video. Con hombros marcados y un corte en V, la prenda buscaba realzar la silueta de Jackson."
         ],
-        "generated": "2026-12-10T09:01:01.724706+00:00"
+        "generated": "2026-12-10T18:56:25.099874+00:00"
       },
-      "apariciones": 44,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "pancho rios entred tranquilidad referente ilusion otra vuelta olimpica",
-      "title": "Pancho Ríos, entred la tranquilidad de un referente y la ilusión de otra vuelta olímpica",
-      "score": 0.0,
+      "key": "river rosario central preparan formaciones final clausura",
+      "title": "River y Rosario Central preparan sus formaciones para la final del Clausura",
+      "score": 0.511,
       "sources_count": 1,
-      "first_seen": "2026-12-09T12:25:12+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/af557762-ba60-4b6d-bb76-04034298dfaa.jpg",
+      "first_seen": "2026-12-10T10:49:37+00:00",
+      "image": null,
       "articles": [
         {
-          "portal": "Diario NQ",
-          "title": "Pancho Ríos, entred la tranquilidad de un referente y la ilusión de otra vuelta olímpica",
-          "url": "https://diarionq.com.ar/pancho-rios-entred-la-tranquilidad-de-un-referente-y-la-ilusion-de-otra-vuelta-olimpica/",
-          "published_at": "2026-12-09T12:25:12+00:00",
-          "first_seen": "2026-12-09T12:40:07.883298+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/af557762-ba60-4b6d-bb76-04034298dfaa.jpg"
+          "portal": "Necochea News",
+          "title": "River y Rosario Central preparan sus formaciones para la final del Clausura",
+          "url": "https://necocheanews.com.ar/river-y-rosario-central-afinan-sus-once-para-la-final-del-clausura-2026-en-la-plata/",
+          "published_at": "2026-12-10T10:49:37+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "DEPORTES",
+          "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "El defensor de Villa Díaz Vélez pasó por Zoom El Deportivo y dejó una charla distendida, con anécdotas, humor y reflexiones sobre la final ante Independiente de San Cayetano. Habló de su recorrido por distintos puestos, el crecimiento del equipo, el respaldo familiar y la ilusión de definir el campeonato en casa. Hay jugadores que se destacan por su rendimiento dentro de la cancha y otros que, además, se convierten en referentes por su trayectoria y personalidad.",
-          "Jonathan “Pancho” Ríos reúne esas características en Villa Díaz Vélez, donde se ha consolidado como una pieza importante de la estructura defensiva y protagonista de una nueva definición liguista. Después del empate sin goles frente a Independiente de San Cayetano, en el primer encuentro de la final del campeonato, Ríos visitó los estudios de Nec Radio y protagonizó una entrevista que dejó mucho más que el análisis futbolístico del partido."
+          "Los técnicos Leonardo Ponzio y Jorge Almirón revelan sus alineaciones preliminares de cara al partido decisivo del torneo, que se disputará este sábado 12 de diciembre a las 19 hs en el Estadio Único de La Plata. River Plate prepara un equipo muy similar al que goleó 6‑1 a Independiente en semifinales. La posible formación incluye a Santiago Beltrán; la defensa de Gonzalo Montiel, Nicolás Otamendi, Lautaro Rivero y Marcos Acuña; el mediocampo de Tobías Andrada, Santiago Espíndola y Tomás Galván; y el ataque de Thiago Almada, Ángel Correa y Sebastián Driussi.",
+          "La principal novedad es la recuperación de Otamendi y Andrada, quienes presentaron molestias en el partido contra Independiente pero entrenaron sin inconvenientes. Además, Driussi habría ganado la pulseada a Lucas Beltrán para ocupar el puesto de centrodelantero."
         ],
-        "generated": "2026-12-10T09:01:03.514407+00:00"
+        "generated": "2026-12-10T18:56:26.044030+00:00"
       },
-      "apariciones": 47,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
-      "key": "gimnasia proyecta 2027 objetivo pelear campeonato",
-      "title": "Gimnasia proyecta un 2027 con el objetivo de pelear el campeonato",
-      "score": 0.0,
+      "key": "lionel messi llego mundo harry potter asi cambio pelota escoba voladora",
+      "title": "Lionel Messi llegó al mundo de Harry Potter: así cambió la pelota por la escoba voladora",
+      "score": 0.504,
       "sources_count": 1,
-      "first_seen": "2026-12-09T12:16:34+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/e703759b-b1f3-4026-8637-2510304471ce.jpg",
+      "first_seen": "2026-12-10T10:40:36+00:00",
+      "image": null,
       "articles": [
         {
-          "portal": "Diario NQ",
-          "title": "Gimnasia proyecta un 2027 con el objetivo de pelear el campeonato",
-          "url": "https://diarionq.com.ar/gimnasia-proyecta-un-2027-con-el-objetivo-de-pelear-el-campeonato/",
-          "published_at": "2026-12-09T12:16:34+00:00",
-          "first_seen": "2026-12-09T12:40:07.883298+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/e703759b-b1f3-4026-8637-2510304471ce.jpg"
+          "portal": "Necochea News",
+          "title": "Lionel Messi llegó al mundo de Harry Potter: así cambió la pelota por la escoba voladora",
+          "url": "https://necocheanews.com.ar/lionel-messi-protagoniza-la-campana-de-hbo-max-para-harry-potter-y-la-piedra-filosofal-estreno-el-25-de-diciembre/",
+          "published_at": "2026-12-10T10:40:36+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "ESPECTACULOS",
+          "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Luego de conseguir el ascenso a la categoría A de la Liga Necochea de Fútbol, Juan Pablo Ledesma, realizó un balance de una temporada que superó las expectativas iniciales. El presidente de la institución, destacó el trabajo de Pablo Fernández, la consolidación de los juveniles, el sentido de pertenencia y el crecimiento de otras disciplinas. Además, adelantó que para el próximo año la meta será conformar un plantel competitivo y pelear por el título.",
-          "El ascenso a la categoría A fue el gran premio para Gimnasia en una temporada que comenzó con otras expectativas. Lo que desde la dirigencia se había planteado como un año de transición terminó con un logro deportivo muy importante y, fundamentalmente, con la consolidación de una base de jóvenes futbolistas formados en la institución."
+          "El astro del fútbol argentino apareció en los pasillos de Hogwarts vistiendo los colores de Gryffindor y su icónico número 10, como parte de la promoción de la nueva serie de la saga, que llegará a la plataforma el próximo viernes 25 de diciembre. Messi se unió al actor Dominic McLaughlin, quien interpretará al joven mago, en un spot difundido en redes bajo el lema navideño “El amistoso que llevó la magia a nuevas alturas”. En la pieza, el excapitán de la Selección llega al castillo con su habitual bolso deportivo; de él escapa una Snitch dorada que lo lleva a descubrir una escoba con su nombre grabado.",
+          "Tras cambiar su ropa de entrenamiento por el uniforme de Gryffindor, Messi recorre el túnel que conduce al campo de Quidditch. Allí lo recibe Harry Potter con un “¿Listo?” y, tras un breve “Vamos” del futbolista del Inter Miami, ambos salen juntos ante una tribuna llena de espectadores."
         ],
-        "generated": "2026-12-10T09:01:05.800083+00:00"
+        "generated": "2026-12-10T18:56:26.971551+00:00"
       },
-      "apariciones": 47,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
+    },
+    {
+      "key": "javier milei celebro reforma banco central carta organica kirchnerista afuera",
+      "title": "Javier Milei celebró la reforma del Banco Central: “Carta Orgánica kirchnerista, ¡afuera!”",
+      "score": 0.489,
+      "sources_count": 1,
+      "first_seen": "2026-12-10T10:18:39+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Javier Milei celebró la reforma del Banco Central: “Carta Orgánica kirchnerista, ¡afuera!”",
+          "url": "https://necocheanews.com.ar/titulo-javier-milei-celebra-la-reforma-de-la-carta-organica-del-bcra-y-retira-la-placa-kirchnerista/",
+          "published_at": "2026-12-10T10:18:39+00:00",
+          "first_seen": "2026-12-10T18:53:39.903895+00:00",
+          "category": "NACIONALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "En un acto bajo la lluvia, el presidente anunció la entrada en vigor de la nueva Carta Orgánica del Banco Central, calificándola de fin a una “estafa de 91 años” y retiró la inscripción que había quedado como símbolo de la gestión kirchnerista. El miércoles, el presidente Javier Milei encabezó una ceremonia en la sede del Banco Central de la República Argentina (BCRA) para dar a conocer la promulgación de la nueva Carta Orgánica.",
+          "Durante su discurso, el mandatario denunció la “Carta Orgánica kirchnerista” y afirmó que la medida pone fin a una estafa que, según él, costó a los argentinos casi 13 trillones de puntos porcentuales de inflación en 91 años. En el mismo acto, Milei desmontó la placa institucional que había sido modificada durante la gestión kirchnerista."
+        ],
+        "generated": "2026-12-10T18:56:27.912912+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00"
     },
     {
       "key": "trabajo conjunto logramos recuperar plaza continuar festejos celebro intendente",
@@ -916,10 +758,10 @@
           "El Intendente Arturo Rojas encabezó la jornada de cierre de los festejos, agradeciendo la colaboración de municipios, trabajadores, puesteros y comerciantes que permitieron recuperar los espacios afectados por la lluvia del domingo. Tras el temporal que azotó la ciudad el pasado domingo, la administración municipal, junto a los empleados, puesteros y diversos actores de la fiesta, logró restablecer la Plaza Dardo Rocha y reanudar las celebraciones del 145° aniversario de Necochea. La reprogramación, facilitada por el día no laborable, permitió concluir la conmemoración con actividades artísticas, gastronómicas, ferias y zonas de recreación para toda la familia.",
           "Corte de la torta y participación popular El tradicional corte de la torta volvió a reunir a vecinos y visitantes. El intendente Rojas, acompañado por su equipo de gobierno, repartió porciones de una torta de 145 kg, una por cada año de historia de la ciudad."
         ],
-        "generated": "2026-12-10T09:01:06.969394+00:00"
+        "generated": "2026-12-10T18:57:49.996806+00:00"
       },
-      "apariciones": 34,
-      "ultima_impresion": "2026-12-10T09:00:00.981080+00:00",
+      "apariciones": 35,
+      "ultima_impresion": "2026-12-10T18:53:39.903895+00:00",
       "penalizacion": 0.0
     }
   ]
