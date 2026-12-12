@@ -1,12 +1,70 @@
 {
-  "generated_at": "2026-12-12T22:30:00.602310+00:00",
+  "generated_at": "2026-12-12T22:34:08.580299+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "hay pensar ciudad grande",
+      "title": "“Hay que pensar la ciudad en grande”",
+      "score": 1.273,
+      "sources_count": 1,
+      "first_seen": "2026-12-12T22:18:47+00:00",
+      "image": "https://cdnartic.ar/3LCtfnwYLY4QJ3Xy3QlnVzzQTQg=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/sebastian_serqueira.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "“Hay que pensar la ciudad en grande”",
+          "url": "https://elecos.com.ar/hay-que-pensar-la-ciudad-en-grande",
+          "published_at": "2026-12-12T22:18:47+00:00",
+          "first_seen": "2026-12-12T22:34:08.580299+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/3LCtfnwYLY4QJ3Xy3QlnVzzQTQg=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/sebastian_serqueira.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La ciudad Añadir como fuente en “Hay que pensar la ciudad en grande” Sebastián Serqueira planteó la necesidad de ampliar la mirada y superar las barreras que, como sociedad, muchas veces se imponen 12 de diciembre de 2026 | 19:18 En Ecos Diarios. Sebastián Serqueira dio su punto de vista sobre la ciudad Ads Julieta Moreno Ads Redacción Ads “Cada ciudad tiene su propia identidad; no es lo mismo ser ciudadano en Necochea que en Mar del Plata y nosotros estamos en la búsqueda de esa identidad o quizás a veces no la sabemos ver ”, expresó el artista Sebastián Serqueira , al referirse al desarrollo de Necochea.",
+          "Para él, cuando uno logra definir su identidad o, en este caso, la identidad de una ciudad, “se abren puertas y se empieza a superar ese límite o barrera que nos imponemos”."
+        ],
+        "generated": "2026-12-12T22:34:41.906897+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00"
+    },
+    {
+      "key": "jorge sola cuestiono falta dialogo gobierno",
+      "title": "Jorge Sola cuestionó la falta de diálogo con el Gobierno",
+      "score": 1.244,
+      "sources_count": 1,
+      "first_seen": "2026-12-12T22:02:21+00:00",
+      "image": "https://cdnartic.ar/bHQRAeS4KhLSFa8yvh5zJHrkbPM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jorge_sola.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Jorge Sola cuestionó la falta de diálogo con el Gobierno",
+          "url": "https://elecos.com.ar/jorge-sola-cuestiono-la-falta-de-dialogo-con-el-gobierno",
+          "published_at": "2026-12-12T22:02:21+00:00",
+          "first_seen": "2026-12-12T22:34:08.580299+00:00",
+          "category": "mundo-gremial",
+          "image": "https://cdnartic.ar/bHQRAeS4KhLSFa8yvh5zJHrkbPM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jorge_sola.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Mundo Gremial Añadir como fuente en Jorge Sola cuestionó la falta de diálogo con el Gobierno El secretario general de la CGT defendió la protesta del día 21. 12 de diciembre de 2026 | 19:02 Agotó las instancias. Sola explicó que las medidas de fuerzas se fueron dando porque el gobierno nunca llamó al diálogo.",
+          "| PH: Internet Ads El secretario general de la Confederación General del Trabajo (CGT) , Jorge Sola , defendió la convocatoria a la medida de fuerza del próximo 21 de diciembre y cuestionó la falta de diálogo del Gobierno nacional con las organizaciones sindicales, además de advertir sobre las consecuencias del programa económico en el empleo. Ads En declaraciones a Radio Con Vos, el dirigente sostuvo que la central obrera agotó las distintas instancias de reclamo antes de avanzar con una nueva jornada de protesta."
+        ],
+        "generated": "2026-12-12T22:34:43.121556+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00"
+    },
+    {
       "key": "cgt mar plata repudio visita javier milei advirtio crisis laboral",
       "title": "La CGT de Mar del Plata repudió la visita de Javier Milei y advirtió por la crisis laboral",
-      "score": 1.233,
+      "score": 0.732,
       "sources_count": 1,
       "first_seen": "2026-12-12T21:51:47+00:00",
       "image": "https://cdnartic.ar/rmk9Jll9FSA-oI0kh64P6oabS1I=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/cgt_mar_del_plata.webp",
@@ -26,16 +84,16 @@
           "Mundo Gremial Añadir como fuente en La CGT de Mar del Plata repudió la visita de Javier Milei y advirtió por la crisis laboral Miguel Guglielmotti cuestionó las políticas económicas nacionales y manifestó su preocupación por la actividad pesquera y el poder adquisitivo. 12 de diciembre de 2026 | 18:51 Leyenda: Movilización.",
           "La que llevó adelante la CGT de Mar del Plata para ir a manifestarse ante el presidente Milei | PH: Internet Ads La CGT Regional Mar del Plata-Batán realizó una movilización en rechazo a la visita del presidente Javier Milei a la ciudad balnearia, en el marco de la inauguración de una sede del Centro de Formación Capital Humano en el Instituto Unzué . Ads El secretario general de la central obrera, Miguel Guglielmotti , encabezó la protesta y cuestionó las consecuencias de las políticas económicas del Gobierno nacional sobre los trabajadores, los jubilados y los distintos sectores productivos de la región."
         ],
-        "generated": "2026-12-12T22:30:52.458949+00:00"
+        "generated": "2026-12-12T22:34:44.345975+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.597
     },
     {
       "key": "navidencias reunio emprendedoras locales centro cultural necochea",
       "title": "Navidencias reunió a emprendedoras locales en el Centro Cultural Necochea",
-      "score": 1.232,
+      "score": 0.732,
       "sources_count": 1,
       "first_seen": "2026-12-12T21:51:36+00:00",
       "image": "https://cdnartic.ar/mzznmX0zMpAN2UhYfix4_txUvMA=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/navidencias.webp",
@@ -55,16 +113,16 @@
           "La ciudad Añadir como fuente en Navidencias reunió a emprendedoras locales en el Centro Cultural Necochea La feria de Navidad contó con 25 stands de diseño, arte y producciones locales 12 de diciembre de 2026 | 18:51 En el Centro Cultural Necochea. Se realizó una nueva edición de Navidencias Ads El Centro Cultural Necochea Biblioteca Popular Andrés Ferreyra realizó este sábado por la tarde una nueva edición de Navidencias , su tradicional Feria de Navidad .",
           "La propuesta contó con el cupo de stands completo y reunió a 25 emprendimientos locales vinculados al diseño, el arte y la producción artesanal. Ads La jornada estuvo abierta al público y permitió recorrer los distintos puestos, conocer las producciones de emprendedoras de la ciudad y encontrar opciones de regalos para las fiestas."
         ],
-        "generated": "2026-12-12T22:30:52.945354+00:00"
+        "generated": "2026-12-12T22:34:44.841247+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.597
     },
     {
       "key": "maria elena walsh festival infantil",
       "title": "María Elena Walsh y el Festival Infantil",
-      "score": 1.214,
+      "score": 0.721,
       "sources_count": 1,
       "first_seen": "2026-12-12T21:40:39+00:00",
       "image": "https://cdnartic.ar/za63RblSUuxK3BhAU9pqlDknqhc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/historia_maria_elena_walsh.webp",
@@ -84,16 +142,16 @@
           "Nuestra Historia Añadir como fuente en María Elena Walsh y el Festival Infantil La reconocida escritora y compositora llegó a Necochea en enero de 1962 junto a Leda Valladares para presentar “Canciones para mirar”, en el marco de la primera edición del encuentro 12 de diciembre de 2026 | 18:40 Leda Valladares y María Elena Walsh. Llegaron a la ciudad para presentar “Canciones para mirar”, en 1962 Ads JUAN JOSE FLORES Ads Redacción -- Ads El 5 de enero de 1962, Necochea puso en marcha una celebración que, con el paso del tiempo, se convertiría en uno de los acontecimientos culturales más representativos de la ciudad.",
           "El Primer Festival de Espectáculos para Niños convocó a artistas de distintas disciplinas y ofreció durante varios días una programación que combinaba desfiles, cine, teatro, juegos y espectáculos musicales."
         ],
-        "generated": "2026-12-12T22:30:54.313004+00:00"
+        "generated": "2026-12-12T22:34:46.089023+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.597
     },
     {
       "key": "roberto zugazua gano categoria cruce 2026 bariloche",
       "title": "Roberto Zugazua ganó su categoría en El Cruce 2026 de Bariloche",
-      "score": 1.206,
+      "score": 0.716,
       "sources_count": 1,
       "first_seen": "2026-12-12T21:36:01+00:00",
       "image": "https://cdnartic.ar/mQq5k6lYb9XK7PboFsCnZR6J5aE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/roberto_zugazua_el_cruce_2026.webp",
@@ -113,74 +171,16 @@
           "Deportes locales Añadir como fuente en Roberto Zugazua ganó su categoría en El Cruce 2026 de Bariloche El atleta local fue el más destacado entre los caballeros de 50 a 54 años. Malcom Christensen fue segundo en división 12 de diciembre de 2026 | 18:36 Roberto Zugazua ganó su categoría y fue el mejor necochense en El Cruce Saucony 2026 Ads Con una destacada participación de representantes de Necochea , se desarrolló una nueva edición de El Cruce Saucony 2026 , una de las competencias de trail running más exigentes de Sudamérica , que reunió a corredores de distintos puntos del país en San Carlos de Bariloche .",
           "Entre los atletas locales sobresalieron Roberto Pablo Zugazua y Malcom Christensen , quienes registraron los mejores tiempos acumulados de la delegación necochense, con actuaciones que también les permitieron subir al podio de sus respectivas categorías."
         ],
-        "generated": "2026-12-12T22:30:55.714017+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
-    },
-    {
-      "key": "soeme necochea realizo balance labor gremial 2026",
-      "title": "Soeme Necochea realizó un balance de su labor gremial en 2026",
-      "score": 1.194,
-      "sources_count": 1,
-      "first_seen": "2026-12-12T21:28:29+00:00",
-      "image": "https://cdnartic.ar/tUJXT1wNLcjubTVT8HZVeh-21H0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/diego_zalazar.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Soeme Necochea realizó un balance de su labor gremial en 2026",
-          "url": "https://elecos.com.ar/soeme-necochea-realizo-un-balance-de-su-labor-gremial-en-2026",
-          "published_at": "2026-12-12T21:28:29+00:00",
-          "first_seen": "2026-12-12T22:30:00.602310+00:00",
-          "category": "mundo-gremial",
-          "image": "https://cdnartic.ar/tUJXT1wNLcjubTVT8HZVeh-21H0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/diego_zalazar.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Mundo Gremial Añadir como fuente en Soeme Necochea realizó un balance de su labor gremial en 2026 Diego Zalazar destacó el acompañamiento a los auxiliares escolares. 12 de diciembre de 2026 | 18:28 Diálogo. Diego Zalazar dijo que fue un año intenso y complejo, este 2026, donde hubo que apelar mucho a escuchar y hablar.",
-          "| PH: Ecos Diarios Ads El secretario de la seccional Necochea del Sindicato de Obreros y Empleados de la Educación y la Minoridad (Soeme) , Diego Zalazar , realizó un balance de las actividades desarrolladas durante 2026, destacando las capacitaciones gremiales y el acompañamiento a los trabajadores de todo el distrito. Ads Durante el año se realizaron jornadas de capacitación con la participación de referentes políticos y sindicales. Además, la organización participó de un Congreso Extraordinario Nacional de Delegados, en Capital Federal."
-        ],
-        "generated": "2026-12-12T22:30:57.089443+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
-    },
-    {
-      "key": "gremios mirada positiva congreso horizonte portuario quequen",
-      "title": "Los gremios y una mirada más que positiva sobre el congreso “Horizonte Portuario” en Quequén",
-      "score": 1.186,
-      "sources_count": 1,
-      "first_seen": "2026-12-12T21:23:54+00:00",
-      "image": "https://cdnartic.ar/PoFrLRuPCeWYwpRoBSYKSDVL73U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/congreso_horizonte_portuario.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Los gremios y una mirada más que positiva sobre el congreso “Horizonte Portuario” en Quequén",
-          "url": "https://elecos.com.ar/los-gremios-y-una-mirada-mas-que-positiva-sobre-el-congreso-horizonte-portuario-en-quequen",
-          "published_at": "2026-12-12T21:23:54+00:00",
-          "first_seen": "2026-12-12T22:00:01.349682+00:00",
-          "category": "mundo-gremial",
-          "image": "https://cdnartic.ar/PoFrLRuPCeWYwpRoBSYKSDVL73U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/congreso_horizonte_portuario.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Mundo Gremial Añadir como fuente en Los gremios y una mirada más que positiva sobre el congreso “Horizonte Portuario” en Quequén Juan Carlos Peralta y Roberto Gómez destacaron la importancia del encuentro desarrollado el último jueves, desde la perspectiva de los trabajadores. 12 de diciembre de 2026 | 18:23 Punto de inicio.",
-          "Para los representantes de los trabajadores este “Horizonte Portuario” debe tener continuidad en el tiempo. | PH: Ecos Diarios Ads La planificación de la actividad portuaria , la articulación entre los distintos sectores productivos y la necesidad de generar mayores oportunidades laborales fueron algunos de los aspectos destacados por los representantes sindicales tras su participación en el congreso “Horizonte Portuario” , desarrollado el último jueves en Quequén ."
-        ],
-        "generated": "2026-12-12T22:30:57.576436+00:00"
+        "generated": "2026-12-12T22:34:47.306061+00:00"
       },
       "apariciones": 2,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 1.0
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.597
     },
     {
       "key": "dos personas ilesas atras vuelco vehiculo altura kilometro 11 ruta 86",
       "title": "Dos personas ilesas atras el vuelco de un vehículo a la altura del kilómetro 11 de la Ruta 86",
-      "score": 1.177,
+      "score": 0.699,
       "sources_count": 1,
       "first_seen": "2026-12-12T22:16:01+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/05/patrullerojpg.webp",
@@ -200,16 +200,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | accidente de tránsito | Accidente vial Dos personas ilesas atras el vuelco de un vehículo a la altura del kilómetro 11 de la Ruta 86 ​El hecho ocurrió en inmediaciones del Aero Club, cuando el vehículo perdió el control por causas que se investigan, abandonó la calzada y avanzó unos 150 metros dentro de un establecimiento privado. Por Redacción TSN 12/12/2026 · 07:16 PM Agregar TSN Necochea en Dos personas resultaron sin heridas de gravedad luego de que el automóvil en el que circulaban despistara y volcara a la altura del kilómetro 11 de la Ruta Provincial 86 , en cercanías del Aero Club.",
           "​Por causas que aún son materia de investigación, el vehículo perdió el control, abandonó la cinta asfáltica e ingresó en un establecimiento rural lindero a la traza."
         ],
-        "generated": "2026-12-12T22:30:58.798504+00:00"
+        "generated": "2026-12-12T22:34:48.400488+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.597
     },
     {
       "key": "27ma fiesta deporte comenzo emotiva entrega menciones reconocimientos",
       "title": "La 27ma Fiesta del Deporte comenzó con una emotiva entrega de Menciones y Reconocimientos",
-      "score": 0.047,
+      "score": 0.015,
       "sources_count": 1,
       "first_seen": "2026-12-12T19:30:22+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FOTO-Menciones-y-Reconocimientos-2026-6.webp",
@@ -229,16 +229,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | círculo | Deporte La 27ma Fiesta del Deporte comenzó con una emotiva entrega de Menciones y Reconocimientos Más de 45 premios fueron los que entregó el Círculo de Periodistas Deportivos este sábado en el Teatro Municipal. Por Redacción TSN 12/12/2026 · 04:30 PM El equipo femenino de 9 de Julio LIFA fue premiado Agregar TSN Necochea en Con una emotiva ceremonia realizada este sábado al mediodía, el Círculo de Periodistas Deportivos de Necochea dio inicio a la 27ma Fiesta del Deporte “Juan Alberto Poteca” con la entrega de Menciones Especiales y Reconocimientos 2026 .",
           "Por primera vez, esta entrega que antecede a los premios “Puente Colgante”, se realizó en el Teatro Municipal “Luis Sandrini”, el cual contó con un excelente marco de público."
         ],
-        "generated": "2026-12-12T22:30:59.570966+00:00"
+        "generated": "2026-12-12T22:34:49.465772+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.017
     },
     {
       "key": "competir degustar llega fin semana primer campeonato pan dulce necochea",
       "title": "A competir y degustar: llega este fin de semana el Primer Campeonato de Pan Dulce en Necochea",
-      "score": 0.045,
+      "score": 0.015,
       "sources_count": 1,
       "first_seen": "2026-12-12T19:00:51+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Pan-dulce-Ilustrativa.webp",
@@ -258,16 +258,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | artesanal | Gastronomía A competir y degustar: llega este fin de semana el Primer Campeonato de Pan Dulce en Necochea Organiza la Dirección de Cultura junto al maestro panadero Pedro Alfredo Rodríguez, para este domingo en Turismo. Por Redacción TSN 12/12/2026 · 04:00 PM Agregar TSN Necochea en Este fin de semana llega un evento inédito para la ciudad, ya que la Dirección de Cultura del municipio de Necochea, junto al maestro panadero Pedro Alfredo Rodríguez, organizan el Primer Campeonato Regional del Pan Dulce Artesanal, que será este domingo 13 de diciembre , a partir de las 15, en la Secretaría de Turismo y Desarrollo Productivo.",
           "La propuesta busca posicionar a Necochea como un punto de referencia de la tradición panadera regional, poniendo en valor los saberes artesanales, el talento de panaderos y confiteros, y generando un nuevo atractivo turístico y cultural."
         ],
-        "generated": "2026-12-12T22:31:00.765100+00:00"
+        "generated": "2026-12-12T22:34:50.515127+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.017
     },
     {
       "key": "refuerzan controles rumbo costa suman drones ia detectar infracciones rutas",
       "title": "Refuerzan controles rumbo a la costa: suman drones con IA para detectar infracciones en las rutas",
-      "score": 0.025,
+      "score": 0.008,
       "sources_count": 1,
       "first_seen": "2026-12-12T18:56:41+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/12/multasjpg.webp",
@@ -287,16 +287,16 @@
           "TSN Necochea | ‹ VOLVER | Provincia | controles de tránsito | Prevención Refuerzan controles rumbo a la costa: suman drones con IA para detectar infracciones en las rutas El ministro de Transporte bonaerense, Martín Marinucci, anunció que los equipos ya entran en funcionamiento para prevenir siniestros durante la temporada. Identificarán conductores sin cinturón, usando el teléfono o realizando maniobras imprudentes.",
           "Por Redacción TSN 12/12/2026 · 03:56 PM Aumentan las multas por infracciones de tránsito: los nuevos valores Agregar TSN Necochea en El Gobierno de la provincia de Buenos Aires sumará drones equipados con inteligencia artificial para fiscalizar el tránsito en las rutas bonaerenses ."
         ],
-        "generated": "2026-12-12T22:31:01.963721+00:00"
+        "generated": "2026-12-12T22:34:51.604234+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.009
     },
     {
       "key": "compras navidenas banco provincia ofrece 35 ahorro tope cuotas interes",
       "title": "Compras navideñas: Banco Provincia ofrece hasta 35% de ahorro sin tope y 6 cuotas sin interés",
-      "score": 0.024,
+      "score": 0.008,
       "sources_count": 1,
       "first_seen": "2026-12-12T18:49:17+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/Raglos-de-Navidad.jpg",
@@ -316,16 +316,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | comercio local | Promociones y descuentos Compras navideñas: Banco Provincia ofrece hasta 35% de ahorro sin tope y 6 cuotas sin interés Banco Provincia ofrecerá hasta 35% de descuento sin tope y 6 cuotas sin interés del 19 al 23 de diciembre en comercios adheridos de Necochea y Quequén. Por Redacción TSN 12/12/2026 · 03:49 PM Agregar TSN Necochea en De cara a las celebraciones de fin de año, el Banco Provincia anunció una batería de beneficios especiales con sus tarjetas de crédito Visa y Mastercard destinada a impulsar las compras navideñas en comercios de Necochea, Quequén y toda la provincia de Buenos Aires .",
           "​La acción principal estará vigente del 19 al 23 de diciembre ."
         ],
-        "generated": "2026-12-12T22:31:03.146917+00:00"
+        "generated": "2026-12-12T22:34:52.675115+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.009
     },
     {
       "key": "otro bello lugar parque inauguro mismo dia anfiteatro pedro arozarena",
       "title": "Qué otro bello lugar del Parque se inauguró el mismo día que el Anfiteatro Pedro Arozarena",
-      "score": 0.006,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-12T16:30:11+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261212_0839162.webp",
@@ -345,16 +345,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | Anfiteatro | Efeméride local Qué otro bello lugar del Parque se inauguró el mismo día que el Anfiteatro Pedro Arozarena Se trata de uno de los paseos y lugares en el que aún se reúnen familias y amigos a pasar buenos momentos al aire libre. Por Redacción TSN 12/12/2026 · 01:30 PM Agregar TSN Necochea en El 12 de diciembre de 1965 , Necochea inauguraba dos obras que pasarían a formar parte del patrimonio y la identidad del Parque Miguel Lillo.",
           "A pocos metros del flamante Anfiteatro , que abría sus puertas aquel día, también se ponía en funcionamiento otra atracción: la fuente luminosa, un particular juego de agua y luces que se sumaba al paisaje del espacio verde . Ambas obras habían sido impulsadas en el marco de los preparativos para la apertura de la temporada turística 1965/66 y representaban una apuesta por incorporar infraestructura y atractivos al parque."
         ],
-        "generated": "2026-12-12T22:33:08.349001+00:00"
+        "generated": "2026-12-12T22:37:02.597957+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "fiesta deporte prepara vivir edicion especial",
       "title": "La fiesta del deporte se prepara para vivir una edición especial",
-      "score": 0.003,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-12T11:52:42+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/bbf42ba7-ed83-44fb-86f8-5e7360ceec7a.jpg",
@@ -374,16 +374,16 @@
           "El presidente del Círculo de Periodistas Deportivos de Necochea, visitó los estudios de Zoom El Deportivo y brindó detalles de la primera jornada de reconocimientos, que se realizará este sábado desde las 11 en el Teatro Municipal Luis Sandrini. Además, destacó el crecimiento del deporte local y el trabajo de organización de la 27ª Fiesta del Deporte “Juan Alberto Poteca”.",
           "La ciudad de Necochea se prepara para vivir una nueva edición de la tradicional Fiesta del Deporte “Juan Alberto Poteca”, organizada por el Círculo de Periodistas Deportivos. En la previa de una de las celebraciones más importantes del calendario deportivo local, el presidente de la institución, Luciano Badie, visitó los estudios de Nec Radio y compartió las expectativas y los detalles de una edición que tendrá características especiales."
         ],
-        "generated": "2026-12-12T22:33:35.585519+00:00"
+        "generated": "2026-12-12T22:37:29.231386+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "villa diaz velez vive previa final",
       "title": "Villa Díaz Vélez vive la previa de una final",
-      "score": 0.003,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-12T11:46:05+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/1f85f7a9-fb50-4185-adf5-af376defffd4.jpg",
@@ -403,16 +403,16 @@
           "Lautaro Portas Heim y Santiago Iparraguirre, palpitaron la revancha ante Independiente de San Cayetano, destacaron el compromiso del plantel, el aporte de los juveniles y la importancia de jugar la definición ante su gente. Villa Díaz Vélez se prepara para vivir una jornada especial.",
           "Después del empate sin goles en el encuentro de ida frente a Independiente de San Cayetano, el conjunto de Necochea afrontará este domingo la revancha de la final del Torneo “Sergio ‘Giuseppe’ Portugal”, con la ilusión de quedarse con el título ante su público. En la previa de una definición que genera grandes expectativas, Lautaro Portas Heim y Santiago Iparraguirre, dialogaron con Zoom El Deportivo y compartieron sus sensaciones sobre el camino recorrido, el rendimiento del equipo y lo que representa disputar una nueva final con la posibilidad de consagrarse en casa."
         ],
-        "generated": "2026-12-12T22:33:37.906157+00:00"
+        "generated": "2026-12-12T22:37:31.566668+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "festival voces 96 alumnos cerraran ano dos funciones musica vivo teatro toledo",
       "title": "Festival de Voces: 96 alumnos cerrarán el año con dos funciones y música en vivo en el Teatro Toledo",
-      "score": 0.003,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-11T12:29:42+00:00",
       "image": null,
@@ -432,11 +432,11 @@
           "La academia de Alfonso Méndez realizará este domingo 13 de diciembre su gala de cierre anual con dos funciones, a las 15 y a las 19, en el Teatro Toledo. Participarán 96 alumnos y habrá distintos grupos vocales, ocho músicos en escena y una puesta pensada con estética y dinámica profesional. Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Alfonso Méndez anticipó cómo será el cierre anual de sus talleres de canto, que este domingo 13 de diciembre reunirán a 96 alumnos sobre el escenario del Teatro Toledo en dos funciones completamente diferentes.",
           "La primera presentación será a las 15 , mientras que la segunda comenzará a las 19 . “Cada función tiene espectáculos distintos que los chicos preparan exclusivamente para el cierre del ciclo”, explicó Méndez. 96 alumnos y diferentes propuestas vocales La gala reunirá a distintos grupos que trabajaron durante todo el año."
         ],
-        "generated": "2026-12-12T22:33:48.123314+00:00"
+        "generated": "2026-12-12T22:37:39.669827+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.017
     },
     {
       "key": "denunciaron persona necochea ejercer psicologia titulo habilitante",
@@ -461,10 +461,10 @@
           "El Colegio de Psicólogas y Psicólogos de la Provincia de Buenos Aires Distrito IX presentó una denuncia penal contra una persona de Necochea acusada de ejercer la psicología sin contar con título universitario habilitante ni con la matrícula profesional correspondiente. De acuerdo con lo informado por la institución, la persona denunciada ofrecería y brindaría terapias psicológicas individuales en un consultorio privado de la ciudad, pese a no reunir los requisitos establecidos para ejercer legalmente la profesión.",
           "Según se expuso en la denuncia, para presentarse ante pacientes o consultantes habría invocado un título de nivel terciario y distintos certificados correspondientes a cursos privados. Desde el Colegio aclararon que esas certificaciones, independientemente de la validez que puedan tener para otros fines, no habilitan para desarrollar actividades reservadas al ejercicio profesional de la psicología."
         ],
-        "generated": "2026-12-12T22:33:40.431066+00:00"
+        "generated": "2026-12-12T22:37:33.816655+00:00"
       },
-      "apariciones": 21,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
+      "apariciones": 22,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
       "penalizacion": 0.0
     },
     {
@@ -490,10 +490,10 @@
           "Personal de la DDI Necochea llevó adelante un allanamiento en Quequén en el marco de una investigación por tenencia ilegal de arma de fuego de uso civil. El procedimiento culminó con el secuestro de dos armas de fuego y distintas municiones. La causa se inició a partir de una denuncia radicada en la Comisaría Segunda, en la que se daba cuenta de una situación de vulnerabilidad en la que se encontraría un hombre de 74 años residente en Quequén.",
           "Según la información aportada en la denuncia, el hombre tendría armas de fuego en su poder. A partir de ese dato, los investigadores realizaron averiguaciones y tomaron declaraciones testimoniales que permitieron identificar al involucrado y establecer su domicilio. Con los elementos reunidos, la UFI N.º 30 solicitó una orden de allanamiento y secuestro, que fue otorgada por el Juzgado de Garantías N.º 2 del Departamento Judicial Necochea."
         ],
-        "generated": "2026-12-12T22:33:43.470694+00:00"
+        "generated": "2026-12-12T22:37:36.083111+00:00"
       },
-      "apariciones": 21,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
+      "apariciones": 22,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
       "penalizacion": 0.0
     },
     {
@@ -519,10 +519,10 @@
           "La red reúne a escuelas, centros de salud, organizaciones sociales, instituciones deportivas y entidades comunitarias de un amplio sector de Necochea. Tras una jornada de testeos gratuitos de VIH y sífilis, sus integrantes destacaron la importancia de trabajar sobre la prevención, romper prejuicios y acercar las políticas de cuidado directamente a los barrios.",
           "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Eleonora Sinelli, María Gabriela Laplaca y Germán Alberto, integrantes de Red Sudoeste , repasaron el trabajo que vienen desarrollando desde hace aproximadamente un año junto a instituciones educativas, sanitarias y comunitarias de una extensa zona de Necochea."
         ],
-        "generated": "2026-12-12T22:33:45.827159+00:00"
+        "generated": "2026-12-12T22:37:37.880774+00:00"
       },
-      "apariciones": 21,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
+      "apariciones": 22,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
       "penalizacion": 0.0
     },
     {
@@ -548,11 +548,11 @@
           "Con la modificación de la Ley de Educación Nacional, el Ejecutivo permite difundir los indicadores de las pruebas Aprender identificando a cada escuela y garantiza a los padres el acceso a los resultados de sus hijos, manteniendo la protección de datos personales. El presidente firmó el jueves el Decreto de Necesidad y Urgencia 1483/2026, que altera el artículo 97 de la Ley 26.206 y establece nuevas condiciones para la publicación de los datos e indicadores del sistema educativo argentino.",
           "La norma, publicada en el Boletín Oficial, tiene como objetivo facilitar el acceso a la información pública, mejorar la calidad de la educación y fomentar la participación de las familias."
         ],
-        "generated": "2026-12-12T22:33:49.061321+00:00"
+        "generated": "2026-12-12T22:37:40.495119+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "iconica campera thriller michael jackson vende 13 millones dolares abu dabi",
@@ -577,11 +577,11 @@
           "La chaqueta de cuero rojo y negro que el Rey del Pop lució en el videoclip de 1983 alcanzó un precio récord en una subasta organizada por Julien’s Auctions. Una subasta histórica En el marco de la exposición “Michael Jackson: The Fashion Legacy”, celebrada en el hotel Rosewood de Abu Dabi, la campera fue adquirida por un comprador anónimo por 13,3 millones de dólares. El monto supera ampliamente la cifra alcanzada en la última venta de la misma prenda, realizada en junio de 2011 por 1,8 millones de dólares, y la convierte en la pieza musical más cara jamás vendida en una subasta.",
           "Diseño y origen La chaqueta fue diseñada por Deborah Nadoolman Landis, vestuarista y esposa del director John Landis, quien dirigió el video. Con hombros marcados y un corte en V, la prenda buscaba realzar la silueta de Jackson."
         ],
-        "generated": "2026-12-12T22:33:50.001466+00:00"
+        "generated": "2026-12-12T22:37:41.315333+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "river rosario central preparan formaciones final clausura",
@@ -606,11 +606,11 @@
           "Los técnicos Leonardo Ponzio y Jorge Almirón revelan sus alineaciones preliminares de cara al partido decisivo del torneo, que se disputará este sábado 12 de diciembre a las 19 hs en el Estadio Único de La Plata. River Plate prepara un equipo muy similar al que goleó 6‑1 a Independiente en semifinales. La posible formación incluye a Santiago Beltrán; la defensa de Gonzalo Montiel, Nicolás Otamendi, Lautaro Rivero y Marcos Acuña; el mediocampo de Tobías Andrada, Santiago Espíndola y Tomás Galván; y el ataque de Thiago Almada, Ángel Correa y Sebastián Driussi.",
           "La principal novedad es la recuperación de Otamendi y Andrada, quienes presentaron molestias en el partido contra Independiente pero entrenaron sin inconvenientes. Además, Driussi habría ganado la pulseada a Lucas Beltrán para ocupar el puesto de centrodelantero."
         ],
-        "generated": "2026-12-12T22:33:50.932029+00:00"
+        "generated": "2026-12-12T22:37:42.141549+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "lionel messi llego mundo harry potter asi cambio pelota escoba voladora",
@@ -635,11 +635,11 @@
           "El astro del fútbol argentino apareció en los pasillos de Hogwarts vistiendo los colores de Gryffindor y su icónico número 10, como parte de la promoción de la nueva serie de la saga, que llegará a la plataforma el próximo viernes 25 de diciembre. Messi se unió al actor Dominic McLaughlin, quien interpretará al joven mago, en un spot difundido en redes bajo el lema navideño “El amistoso que llevó la magia a nuevas alturas”. En la pieza, el excapitán de la Selección llega al castillo con su habitual bolso deportivo; de él escapa una Snitch dorada que lo lleva a descubrir una escoba con su nombre grabado.",
           "Tras cambiar su ropa de entrenamiento por el uniforme de Gryffindor, Messi recorre el túnel que conduce al campo de Quidditch. Allí lo recibe Harry Potter con un “¿Listo?” y, tras un breve “Vamos” del futbolista del Inter Miami, ambos salen juntos ante una tribuna llena de espectadores."
         ],
-        "generated": "2026-12-12T22:33:51.865109+00:00"
+        "generated": "2026-12-12T22:37:42.737742+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "javier milei celebro reforma banco central carta organica kirchnerista afuera",
@@ -664,11 +664,11 @@
           "En un acto bajo la lluvia, el presidente anunció la entrada en vigor de la nueva Carta Orgánica del Banco Central, calificándola de fin a una “estafa de 91 años” y retiró la inscripción que había quedado como símbolo de la gestión kirchnerista. El miércoles, el presidente Javier Milei encabezó una ceremonia en la sede del Banco Central de la República Argentina (BCRA) para dar a conocer la promulgación de la nueva Carta Orgánica.",
           "Durante su discurso, el mandatario denunció la “Carta Orgánica kirchnerista” y afirmó que la medida pone fin a una estafa que, según él, costó a los argentinos casi 13 trillones de puntos porcentuales de inflación en 91 años. En el mismo acto, Milei desmontó la placa institucional que había sido modificada durante la gestión kirchnerista."
         ],
-        "generated": "2026-12-12T22:33:52.802158+00:00"
+        "generated": "2026-12-12T22:37:43.562430+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "trabajo conjunto logramos recuperar plaza continuar festejos celebro intendente",
@@ -693,11 +693,11 @@
           "El Intendente Arturo Rojas encabezó la jornada de cierre de los festejos, agradeciendo la colaboración de municipios, trabajadores, puesteros y comerciantes que permitieron recuperar los espacios afectados por la lluvia del domingo. Tras el temporal que azotó la ciudad el pasado domingo, la administración municipal, junto a los empleados, puesteros y diversos actores de la fiesta, logró restablecer la Plaza Dardo Rocha y reanudar las celebraciones del 145° aniversario de Necochea. La reprogramación, facilitada por el día no laborable, permitió concluir la conmemoración con actividades artísticas, gastronómicas, ferias y zonas de recreación para toda la familia.",
           "Corte de la torta y participación popular El tradicional corte de la torta volvió a reunir a vecinos y visitantes. El intendente Rojas, acompañado por su equipo de gobierno, repartió porciones de una torta de 145 kg, una por cada año de historia de la ciudad."
         ],
-        "generated": "2026-12-12T22:33:53.794068+00:00"
+        "generated": "2026-12-12T22:37:44.382567+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-12T22:30:00.602310+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-12T22:34:08.580299+00:00",
+      "penalizacion": 0.003
     }
   ]
 }
