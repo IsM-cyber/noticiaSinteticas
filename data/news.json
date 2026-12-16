@@ -1,157 +1,369 @@
 {
-  "generated_at": "2026-12-16T16:30:01.147963+00:00",
+  "generated_at": "2026-12-16T22:36:30.475388+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
-      "key": "pensiones no contributivas nuevos montos enero 2027",
-      "title": "​Pensiones No Contributivas: los nuevos montos para enero de 2027",
-      "score": 1.181,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T16:18:25+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/01/Captura-de-pantalla-2024-01-25-182321.jpg",
+      "key": "menor debio rescatado bomberos caer pozo ciego",
+      "title": "Un menor debió ser rescatado por los bomberos tras caer a un pozo ciego",
+      "score": 2.738,
+      "sources_count": 2,
+      "first_seen": "2026-12-16T21:01:17+00:00",
+      "image": "https://cdnartic.ar/6LWrqTZnyQUpkqFV4yDaeVvn_oQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/quinta.webp",
       "articles": [
         {
+          "portal": "Ecos Diarios",
+          "title": "Un menor debió ser rescatado por los bomberos tras caer a un pozo ciego",
+          "url": "https://elecos.com.ar/un-joven-cayo-en-un-pozo-de-una-quinta-y-debio-ser-hospitalizado",
+          "published_at": "2026-12-16T21:01:17+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "13",
+          "image": "https://cdnartic.ar/6LWrqTZnyQUpkqFV4yDaeVvn_oQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/quinta.webp"
+        },
+        {
           "portal": "TSN Necochea",
-          "title": "​Pensiones No Contributivas: los nuevos montos para enero de 2027",
-          "url": "https://tsnnecochea.com.ar/generales/pensiones-no-contributivas-los-nuevos-montos-para-enero-de-2027-245159/",
-          "published_at": "2026-12-16T16:18:25+00:00",
-          "first_seen": "2026-12-16T16:30:01.147963+00:00",
-          "category": "ANSES",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/01/Captura-de-pantalla-2024-01-25-182321.jpg"
+          "title": "Un menor de edad fue rescatado tras caer a un pozo en una quinta de 106 y 111",
+          "url": "https://tsnnecochea.com.ar/locales/un-menor-de-edad-fue-rescatado-tras-caer-a-un-pozo-en-una-quinta-de-98-y-107-245181/",
+          "published_at": "2026-12-16T21:24:15+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "herido",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-18.07.41.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | ANSES | ANSES ​Pensiones No Contributivas: los nuevos montos para enero de 2027 Con el ajuste del 1,52% definido por la ANSES, se actualizaron los haberes por invalidez, vejez y madres de siete hijos, a la espera de definiciones sobre el refuerzo de $70.000. Por Redacción TSN 16/12/2026 · 01:18 PM Anses Lobería Agregar TSN Necochea en Los titulares de las Pensiones No Contributivas (PNC) comenzarán el 2027 con un incremento en sus haberes.",
-          "A partir de enero, la Administración Nacional de la Seguridad Social ( ANSES ) aplicará una suba del 1,52% , calculada en base a la fórmula de movilidad vigente que toma como referencia el índice de inflación de noviembre publicado por el INDEC (1,5% , con una variación interanual del 31,9%)."
+          "Policiales Añadir como fuente en Un menor debió ser rescatado por los bomberos tras caer a un pozo ciego La rápida intervención de Policía y Bomberos permitió sacarlo y trasladarlo al hospital en minutos 16 de diciembre de 2026 | 18:01 Policía, Bomberos y una ambulancia trabajaron en el lugar Ads Un adolescente de 15 años debió ser rescatado por los Bomberos de Necochea tras caer a un pozo ciego en una quinta ubicada 98 y 107. Ads El menor se encontraba en el lugar junto a otros chicos de su edad, cuando pisó unas maderas que se encontraban cubriendo la boca de un pozo.",
+          "Las maderas no soportaron el peso del joven, que cayó hasta el fondo, a más de 10 metros de profundidad. Ads Los compañeros del chico accidentado llamaron inmediatamente a emergencias, lo que permitió la intervención de la Policía, que dio aviso a Bomberos de Necochea y Defensa Civil."
         ],
-        "generated": "2026-12-16T16:31:10.132937+00:00"
+        "generated": "2026-12-16T22:37:24.930088+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00"
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
     },
     {
-      "key": "artistas presentaran domingo apertura temporada verano necochea",
-      "title": "Qué artistas se presentarán este domingo en la Apertura de la Temporada de verano en Necochea",
-      "score": 1.163,
+      "key": "feria navidena cef quequen",
+      "title": "Feria navideña en el CEF de Quequén",
+      "score": 1.173,
       "sources_count": 1,
-      "first_seen": "2026-12-16T16:07:45+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/05-12-FOTO-La-Rutera.webp",
+      "first_seen": "2026-12-16T21:22:36+00:00",
+      "image": "https://cdnartic.ar/WDKgsaahG4DCVn-Q0gPBuUPFA4A=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/08/feria.webp",
       "articles": [
         {
-          "portal": "TSN Necochea",
-          "title": "Qué artistas se presentarán este domingo en la Apertura de la Temporada de verano en Necochea",
-          "url": "https://tsnnecochea.com.ar/generales/que-artistas-se-presentaran-este-domingo-en-la-apertura-de-la-temporada-de-verano-en-necochea-245156/",
-          "published_at": "2026-12-16T16:07:45+00:00",
-          "first_seen": "2026-12-16T16:30:01.147963+00:00",
-          "category": "Apertura",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/05-12-FOTO-La-Rutera.webp"
+          "portal": "Ecos Diarios",
+          "title": "Feria navideña en el CEF de Quequén",
+          "url": "https://elecos.com.ar/feria-navidena-en-el-cef-de-quequen",
+          "published_at": "2026-12-16T21:22:36+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/WDKgsaahG4DCVn-Q0gPBuUPFA4A=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/08/feria.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | Apertura | En Peatonal y 4 bis Qué artistas se presentarán este domingo en la Apertura de la Temporada de verano en Necochea El comienzo de las actividades está previsto para las 18 hs. Por Redacción TSN 16/12/2026 · 01:07 PM Agregar TSN Necochea en Con una jornada que combinará música y expresiones artísticas, el próximo domingo 20 de diciembre, a partir de las 18 horas, se realizará la apertura oficial de la temporada de verano en la Peatonal 83 . Desde la Municipalidad anticiparon este miércoles que el acto inaugural contará con el tradicional corte de cinta, encabezado por el intendente Dr.",
-          "Arturo Rojas, y la bendición por parte del párroco de Nuestra Señora de Lourdes de Necochea, Pablo Boldrini. En este marco, también se presentará la ya clásica intervención artística sobre la calle de la Peatonal 83 , una propuesta que renueva cada año la imagen de este espacio emblemático."
+          "La ciudad Añadir como fuente en Feria navideña en el CEF de Quequén El encuentro se realizará este domingo y reunirá a 60 emprendimientos 16 de diciembre de 2026 | 18:22 El encuentro se realizará este domingo y reunirá a 60 emprendimientos Ads Este domingo 20, de 17 a 21, se realizará una nueva edición de “ De Feria ” en el CEF Nº 76 de Quequén . La propuesta reunirá a 60 emprendimientos artesanales y, en esta oportunidad, incluirá una iniciativa solidaria destinada a colaborar con Cáritas . Ads Durante la jornada, quienes se acerquen podrán recorrer los distintos puestos, conocer a los emprendedores y encontrar productos elaborados de manera artesanal, en una edición pensada también para quienes buscan anticipar sus regalos de Navidad .",
+          "En el marco de la actividad, De Feria se sumará a una campaña solidaria junto con el Club de Leones . Se recibirán alimentos no perecederos que luego serán donados a Cáritas."
         ],
-        "generated": "2026-12-16T16:31:10.929273+00:00"
+        "generated": "2026-12-16T22:37:29.363056+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00"
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
     },
     {
-      "key": "festi orillas tarde celebrar compartir disfrutar junto rio",
-      "title": "Festi Orillas: una tarde para celebrar compartir y disfrutar junto al río",
-      "score": 1.158,
+      "key": "municipio san cayetano decreto asueto administrativo dias 24 31 diciembre",
+      "title": "El municipio de San Cayetano decretó asueto administrativo para los días 24 y 31 de diciembre",
+      "score": 1.085,
       "sources_count": 1,
-      "first_seen": "2026-12-16T15:06:31+00:00",
-      "image": "https://cdnartic.ar/4TsKzh_2BL3IBOPyJBzAk9YFbME=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/eugenia_ferrario_2.webp",
+      "first_seen": "2026-12-16T20:26:24+00:00",
+      "image": "https://cdnartic.ar/HFGHPoAQaYlALK00ycAUbQSIX3Y=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/05/muni_san_cayetano.webp",
       "articles": [
         {
           "portal": "Ecos Diarios",
-          "title": "Festi Orillas: una tarde para celebrar compartir y disfrutar junto al río",
-          "url": "https://elecos.com.ar/festi-orillas-una-tarde-para-celebrar-compartir-y-disfrutar-junto-al-rio",
-          "published_at": "2026-12-16T15:06:31+00:00",
-          "first_seen": "2026-12-16T16:00:00.517758+00:00",
-          "category": "ecos-radio",
-          "image": "https://cdnartic.ar/4TsKzh_2BL3IBOPyJBzAk9YFbME=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/eugenia_ferrario_2.webp"
+          "title": "El municipio de San Cayetano decretó asueto administrativo para los días 24 y 31 de diciembre",
+          "url": "https://elecos.com.ar/el-municipio-de-san-cayetano-decreto-asueto-administrativo-para-los-dias-24-y-31-de-diciembre",
+          "published_at": "2026-12-16T20:26:24+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/HFGHPoAQaYlALK00ycAUbQSIX3Y=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/05/muni_san_cayetano.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Ecos Radio Añadir como fuente en Festi Orillas: una tarde para celebrar compartir y disfrutar junto al río 16 de diciembre de 2026 | 12:06 Ads Este sábado llega Festi Orillas , una propuesta para disfrutar de una tarde diferente, con música en vivo, pintura, feria de emprendedores y muchas expresiones artísticas. De 17 a 21 horas, la Escuela Superior de Arte N° 1 Orillas del Quequén abrirá sus puertas y el hermoso predio en Jesuita Cardiel para compartir una jornada de encuentro, celebración y arte junto al río .",
-          "En Desde Temprano conversamos con su directora, Eugenia Ferrario , quien nos contó todos los detalles de esta invitación abierta a toda la comunidad. Escuchá la nota completa en el siguiente link: Ads Ads Ads Temas evento Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
+          "La región y provincia Añadir como fuente en El municipio de San Cayetano decretó asueto administrativo para los días 24 y 31 de diciembre A través del Decreto Nº 1449/2026, las autoridades municipales oficializaron la medida que alcanza a todo el personal de la administración pública local durante las próximas jornadas festivas de fin de año. 16 de diciembre de 2026 | 17:26 Se aplicará el asueto administrativo decretado por el municipio para los días 24 y 31 de diciembre, afectando la atención al público en las dependencias locales durante las fiestas.",
+          "Ads El gobierno local ha formalizado recientemente la implementación de un asueto administrativo para el ámbito municipal , el cual tendrá vigencia durante las jornadas del jueves 24 y 31 de diciembre ."
         ],
-        "generated": "2026-12-16T16:31:12.351521+00:00"
+        "generated": "2026-12-16T22:37:30.623702+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
     },
     {
-      "key": "buenas nuevas gardel trump xi jinping tango volvio conquistar mundo",
-      "title": "Buenas Nuevas - Gardel, Trump, Xi Jinping y un tango que volvió a conquistar al mundo",
-      "score": 0.627,
+      "key": "inestabilidad calor necochea quequen como sigue tiempo dice alerta amarilla jueves",
+      "title": "Inestabilidad y calor en Necochea y Quequén: cómo sigue el tiempo y qué dice la alerta amarilla para el jueves",
+      "score": 1.076,
       "sources_count": 1,
-      "first_seen": "2026-12-16T14:54:40+00:00",
-      "image": "https://cdnartic.ar/GK1l3JygiMnCw-znWD-3nsxQHmQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/g20.webp",
+      "first_seen": "2026-12-16T21:18:05+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/tormenta-necochea.webp",
       "articles": [
         {
-          "portal": "Ecos Diarios",
-          "title": "Buenas Nuevas - Gardel, Trump, Xi Jinping y un tango que volvió a conquistar al mundo",
-          "url": "https://elecos.com.ar/buenas-nuevas-gardel-trump-xi-jinping-y-un-tango-que-volvio-a-conquistar-al-mundo",
-          "published_at": "2026-12-16T14:54:40+00:00",
-          "first_seen": "2026-12-16T15:30:00.611145+00:00",
-          "category": "ecos-radio",
-          "image": "https://cdnartic.ar/GK1l3JygiMnCw-znWD-3nsxQHmQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/g20.webp"
+          "portal": "TSN Necochea",
+          "title": "Inestabilidad y calor en Necochea y Quequén: cómo sigue el tiempo y qué dice la alerta amarilla para el jueves",
+          "url": "https://tsnnecochea.com.ar/campo/inestabilidad-y-calor-en-necochea-y-quequen-como-sigue-el-tiempo-y-que-dice-la-alerta-amarilla-para-el-jueves-245180/",
+          "published_at": "2026-12-16T21:18:05+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "Alerta amarilla",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/tormenta-necochea.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Ecos Radio Añadir como fuente en Buenas Nuevas - Gardel, Trump, Xi Jinping y un tango que volvió a conquistar al mundo 16 de diciembre de 2026 | 11:54 Ads Hay canciones que tienen el poder de atravesar fronteras, generaciones y culturas. Y Por una cabeza , el clásico de Carlos Gardel y Alfredo Le Pera , es una prueba de ello. En Buenas Nuevas , de Desde Temprano , Micky nos trajo una escena que ocurrió durante una recepción de gala del G20 en Mar-a-Lago, Florida.",
-          "Dos de los hombres más poderosos del mundo, Donald Trump y Xi Jinping , se detuvieron a escuchar una orquesta que interpretaba este tango emblemático de nuestra música. Un momento que nos invita a pensar en el poder de la música: no necesita traducciones, no entiende de idiomas ni de fronteras. Cuando una obra está bien hecha, logra emocionar y conectar a personas de cualquier lugar del mundo, incluso décadas después de haber sido creada."
+          "TSN Necochea | ‹ VOLVER | Campo | Alerta amarilla | El tiempo Inestabilidad y calor en Necochea y Quequén: cómo sigue el tiempo y qué dice la alerta amarilla para el jueves Servicio Meteorológico Nacional (SMN) anticipa probabilidad de tormentas aisladas y ráfagas para lo que resta de este miércoles. Para mañana jueves se espera una máxima de 29°C y rige una advertencia por tormentas fuertes y ocasional caída de granizo.",
+          "Por Redacción TSN 16/12/2026 · 06:18 PM Conocé los detalles del alerta y cuáles son los cuidados básicos sugeridos por el Servicio Meteorológico. Agregar TSN Necochea en El cierre de este miércoles 16 y toda la jornada del jueves 17 estarán marcados por el calor y la inestabilidad en Necochea y Quequén , según el último informe actualizado del Servicio Meteorológico Nacional (SMN) ."
         ],
-        "generated": "2026-12-16T16:31:13.582498+00:00"
+        "generated": "2026-12-16T22:37:31.680291+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.55
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
     },
     {
-      "key": "villa diaz velez estacion quequen ganaron finales ida",
-      "title": "Villa Díaz Vélez y Estación Quequén ganaron las finales de ida",
-      "score": 0.613,
+      "key": "san cayetano celebra 10 aniversario espacio cultural",
+      "title": "San Cayetano celebra el 10º aniversario de su espacio cultural",
+      "score": 1.07,
       "sources_count": 1,
-      "first_seen": "2026-12-16T14:38:41+00:00",
-      "image": "https://cdnartic.ar/AfiBrViXSBg_VdX35r7hL6DpS_U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/liga_necochea_de_futbol_42.webp",
+      "first_seen": "2026-12-16T20:16:13+00:00",
+      "image": "https://cdnartic.ar/nR54jwoDIHjns4OF3bf_P-ZlYmM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/espacio_cultural_san_cayetano.webp",
       "articles": [
         {
           "portal": "Ecos Diarios",
-          "title": "Villa Díaz Vélez y Estación Quequén ganaron las finales de ida",
-          "url": "https://elecos.com.ar/villa-diaz-velez-y-estacion-quequen-ganaron-las-finales-de-ida",
-          "published_at": "2026-12-16T14:38:41+00:00",
-          "first_seen": "2026-12-16T15:30:00.611145+00:00",
-          "category": "11",
-          "image": "https://cdnartic.ar/AfiBrViXSBg_VdX35r7hL6DpS_U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/liga_necochea_de_futbol_42.webp"
+          "title": "San Cayetano celebra el 10º aniversario de su espacio cultural",
+          "url": "https://elecos.com.ar/san-cayetano-celebra-el-10o-aniversario-de-su-espacio-cultural",
+          "published_at": "2026-12-16T20:16:13+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/nR54jwoDIHjns4OF3bf_P-ZlYmM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/espacio_cultural_san_cayetano.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "Deportes locales Añadir como fuente en Villa Díaz Vélez y Estación Quequén ganaron las finales de ida El “Naranja” superó a Gimnasia en sexta y el “Verde” venció a Jorge Newbery en reserva, por la Liga Necochea de Fútbol 16 de diciembre de 2026 | 11:38 Ads Los campeonatos de sexta división y reserva de la Liga Necochea de Fútbol comenzaron a definir a sus campeones con la disputa de los encuentros de ida de ambas finales. En los dos compromisos hubo victorias por 2-1: Villa Díaz Vélez superó como local a Gimnasia en el Estadio Jorge “Vasco” Iparraguirre , mientras que Estación Quequén se impuso ante Jorge Newbery en Lobería .",
-          "De esta manera, el “ Naranja ” y el “ Verde ” afrontarán las revanchas con una ventaja mínima, en busca de cerrar las series y quedarse con los respectivos títulos."
+          "La región y provincia Añadir como fuente en San Cayetano celebra el 10º aniversario de su espacio cultural El lugar celebra su décimo aniversario el próximo miércoles 23 con una jornada abierta a la comunidad que incluirá presentaciones artísticas, exposiciones, la inauguración de un mural y el tradicional corte de torta. 16 de diciembre de 2026 | 17:16 El Espacio Cultural de San Cayetano celebra su primera década | PH: Internet Ads Ads Con motivo de cumplirse una década desde su inauguración, el próximo miércoles 23 a partir de las 20:30 horas, se festejará el 10º aniversario del Espacio Cultural.",
+          "Será una jornada festiva para compartir en familia, con propuestas artísticas al aire libre, recorridos por las instalaciones, muestra y torta de cumpleaños. La apertura de la celebración tendrá lugar sobre la calle Belgrano, donde los distintos talleres municipales realizarán una presentación especial para dar inicio al encuentro."
         ],
-        "generated": "2026-12-16T16:31:14.856931+00:00"
+        "generated": "2026-12-16T22:37:32.956900+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.55
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "camila burgardt leonardo elizondo fueron grandes protagonistas xxiv fiesta deporte",
+      "title": "Camila Burgardt y Leonardo Elizondo fueron los grandes protagonistas de la XXIV Fiesta del Deporte",
+      "score": 1.045,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T19:59:18+00:00",
+      "image": "https://cdnartic.ar/LsfcKqvmmh4wb9IyjOQVz3xrdVc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/premios_deporte_loberia.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Camila Burgardt y Leonardo Elizondo fueron los grandes protagonistas de la XXIV Fiesta del Deporte",
+          "url": "https://elecos.com.ar/camila-burgardt-y-leonardo-elizondo-fueron-los-grandes-protagonistas-de-la-xxiv-fiesta-del-deporte",
+          "published_at": "2026-12-16T19:59:18+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "108",
+          "image": "https://cdnartic.ar/LsfcKqvmmh4wb9IyjOQVz3xrdVc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/premios_deporte_loberia.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La región y provincia Añadir como fuente en Camila Burgardt y Leonardo Elizondo fueron los grandes protagonistas de la XXIV Fiesta del Deporte En una emotiva ceremonia realizada en el Club Jorge Newbery, de Lobería, la gimnasta Camila Burgardt fue distinguida como Deportista del Año 2026, mientras que el ajedrecista Leonardo Elizondo fue galardonado como la Revelación Deportiva. 16 de diciembre de 2026 | 16:59 Camila Burgardt y Leonardo Elizondo celebran junto a otros deportistas destacados durante la entrega de premios de la XXIV Fiesta del Deporte Ads La XXIV Fiesta del Deporte se desarrolló durante la noche de ayer en un salón del Club Jorge Newbery que contó con una masiva presencia de público.",
+          "El evento, que reunió a la comunidad local, permitió el reconocimiento de más de 100 atletas que destacaron en sus respectivas disciplinas a lo largo de este año."
+        ],
+        "generated": "2026-12-16T22:37:34.228302+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "ley reforma electoral no habra paso 2027 regira ficha limpia",
+      "title": "Es ley la reforma electoral: no habrá PASO en 2027 y regirá Ficha Limpia",
+      "score": 1.029,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T20:45:56+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/02/Boleta-Unica-Papel-elecciones.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Es ley la reforma electoral: no habrá PASO en 2027 y regirá Ficha Limpia",
+          "url": "https://tsnnecochea.com.ar/locales/es-ley-la-reforma-electoral-no-habra-paso-en-2027-y-regira-ficha-limpia-245177/",
+          "published_at": "2026-12-16T20:45:56+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "Cámara de Diputados",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/02/Boleta-Unica-Papel-elecciones.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Cámara de Diputados | Congreso Nacional Es ley la reforma electoral: no habrá PASO en 2027 y regirá Ficha Limpia Con 139 votos a favor y 113 en contra, la Cámara baja sancionó el proyecto impulsado por La Libertad Avanza y sus aliados. La norma también incorpora el casillero de lista completa en la Boleta Única de Papel, recorta a la mitad la publicidad gratuita en medios y modifica el financiamiento de campañas.",
+          "Por Redacción TSN 16/12/2026 · 05:45 PM Agregar TSN Necochea en La Cámara de Diputados convirtió en ley la reforma electoral , una iniciativa clave del Gobierno nacional que establece la suspensión de las elecciones Primarias, Abiertas, Simultáneas y Obligatorias (PASO) para 2027 e incorpora el mecanismo de Ficha Limpia , que impedirá postularse a cargos electivos a dirigentes con condena confirmada."
+        ],
+        "generated": "2026-12-16T22:37:35.399760+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "paro cgt como funcionaran bancos proximo lunes 21",
+      "title": "Paro de la CGT: cómo funcionarán los bancos el próximo lunes 21",
+      "score": 0.964,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T19:59:02+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/09/banco-nacion-necochea-800x445-2-728x405-1.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Paro de la CGT: cómo funcionarán los bancos el próximo lunes 21",
+          "url": "https://tsnnecochea.com.ar/locales/paro-de-la-cgt-como-funcionaran-los-bancos-el-proximo-lunes-21-245175/",
+          "published_at": "2026-12-16T19:59:02+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "Asociación Bancaria",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/09/banco-nacion-necochea-800x445-2-728x405-1.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Asociación Bancaria | CGT Paro de la CGT: cómo funcionarán los bancos el próximo lunes 21 Asociación Bancaria confirmó que suspenderá la atención en las últimas horas de la jornada mediante asambleas en los lugares de trabajo. En las sucursales del interior, la protesta se ajustará al cronograma local. Por Redacción TSN 16/12/2026 · 04:59 PM Banco Nación Agregar TSN Necochea en La Asociación Bancaria anunció que se adhiere al paro nacional convocado por la Confederación General del Trabajo (CGT) para el próximo lunes 21 de diciembre y afectará la atención al público en el tramo final de la jornada laboral.",
+          "Banco Provincia – Sucursal Villa Díaz Vélez ​La medida de fuerza se cumplirá durante las últimas horas de atención en las sucursales de todo el país . El gremio liderado por el diputado nacional Sergio Palazzo implementará una suspensión de actividades de 13 a 17 en la Ciudad Autónoma de Buenos Aires ."
+        ],
+        "generated": "2026-12-16T22:38:02.030286+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "smart tv como potencia teletrabajo educacion distancia",
+      "title": "Smart TV: cómo potencia el teletrabajo y la educación a distancia",
+      "score": 0.948,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T18:48:47+00:00",
+      "image": "https://cdnartic.ar/-3husZ6e98rbAlyMz-ZJ9gTEGjs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/smart_tv.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Smart TV: cómo potencia el teletrabajo y la educación a distancia",
+          "url": "https://elecos.com.ar/smart-tv-como-potencia-el-teletrabajo-y-la-educacion-a-distancia",
+          "published_at": "2026-12-16T18:48:47+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "nacionales",
+          "image": "https://cdnartic.ar/-3husZ6e98rbAlyMz-ZJ9gTEGjs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/smart_tv.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Nacionales Añadir como fuente en Smart TV: cómo potencia el teletrabajo y la educación a distancia 16 de diciembre de 2026 | 15:48 Ads La transformación digital acelerada por la pandemia dejó en claro que trabajar y estudiar desde casa ya no es una excepción, sino una realidad cotidiana para millones de argentinos. En este contexto, contar con herramientas tecnológicas adecuadas marca la diferencia entre una experiencia frustrante y una verdaderamente productiva.",
+          "Una smart tv dejó de ser solo un dispositivo de entretenimiento para convertirse en un aliado estratégico tanto para el teletrabajo como para la educación virtual. Ads Estos televisores inteligentes ofrecen pantallas de gran tamaño, conectividad a internet, acceso a múltiples aplicaciones y la posibilidad de duplicar contenido desde otros dispositivos."
+        ],
+        "generated": "2026-12-16T22:38:03.534774+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "sesiona concejo fiscal impositiva cuidacoches vehiculos peatonal calle agenda",
+      "title": "Sesiona el Concejo: Fiscal Impositiva, cuidacoches, vehículos 4×4 y la peatonal de calle 4 en agenda",
+      "score": 0.834,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T18:14:11+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/04-LP.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Sesiona el Concejo: Fiscal Impositiva, cuidacoches, vehículos 4×4 y la peatonal de calle 4 en agenda",
+          "url": "https://tsnnecochea.com.ar/locales/sesiona-el-concejo-fiscal-impositiva-cuidacoches-vehiculos-4x4-y-la-peatonal-de-calle-4-en-agenda-245172/",
+          "published_at": "2026-12-16T18:14:11+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "concejo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/04-LP.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | concejo | 64 expedientes Sesiona el Concejo: Fiscal Impositiva, cuidacoches, vehículos 4×4 y la peatonal de calle 4 en agenda Mañana desde las 10. Hoy se llevó adelante la reunión de labor parlamentaria Por Redacción TSN 16/12/2026 · 03:14 PM Agregar TSN Necochea en Con vistas a la 15ª sesión ordinaria que se llevará a cabo este jueves 17 de diciembre a partir de las 10 de la mañana , se realizó la reunión de la Comisión de Labor Parlamentaria del Honorable Concejo Deliberante (HCD) de Necochea, encabezada por el presidente del cuerpo, Marcelo Schwarz .",
+          "Durante el encuentro se terminó de delinear el orden del día, que contará con un total de 64 asuntos despachados y varios expedientes de fuerte impacto en la gestión tributaria y el ordenamiento de la temporada estival. Los puntos clave de la 15ª sesión Ordenanza Fiscal Impositiva: Será el expediente central de la jornada."
+        ],
+        "generated": "2026-12-16T22:38:34.853108+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "mil personas visitaron estacion piscicultura necochea reapertura",
+      "title": "Más de mil personas visitaron la Estación de Piscicultura de Necochea tras su reapertura",
+      "score": 0.791,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T17:36:21+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/16-12-FOTO-visitas-Piscicultura4.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Más de mil personas visitaron la Estación de Piscicultura de Necochea tras su reapertura",
+          "url": "https://tsnnecochea.com.ar/generales/mas-de-mil-personas-visitaron-la-estacion-de-piscicultura-de-necochea-tras-su-reapertura-245169/",
+          "published_at": "2026-12-16T17:36:21+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "Estación Piscicultura",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/16-12-FOTO-visitas-Piscicultura4.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | Estación Piscicultura | Turismo y educación Más de mil personas visitaron la Estación de Piscicultura de Necochea tras su reapertura Desde la Secretaría de Turismo y Desarrollo Productivo destacaron el balance anual del espacio. Entre septiembre y noviembre pasaron 14 instituciones educativas, sumándose a la gran convocatoria registrada durante las vacaciones de invierno.",
+          "Por Redacción TSN 16/12/2026 · 02:36 PM Agregar TSN Necochea en La Secretaría de Turismo y Desarrollo Productivo de la Municipalidad de Necochea, a cargo de Silvia Jensen, realizó un balance positivo de las actividades desarrolladas durante este año, en el marco de la reapertura de la Estación de Piscicultura a las instituciones educativas y al público en general. Entre septiembre y noviembre, 14 instituciones educativas visitaron las instalaciones, con la participación de aproximadamente 400 alumnos ."
+        ],
+        "generated": "2026-12-16T22:38:35.991428+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
+    },
+    {
+      "key": "cambio jefe patrulla rural distrito necochea",
+      "title": "Cambió el jefe de la patrulla Rural del distrito de Necochea",
+      "score": 0.785,
+      "sources_count": 1,
+      "first_seen": "2026-12-16T17:31:19+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.34.27-AM.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Cambió el jefe de la patrulla Rural del distrito de Necochea",
+          "url": "https://tsnnecochea.com.ar/locales/cambio-el-jefe-de-la-patrulla-rural-del-distrito-de-necochea-245166/",
+          "published_at": "2026-12-16T17:31:19+00:00",
+          "first_seen": "2026-12-16T22:36:30.475388+00:00",
+          "category": "jefe",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.34.27-AM.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | jefe | Policía Cambió el jefe de la patrulla Rural del distrito de Necochea En el marco del trabajo articulado que mantiene con las fuerzas de seguridad para fortalecer la prevención y la operatividad en el sector rural del distrito Por Redacción TSN 16/12/2026 · 02:31 PM Agregar TSN Necochea en El municipio acompañó el cambio de autoridades en la Patrulla Rural de Necochea , en el marco del trabajo articulado que mantiene con las fuerzas de seguridad para fortalecer la prevención y la operatividad en el sector rural del distrito. El subcomisario Adrián Labarthe asumió al frente de la dependencia en reemplazo del comisario Reynoso.",
+          "La presentación se llevó adelante con la presencia del jefe de Coordinación de la Patrulla Rural, comisario mayor Matías Ortelli, y del subcoordinador Rural de Mar del Plata, comisario inspector Fernando Recchioni."
+        ],
+        "generated": "2026-12-16T22:38:37.099575+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00"
     },
     {
       "key": "necochea abre temporada verano peatonal 83 musica arte 20 diciembre",
       "title": "Necochea abre la temporada de verano en la Peatonal 83 con música y arte – 20 de diciembre",
-      "score": 0.492,
+      "score": 0.537,
       "sources_count": 1,
       "first_seen": "2026-12-16T15:09:16+00:00",
       "image": null,
@@ -171,16 +383,16 @@
           "El domingo 20 de diciembre, a partir de las 18 hs, la Peatonal 83 y la Plaza San Martín serán el escenario de la inauguración oficial de la temporada estival, con conciertos y actividades artísticas gratuitas para vecinos y visitantes. Organización y acto inaugural La Secretaría de Turismo y Desarrollo Productivo, bajo la dirección de Silvia Jensen, coordina la jornada. Arturo Rojas, realizará el tradicional corte de cinta, mientras que el párroco de Nuestra Señora de Lourdes, Pablo Boldrini, ofrecerá la bendición del evento.",
           "Renovación artística de la Peatonal Cada año la Peatonal 83 recibe una intervención pictórica que transforma su imagen. Esta edición será ejecutada por el personal del Centro Cultural Municipal, dependiente de la Secretaría de Desarrollo Humano y Políticas Sociales, y dirigida por Sebastián Serqueira."
         ],
-        "generated": "2026-12-16T16:31:21.504351+00:00"
+        "generated": "2026-12-16T22:39:27.538366+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.55
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "reforma electoral cambia elecciones alla suspension paso diputados convierte ley",
       "title": "Reforma electoral: qué cambia en las elecciones más allá de la suspensión de las PASO si Diputados la convierte en ley",
-      "score": 0.267,
+      "score": 0.53,
       "sources_count": 1,
       "first_seen": "2026-12-16T14:59:29+00:00",
       "image": null,
@@ -200,16 +412,16 @@
           "La Cámara de Diputados debatirá este jueves la reforma que eliminará las PASO en las elecciones nacionales de 2027 y modificará varios pilares del sistema electoral. Suspensión de las PASO El proyecto, aprobado por el Senado con 43 votos a favor y 29 en contra el 26 de noviembre, propone suspender, de manera única, las PASO para los comicios presidenciales y legislativos de 2027. El régimen de 2009 seguirá vigente, pero los partidos y alianzas deberán definir a sus candidatos mediante elecciones internas o mecanismos de consenso.",
           "Cada agrupación podrá presentar una sola lista por categoría, respetando la paridad de género, y el plazo para oficializar candidaturas será el 30 de agosto de 2027. Ficha limpia Se incorpora el principio de “Ficha Limpia”, que impedirá postularse a cargos electivos y ocupar puestos ejecutivos a quienes tengan condena firme por delitos dolosos, aun cuando existan recursos pendientes."
         ],
-        "generated": "2026-12-16T16:31:22.178917+00:00"
+        "generated": "2026-12-16T22:39:28.418011+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.303
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "diputados debate ley malvinas reforma electoral biocombustibles",
       "title": "Diputados debate la ley Malvinas, la reforma electoral y biocombustibles",
-      "score": 0.265,
+      "score": 0.527,
       "sources_count": 1,
       "first_seen": "2026-12-16T14:55:42+00:00",
       "image": null,
@@ -229,132 +441,16 @@
           "La Cámara de Diputados retomará la sesión a partir del mediodía con un programa que incluye la suspensión de las PASO, la endurecimiento de sanciones en el Atlántico Sur y la ampliación de los cortes obligatorios de bioetanol y biodiésel. La Cámara de Diputados volverá a sesionar este miércoles, con el quórum prácticamente asegurado, para debatir tres iniciativas que el oficialismo considera prioritarias.",
           "Tras la media sanción del Presupuesto y la reforma de la Carta Orgánica del Banco Central el pasado 26 de noviembre, el bloque oficial busca ahora convertir en ley la reforma electoral integral y el nuevo marco regulatorio de biocombustibles, mientras enfrenta un escenario más complejo para la llamada “Ley Malvinas”. Reforma electoral integral El primer expediente del orden del día será la reforma electoral, que propone la suspensión única de las elecciones primarias abiertas, simultáneas y obligatorias (PASO)."
         ],
-        "generated": "2026-12-16T16:31:23.118437+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.303
-    },
-    {
-      "key": "jensen huang admitio nuevas relaciones extranjeras crece incertidumbre nvidia",
-      "title": "Jensen Huang admitió nuevas relaciones con extranjeras y crece la incertidumbre en Nvidia",
-      "score": 0.182,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T14:24:25+00:00",
-      "image": "https://cdnartic.ar/jpNPxwJNehc_sNeatgkRnP7DWVE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jensen_huang.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Jensen Huang admitió nuevas relaciones con extranjeras y crece la incertidumbre en Nvidia",
-          "url": "https://elecos.com.ar/jensen-huang-admitio-nuevas-relaciones-con-extranjeras-y-crece-la-incertidumbre-en-nvidia",
-          "published_at": "2026-12-16T14:24:25+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "105",
-          "image": "https://cdnartic.ar/jpNPxwJNehc_sNeatgkRnP7DWVE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jensen_huang.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El mundo Añadir como fuente en Jensen Huang admitió nuevas relaciones con extranjeras y crece la incertidumbre en Nvidia El director ejecutivo de Nvidia reconoció ante el Congreso de Estados Unidos haber mantenido vínculos con ciudadanas extranjeras, lo que genera dudas sobre su continuidad al frente de la empresa de chips de inteligencia artificial más valiosa del mundo. 16 de diciembre de 2026 | 11:24 Ads Jensen Huang , director ejecutivo de Nvidia, admitió haber mantenido relaciones sexuales con una mujer de Taiwán y al menos otra ciudadana extranjera.",
-          "La revelación ocurrió durante una sesión a puerta cerrada del Comité de Inteligencia de la Cámara de Representantes de Estados Unidos el pasado jueves, según reportes de Reuters y el New York Times."
-        ],
-        "generated": "2026-12-16T16:31:16.149576+00:00"
+        "generated": "2026-12-16T22:39:29.319782+00:00"
       },
       "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "tres empresas presentaron ofertas concesionar hoteles chapadmalal",
-      "title": "Tres empresas presentaron ofertas para concesionar los hoteles de Chapadmalal",
-      "score": 0.182,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T14:23:35+00:00",
-      "image": "https://cdnartic.ar/CbkcmNIb_7LaElC58OB_hM5D9v0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/chapadmalal.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Tres empresas presentaron ofertas para concesionar los hoteles de Chapadmalal",
-          "url": "https://elecos.com.ar/tres-empresas-presentaron-ofertas-para-concesionar-los-hoteles-de-chapadmalal",
-          "published_at": "2026-12-16T14:23:35+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "108",
-          "image": "https://cdnartic.ar/CbkcmNIb_7LaElC58OB_hM5D9v0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/chapadmalal.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La región y provincia Añadir como fuente en Tres empresas presentaron ofertas para concesionar los hoteles de Chapadmalal Tres firmas buscan explotar por 30 años seis hoteles del complejo turístico de Chapadmalal tras la apertura de los sobres realizada este lunes 14 de diciembre. 16 de diciembre de 2026 | 11:23 Ads Tres empresas presentaron ofertas en el concurso público para la concesión y explotación de seis hoteles del complejo turístico de Chapadmalal . La apertura de las propuestas tuvo lugar el lunes 14 de diciembre a las 12, dando inicio al proceso de evaluación para la puesta en valor de este histórico predio.",
-          "Ads Las firmas interesadas son La Boba S.A. , encabezada por Augusto Di Giovanni; Chapalmar Desarrollos Inmobiliarios S.A. , dirigida por Juan Antonio Gutiérrez; y Obras Civiles Atlántica S.A.S., cuyo titular es Jorge Luis Hoyos."
-        ],
-        "generated": "2026-12-16T16:31:17.422778+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "asociacion bancaria suma paro cgt 21 diciembre",
-      "title": "La Asociación Bancaria se suma al paro de la CGT del 21 de diciembre",
-      "score": 0.181,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T14:23:05+00:00",
-      "image": "https://cdnartic.ar/HE0mZ1MtBx_xaSXV_AQYG9EBL84=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/asociacion_bancaria.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "La Asociación Bancaria se suma al paro de la CGT del 21 de diciembre",
-          "url": "https://elecos.com.ar/la-asociacion-bancaria-se-suma-al-paro-de-la-cgt-del-21-de-diciembre",
-          "published_at": "2026-12-16T14:23:05+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "nacionales",
-          "image": "https://cdnartic.ar/HE0mZ1MtBx_xaSXV_AQYG9EBL84=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/asociacion_bancaria.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Nacionales Añadir como fuente en La Asociación Bancaria se suma al paro de la CGT del 21 de diciembre El gremio confirmó que realizará un cese de actividades durante las últimas cuatro horas de la jornada laboral, incluyendo asambleas en los lugares de trabajo. 16 de diciembre de 2026 | 11:23 Ads La Asociación Bancaria confirmó que se sumará a la medida de fuerza convocada por la Confederación General del Trabajo (CGT) para el próximo 21 de diciembre. El gremio dispuso un cese de actividades durante las últimas cuatro horas de la jornada laboral en todo el territorio nacional.",
-          "Ads Según detallaron desde la organización, la modalidad de la protesta incluirá asambleas en los lugares de trabajo y no contará con movilizaciones. En el caso del Área Metropolitana de Buenos Aires, el cese de tareas se llevará adelante entre las 13 y las 17, afectando las últimas dos horas de atención al público y las dos finales de tareas internas."
-        ],
-        "generated": "2026-12-16T16:31:18.762091+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "concejo debatira posible suspension prohibicion trapitos",
-      "title": "El Concejo debatirá una posible suspensión de la prohibición de los trapitos",
-      "score": 0.149,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T13:00:13+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/02-CL.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "El Concejo debatirá una posible suspensión de la prohibición de los trapitos",
-          "url": "https://tsnnecochea.com.ar/locales/el-concejo-debatira-una-posible-suspension-de-la-prohibicion-de-los-trapitos-245140/",
-          "published_at": "2026-12-16T13:00:13+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "concejo deliberante",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/02-CL.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | concejo deliberante | En la sesión El Concejo debatirá una posible suspensión de la prohibición de los trapitos Hay dos posturas entre los bloques. Difícilmente se llegue a una unidad Por Redacción TSN 16/12/2026 · 10:00 AM Agregar TSN Necochea en La posible suspensión de la ordenanza que prohíbe la actividad de los trapitos durante la temporada de verano fue uno de los principales temas abordados en una nueva reunión de la Comisión de Legislación del Concejo Deliberante.",
-          "Al finalizar el encuentro, el concejal de La Libertad Avanza, Eduardo Caballero, explicó que algunos bloques políticos manifestaron su intención de presentar un proyecto para suspender la aplicación de la normativa hasta después del verano. La iniciativa será debatida en el recinto y podría tratarse este jueves o durante la última sesión del año."
-        ],
-        "generated": "2026-12-16T16:31:20.589978+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "peatonal 83 llena color intervencion inspirada identidad necochea",
       "title": "La Peatonal 83 se llena de color con una intervención inspirada en la identidad de Necochea",
-      "score": 0.145,
+      "score": 0.522,
       "sources_count": 1,
       "first_seen": "2026-12-16T14:49:04+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-10.41.33.jpeg",
@@ -374,74 +470,16 @@
           "Docentes, trabajadores municipales, integrantes de Cultura y vecinos participan de una intervención artística que busca representar la playa, los médanos, el río, la flora y la fauna local. Los trabajos se realizan de cara a la inauguración prevista para el 20 de diciembre, junto con la apertura de la temporada de verano.",
           "Desde el móvil y charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Sebastián Serqueira, director del Centro Cultural Municipal de Necochea , mostró los trabajos que se desarrollan sobre la tradicional Peatonal 83 para renovar su imagen y darle una impronta vinculada directamente con la identidad natural de la ciudad. La intervención reúne a docentes del Centro Cultural Municipal, trabajadores de distintas áreas de la comuna y voluntarios que se fueron sumando a una propuesta colectiva pensada para acompañar el comienzo de la temporada 2027."
         ],
-        "generated": "2026-12-16T16:31:25.456369+00:00"
+        "generated": "2026-12-16T22:39:31.410040+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "controles drones rutas advierten multas tomar mate volante",
-      "title": "Controles con drones en las rutas: advierten multas por tomar mate al volante",
-      "score": 0.138,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T12:04:33+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/Screenshot_20260109_120442_Chrome.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Controles con drones en las rutas: advierten multas por tomar mate al volante",
-          "url": "https://tsnnecochea.com.ar/generales/controles-con-drones-en-las-rutas-advierten-multas-por-tomar-mate-al-volante-245149/",
-          "published_at": "2026-12-16T12:04:33+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "controles viales",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/01/Screenshot_20260109_120442_Chrome.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | controles viales | Controles Controles con drones en las rutas: advierten multas por tomar mate al volante De cara al inicio de la temporada de verano, el Ministerio de Transporte bonaerense incorporará vigilancia aérea en el corredor atlántico. La infracción por conducir con una sola mano alcanza los $230.000, aunque en una primera etapa priorizarán las advertencias preventivas. Por Redacción TSN 16/12/2026 · 09:04 AM Mate al volante.",
-          "Foto: Agencia NA (CeDoc) Agregar TSN Necochea en Con el inicio del movimiento turístico de la temporada de verano 2027 a la vuelta de la esquina, circular por las rutas que conectan Necochea y Quequén con el resto de la costa atlántica y la provincia exigirá atención redoblada. A los operativos viales tradicionales se sumará este verano una flota de drones destinados a monitorear el tránsito desde el aire y detectar conductas peligrosas al volante."
-        ],
-        "generated": "2026-12-16T16:31:26.208634+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "ucr propone prohibir carteleria politica espacios publicos necochea",
-      "title": "La UCR propone prohibir la cartelería política en los espacios públicos de Necochea",
-      "score": 0.137,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T12:00:45+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/yzys782bt_870x580__1.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "La UCR propone prohibir la cartelería política en los espacios públicos de Necochea",
-          "url": "https://tsnnecochea.com.ar/locales/la-ucr-propone-prohibir-la-carteleria-politica-en-los-espacios-publicos-de-necochea-245137/",
-          "published_at": "2026-12-16T12:00:45+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "Cartelería política",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/yzys782bt_870x580__1.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Cartelería política | Propuesta La UCR propone prohibir la cartelería política en los espacios públicos de Necochea El concejal Rodrigo Irigoyen presentó la iniciativa en el Concejo Deliberante. Contempla sanciones económicas Por Redacción TSN 16/12/2026 · 09:00 AM Agregar TSN Necochea en El concejal de la UCR, Rodrigo Irigoyen , presentó un proyecto de ordenanza que busca terminar con los pasacalles, afiches, pegatinas y carteles partidarios en plazas, postes, rotondas, avenidas y otros espacios públicos.",
-          "La iniciativa apunta a reducir la contaminación visual y dejar atrás formas de propaganda que consideran obsoletas frente a las nuevas herramientas de comunicación."
-        ],
-        "generated": "2026-12-16T16:31:26.977355+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "promulgaron ley joaquin habra nuevas exigencias seguridad clubes espacios recreativos",
       "title": "Promulgaron la Ley Joaquín y habrá nuevas exigencias de seguridad para clubes y espacios recreativos",
-      "score": 0.128,
+      "score": 0.461,
       "sources_count": 1,
       "first_seen": "2026-12-16T13:19:05+00:00",
       "image": null,
@@ -461,16 +499,16 @@
           "El Gobierno nacional promulgó la Ley 27.832, conocida como “Ley Joaquín”, que incorpora nuevas obligaciones de seguridad para clubes, instituciones y espacios recreativos públicos y privados. La norma pone el foco sobre elementos como arcos, aros, postes y juegos de plaza, que deberán encontrarse correctamente instalados, sujetos y mantenidos. El objetivo central es reducir el riesgo de accidentes provocados por vuelcos, desprendimientos o fallas estructurales.",
           "Qué deberán garantizar las instituciones Los espacios alcanzados por la nueva legislación tendrán que asegurar que sus instalaciones cumplan con condiciones adecuadas de estabilidad, anclaje y protección. También deberán poder acreditar ante la autoridad correspondiente que esos requisitos se encuentran vigentes. Las certificaciones deberán exhibirse en lugares visibles dentro de las instituciones, según lo que determine posteriormente la reglamentación."
         ],
-        "generated": "2026-12-16T16:31:29.223934+00:00"
+        "generated": "2026-12-16T22:39:33.477444+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "loberia tendra circuito turistico serrano excursiones partir abril 2027",
       "title": "Lobería tendrá un circuito turístico serrano con excursiones a partir de abril de 2027",
-      "score": 0.127,
+      "score": 0.457,
       "sources_count": 1,
       "first_seen": "2026-12-16T13:13:05+00:00",
       "image": null,
@@ -490,16 +528,16 @@
           "El intendente Pablo Barrera adelantó que el municipio firmó un convenio con un propietario privado para permitir el acceso a una de las sierras emblemáticas del distrito. La iniciativa busca ampliar la oferta turística, generar actividades durante todo el año y potenciar el desarrollo regional junto a Necochea. El intendente de Lobería, Pablo Barrera , en diálogo con el periodista Miguel Abálsamo, en NEC Radio 98.3 del Multimedio NQ, anunció en primicia que el distrito contará con un nuevo circuito turístico serrano, que permitirá realizar excursiones entre abril y octubre de 2027.",
           "La iniciativa representa un importante avance para el turismo loberense, teniendo en cuenta que, históricamente, el acceso a sus sierras estuvo condicionado por encontrarse dentro de propiedades privadas. “Siempre decimos que Lobería tiene mar, río, que compartimos con Necochea, y sierras, pero las sierras son privadas”, explicó el jefe comunal."
         ],
-        "generated": "2026-12-16T16:31:31.309334+00:00"
+        "generated": "2026-12-16T22:39:35.763879+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "peatonal 83 prepara verano nueva intervencion artistica",
       "title": "La Peatonal 83 se prepara para el verano con una nueva intervención artística",
-      "score": 0.115,
+      "score": 0.414,
       "sources_count": 1,
       "first_seen": "2026-12-16T12:02:02+00:00",
       "image": null,
@@ -519,16 +557,16 @@
           "La Secretaría de Desarrollo Humano y Políticas Sociales, el Centro Cultural Municipal y varios artistas están pintando un mural colectivo que representa la geografía, flora y fauna de Necochea. La obra se presentará el domingo 20 de diciembre, coincidiendo con el inicio de la temporada veraniega. Una intervención artística para la Peatonal 83 Con miras a la apertura oficial de la temporada de verano 2027, programada para el domingo 20 de diciembre, la Secretaría de Desarrollo Humano y Políticas Sociales está llevando a cabo una intervención artística en la Peatonal 83.",
           "La propuesta busca, mediante colores e imágenes, reflejar la identidad natural y paisajística de la ciudad. Participación del Centro Cultural y de artistas invitados El proyecto reúne al personal del Centro Cultural Municipal, artistas invitados y empleados de otras dependencias municipales."
         ],
-        "generated": "2026-12-16T16:31:32.228461+00:00"
+        "generated": "2026-12-16T22:39:36.663749+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "ultimos dias adherirse moratoria municipal plazo vence viernes 18",
       "title": "Últimos días para adherirse a la moratoria municipal: el plazo vence este viernes 18",
-      "score": 0.114,
+      "score": 0.413,
       "sources_count": 1,
       "first_seen": "2026-12-16T12:00:17+00:00",
       "image": null,
@@ -548,16 +586,16 @@
           "La Municipalidad de Necochea advierte que el plazo para inscribirse en el Régimen de Recuperación de Deudas y Facilidades de Pago finaliza este viernes 18 de diciembre, ofreciendo importantes descuentos en intereses y recargos a los contribuyentes que regularicen sus obligaciones pendientes. El régimen mantiene las condiciones anunciadas previamente. Según la Agencia de Recaudación Municipal, los descuentos varían según la forma de pago elegida: – Pago al contado o en una sola cuota: 80 % de descuento sobre intereses y recargos. – Hasta cinco cuotas: 60 % de descuento.",
           "– Hasta once cuotas: 40 % de descuento. Para acceder al plan es necesario abonar un anticipo del 20 % del total de la deuda a regularizar. El resto se paga en cuotas mensuales y consecutivas, con vencimiento el día 15 de cada mes."
         ],
-        "generated": "2026-12-16T16:31:33.130328+00:00"
+        "generated": "2026-12-16T22:39:37.299258+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "mundial 2030 sudamerica podria tener 10 selecciones",
       "title": "Mundial 2030: Sudamérica podría tener hasta 8 de sus 10 selecciones",
-      "score": 0.114,
+      "score": 0.412,
       "sources_count": 1,
       "first_seen": "2026-12-16T11:58:10+00:00",
       "image": null,
@@ -577,16 +615,16 @@
           "El Mundial 2030 podría tener una presencia sudamericana inédita. Con Argentina, Uruguay y Paraguay ya asegurados por su condición de anfitriones de los encuentros del centenario, la región tendrá la posibilidad de llevar hasta ocho de sus diez selecciones a la Copa del Mundo. La nueva distribución contempla seis lugares directos para Conmebol, aunque tres de ellos ya corresponden a Argentina, Paraguay y Uruguay. De esta manera, las Eliminatorias tendrán otros tres boletos directos disponibles para las selecciones que todavía necesitan conseguir su clasificación.",
           "La principal novedad aparece en el repechaje intercontinental. Sudamérica dispondrá de dos posibilidades para acceder al Mundial a través de esa instancia. Si ambos seleccionados consiguen superar sus respectivos cruces, la representación continental ascendería hasta ocho equipos."
         ],
-        "generated": "2026-12-16T16:31:35.376799+00:00"
+        "generated": "2026-12-16T22:39:39.723061+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "open ai propuso crear agencia internacional controlar sistemas ia potentes",
       "title": "Open AI propuso crear una agencia internacional para controlar los sistemas de IA más potentes",
-      "score": 0.113,
+      "score": 0.41,
       "sources_count": 1,
       "first_seen": "2026-12-16T11:54:41+00:00",
       "image": null,
@@ -606,16 +644,16 @@
           "Sam Altman y Greg Brockman expusieron la iniciativa a los dirigentes del G20 y solicitaron la puesta en marcha de un organismo internacional y de uno federal en Estados Unidos para supervisar el desarrollo de la inteligencia artificial avanzada. OpenAI presentó la propuesta a los líderes del G20 con el objetivo de establecer un marco de control que limite las capacidades de los modelos de IA más potentes y garantice su seguridad antes de que superen determinados umbrales. La empresa también planteó la creación de una entidad federal en EE.",
           "que trabajaría en coordinación con otras agencias nacionales para vigilar el avance de la tecnología. La iniciativa define tres funciones principales para la nueva dependencia: 1. Fijar límites a las capacidades de los sistemas más avanzados y exigir controles de seguridad antes de que alcancen ciertos niveles de rendimiento."
         ],
-        "generated": "2026-12-16T16:31:36.203342+00:00"
+        "generated": "2026-12-16T22:39:40.627436+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "huracan consagro campeon torneo clausura basquet",
       "title": "Huracán se consagró campeón del Torneo Clausura de Basquet",
-      "score": 0.112,
+      "score": 0.404,
       "sources_count": 1,
       "first_seen": "2026-12-16T11:44:31+00:00",
       "image": null,
@@ -635,16 +673,16 @@
           "Huracán logró una importante victoria como visitante frente a Rivadavia por 74 a 69 y se quedó con el título del Torneo Clausura de la Asociación de Básquetbol de Necochea. El Globo se impuso en un apasionante segundo encuentro de la serie y celebró la consagración en condición de visitante. El partido tuvo un desarrollo muy parejo y cambiante.",
           "Rivadavia comenzó mejor y se mostró firme en los primeros minutos, pero Huracán consiguió recuperarse, encontró respuestas en ataque y logró irse al descanso con ventaja en el marcador. El Decano nunca bajó los brazos y se mantuvo siempre en partido, llevando la definición a un cierre vibrante. Sin embargo, el conjunto visitante supo sostener la diferencia y terminó sellando el triunfo por 74 a 69 para desatar el festejo del campeón."
         ],
-        "generated": "2026-12-16T16:31:38.424506+00:00"
+        "generated": "2026-12-16T22:39:42.389228+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "miercoles aprovechar playa maxima llegara 27",
       "title": "Miércoles para aprovechar la playa: la máxima llegará a los 27°",
-      "score": 0.112,
+      "score": 0.404,
       "sources_count": 1,
       "first_seen": "2026-12-16T11:44:13+00:00",
       "image": null,
@@ -664,40 +702,11 @@
           "Necochea tendrá este miércoles 16 de diciembre una jornada marcada por el ascenso de la temperatura, con condiciones que invitan a aprovechar la playa y las actividades al aire libre. La temperatura mínima prevista se ubicará en torno a los 13 grados, mientras que la máxima alcanzará los 27° durante la tarde. Por la mañana, el termómetro rondará los 19 grados, con viento predominante del sector noroeste.",
           "El momento más cálido llegará durante la tarde, cuando la temperatura alcance los 27°, en una jornada que volverá a dejar sensaciones más cercanas al verano. Hacia la noche se esperan aproximadamente 23 grados. Uno de los aspectos a tener en cuenta será el viento, que podría aumentar su intensidad durante la segunda mitad del día, con ráfagas que podrían ubicarse entre los 42 y 50 kilómetros por hora."
         ],
-        "generated": "2026-12-16T16:31:40.520071+00:00"
+        "generated": "2026-12-16T22:39:45.069853+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.166
-    },
-    {
-      "key": "huracan barrio rivadavia tricampeon basquet local",
-      "title": "Huracán es tricampeón del básquet local",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-16T13:30:30+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Huracan-campeon-Clausura-2026.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Huracán es tricampeón del básquet local",
-          "url": "https://tsnnecochea.com.ar/deportes/huracan-es-tricampeon-del-basquet-local-245151/",
-          "published_at": "2026-12-16T13:30:30+00:00",
-          "first_seen": "2026-12-16T14:51:31.859111+00:00",
-          "category": "Básquet",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Huracan-campeon-Clausura-2026.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Deportes | Básquet | Deporte Huracán es tricampeón del básquet local El Globo barrió la final ante Rivadavia y se consagró en terreno ajeno. Por Redacción TSN 16/12/2026 · 10:30 AM Agregar TSN Necochea en Aquel Clausura de 2025 terminó con años de sequía para Huracán en el básquet necochense y a su vez abrió una cadena de consagraciones que anoche sumó su tercer eslabón: el Globo superó a Rivadavia y se quedó con el Torneo Clausura 2026, proclamándose como tricampeón , ya que se adjudicó los dos títulos de este año.",
-          "En un partido más parejo que el anterior, esta vez Huracán lo ganó por 74-69 en el Piso de Deportes decano y de esa forma pudo barrer la serie final ante su clásico rival. Ángel Torres con 22 puntos fue el goleador del campeón, mientras que Benjamín Bartley de Rivadavia con 23 fue el máximo anotador de la noche en el estadio de la calle 46."
-        ],
-        "generated": "2026-12-16T16:31:19.871213+00:00"
-      },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-16T16:30:01.147963+00:00",
-      "penalizacion": 0.0
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-16T22:36:30.475388+00:00",
+      "penalizacion": 1.0
     }
   ]
 }
