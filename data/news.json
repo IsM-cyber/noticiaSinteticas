@@ -1,12 +1,70 @@
 {
-  "generated_at": "2026-12-17T16:30:00.522509+00:00",
+  "generated_at": "2026-12-17T17:00:00.855772+00:00",
   "article_count": 70,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "municipalidad sede acto 205 aniversario policia provincia buenos aires",
+      "title": "La Municipalidad fue sede del acto por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
+      "score": 1.205,
+      "sources_count": 1,
+      "first_seen": "2026-12-17T16:05:11+00:00",
+      "image": "https://cdnartic.ar/OnVnb3PN2Bta88V3o922y6UnX8o=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/205_aniversario_de_la_policia_de_la_provincia_de_buenos_aires.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "La Municipalidad fue sede del acto por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
+          "url": "https://elecos.com.ar/la-municipalidad-fue-sede-del-acto-por-el-205-aniversario-de-la-policia-de-la-provincia-de-buenos-aires",
+          "published_at": "2026-12-17T16:05:11+00:00",
+          "first_seen": "2026-12-17T17:00:00.855772+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/OnVnb3PN2Bta88V3o922y6UnX8o=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/205_aniversario_de_la_policia_de_la_provincia_de_buenos_aires.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La ciudad Añadir como fuente en La Municipalidad fue sede del acto por el 205° aniversario de la Policía de la Provincia de Buenos Aires 17 de diciembre de 2026 | 13:05 Acto en la Municipalidad por el 205° aniversario de la Policía bonaerense Ads El Salón de Actos “Domingo J. Taraborelli” de la Municipalidad de Necochea fue escenario de la ceremonia institucional por el 205° aniversario de la creación de la Policía de la Provincia de Buenos Aires , un encuentro que reunió a autoridades municipales, policiales, judiciales y representantes de distintas fuerzas de seguridad.",
+          "Ads En representación del Departamento Ejecutivo participaron el secretario de Gobierno, Jorge Martínez, y el subsecretario de Prevención y Monitoreo, Ángel Vázquez , quienes acompañaron la celebración y el reconocimiento a la labor de los efectivos policiales del distrito."
+        ],
+        "generated": "2026-12-17T17:00:32.905030+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00"
+    },
+    {
+      "key": "paso peronismo prepara nueva cumbre encamina lista unidad",
+      "title": "Sin PASO, el peronismo prepara nueva cumbre y se encamina a una lista de unidad",
+      "score": 1.167,
+      "sources_count": 1,
+      "first_seen": "2026-12-17T16:40:09+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/08/Peronismo-1234.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Sin PASO, el peronismo prepara nueva cumbre y se encamina a una lista de unidad",
+          "url": "https://tsnnecochea.com.ar/nacion/sin-paso-el-peronismo-prepara-nueva-cumbre-y-se-encamina-a-una-lista-de-unidad-245249/",
+          "published_at": "2026-12-17T16:40:09+00:00",
+          "first_seen": "2026-12-17T17:00:00.855772+00:00",
+          "category": "Axel Kicillof",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/08/Peronismo-1234.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Nación | Axel Kicillof | Política nacional Sin PASO, el peronismo prepara nueva cumbre y se encamina a una lista de unidad La sanción de la reforma electoral obligó a la oposición a rearmar su estrategia para 2027. La definición de los candidatos quedará para el año próximo, con la Provincia como escenario clave. Por Redacción TSN 17/12/2026 · 01:40 PM Axel Kicillof, Sergio Massa, Eduardo \"Wado\" De Pedro, Máximo Kirchner.",
+          "Agregar TSN Necochea en La aprobación de la reforma electoral ayer en la Cámara de Diputados , que suspendió las Primarias Abiertas, Simultáneas y Obligatorias (PASO) para las próximas elecciones, obligó al peronismo a recalcular su estrategia rumbo a 2027 . Sin esa herramienta para dirimir sus internas a nivel nacional, en la oposición crece con fuerza la idea de avanzar hacia una lista de unidad ."
+        ],
+        "generated": "2026-12-17T17:00:34.073087+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00"
+    },
+    {
       "key": "doble festejo delfina ruete itf chile campeona dobles finalista singles",
       "title": "Doble festejo para Delfina Ruete en un ITF en Chile: campeona en dobles y finalista en singles",
-      "score": 1.2,
+      "score": 1.151,
       "sources_count": 1,
       "first_seen": "2026-12-17T16:29:51+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FOTO-Delfina-Ruete-campeona-en-dobles.webp",
@@ -26,16 +84,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Delfina Ruete | Tenis Doble festejo para Delfina Ruete en un ITF en Chile: campeona en dobles y finalista en singles La jugadora necochense tuvo una semana sólida en el país trasandino y fue campeona junto a la local Catalina Porre. Por Redacción TSN 17/12/2026 · 01:29 PM Delfina Ruete y su compañera chilena, Catalina Porre Agregar TSN Necochea en La tenista necochense Delfina Ruete tuvo una sobresaliente semana en el circuito juvenil internacional, durante su participación en el ITF J30 que se desarrolló en la ciudad chilena de Los Andes.",
           "Allí consiguió quedarse con el título de dobles y alcanzó la definición del cuadro individual, en el que terminó como subcampeona . En singles, la representante de Necochea tuvo un recorrido sólido desde la fase de grupos."
         ],
-        "generated": "2026-12-17T16:30:53.872390+00:00"
+        "generated": "2026-12-17T17:00:35.753770+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "necochea recibira copa argentina beach handball 2027",
       "title": "Necochea recibirá la Copa Argentina de Beach Handball 2027",
-      "score": 1.133,
+      "score": 0.635,
       "sources_count": 1,
       "first_seen": "2026-12-17T15:35:10+00:00",
       "image": "https://cdnartic.ar/WyRuvxfpzwSfreQtLvzl_EgYIqE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/copa_argentina_de_beach_handball.webp",
@@ -55,16 +113,16 @@
           "Deportes locales Añadir como fuente en Necochea recibirá la Copa Argentina de Beach Handball 2027 Más de 600 jugadores competirán del 21 al 24 de enero en el Complejo Tarsis, con presencia internacional y TV nacional 17 de diciembre de 2026 | 12:35 La Copa Argentina de Beach Handball 2027 se desarrollará en enero, en Necochea Ads La ciudad de Necochea será escenario de uno de los acontecimientos más importantes del calendario nacional de beach handball , con la realización de la Copa Argentina 2027 , que se disputará del 21 al 24 de enero en las playas del Complejo Tarsis .",
           "El certamen reunirá a unos 600 jugadores de distintos puntos del país y contará con delegaciones invitadas de Brasil , Chile y Uruguay , en una propuesta que buscará posicionar a la costa local como una referencia de los deportes de playa."
         ],
-        "generated": "2026-12-17T16:30:52.827942+00:00"
+        "generated": "2026-12-17T17:00:34.691602+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "urticaria angioedema como reconocerlos cuando consultar",
       "title": "Urticaria y angioedema: cómo reconocerlos y cuándo consultar",
-      "score": 1.09,
+      "score": 0.612,
       "sources_count": 1,
       "first_seen": "2026-12-17T15:07:41+00:00",
       "image": "https://cdnartic.ar/xHYmQyQPxVKag8oO_tkINO8_7dw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/paula_fernandez_1.webp",
@@ -84,16 +142,16 @@
           "Ecos Radio Añadir como fuente en Urticaria y angioedema: cómo reconocerlos y cuándo consultar 17 de diciembre de 2026 | 12:07 Ads ¿Qué pasa cuando aparecen ronchas en la piel o se hinchan los labios, los ojos u otras partes del cuerpo? ¿Siempre es una reacción alérgica ?",
           "En Desde Temprano, Paula Fernandez , nuestra médica pediatra y alergista, nos explica cómo diferenciar la urticaria del angioedema , cuáles pueden ser sus causas, cuándo debemos preocuparnos y qué relación tienen el estrés y las emociones con estas reacciones. Escuchá la columna completa en el siguiente link: Ads Ads Ads Temas Salud Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
         ],
-        "generated": "2026-12-17T16:30:54.994760+00:00"
+        "generated": "2026-12-17T17:00:36.323036+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "fernando montes orgullo campeon villa diaz velez",
       "title": "Fernando Montes y el orgullo de ser campeón con Villa Díaz Vélez",
-      "score": 1.073,
+      "score": 0.602,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:55:53+00:00",
       "image": "https://cdnartic.ar/YymDosir8wa_2GJZZtAOjImvB50=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fernando_montes_villa_diaz_velez.webp",
@@ -113,16 +171,16 @@
           "Deportes locales Añadir como fuente en Fernando Montes y el orgullo de ser campeón con Villa Díaz Vélez El capitán del \"Naranja\" celebró su tercer título en cuatro años y destacó el esfuerzo colectivo para lograr la conquista 17 de diciembre de 2026 | 11:55 Fernando Montes, capitán y referente de Villa Díaz Vélez Ads Fernando Montes es una de las caras más representativas de Villa Díaz Vélez y volvió a ser protagonista de una jornada histórica para la institución. Capitán, referente y autor de uno de los penales en la definición decisiva, el delantero celebró la conquista del Torneo Sergio “Giuseppe” Portugal 2026 de la Liga Necochea de Fútbol , que significó la tercera estrella del “ Naranja ” en los últimos cuatro años.",
           "Ads Después del empate 2-2 frente a Independiente San Cayetano en el Estadio Jorge “Vasco” Iparraguirre , Villa Díaz Vélez se impuso por 5-4 en los penales y desató el festejo de su gente."
         ],
-        "generated": "2026-12-17T16:30:55.470850+00:00"
+        "generated": "2026-12-17T17:00:36.872274+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "archivo ecos diarios historia nacio quequen revoluciono identificacion criminalistica mundial",
       "title": "Archivo Ecos Diarios - La historia que nació en Quequén y revolucionó la identificación criminalística mundial",
-      "score": 1.052,
+      "score": 0.59,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:41:46+00:00",
       "image": "https://cdnartic.ar/Y8OWoE-mrvs5M930OmRxUiqsr8A=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/huellas.webp",
@@ -142,16 +200,16 @@
           "Ecos Radio Añadir como fuente en Archivo Ecos Diarios - La historia que nació en Quequén y revolucionó la identificación criminalística mundial 17 de diciembre de 2026 | 11:41 Ads En Desde Temprano , Raúl Jáuregui nos invita a viajar en el tiempo con una historia que tiene a Quequén como protagonista y que dejó una huella en la historia de la criminalística mundial . Un crimen ocurrido en 1892 permitió poner a prueba por primera vez el método de identificación por huellas dactilares desarrollado por Juan Vucetich . Y como bonus track, repasamos cómo fueron los primeros pasos del automóvil en las calles de Necochea y la resistencia que generó la llegada de aquella novedad.",
           "Historia local contada por el que más sabe y que siempre tiene algo para sorprendernos. Escuchá la columna completa en el siguiente link: Ads Ads Ads Temas archivo Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
         ],
-        "generated": "2026-12-17T16:30:56.553235+00:00"
+        "generated": "2026-12-17T17:00:37.404202+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "buenas nuevas efecto haaland cuando zanahoria convierte tentacion ninos",
       "title": "Buenas Nuevas - Efecto Haaland: cuando una zanahoria se convierte en una tentación para los niños",
-      "score": 1.032,
+      "score": 0.579,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:28:35+00:00",
       "image": "https://cdnartic.ar/mKcxal2Xk2VOL0AKD77v73XD3cU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/haaland.webp",
@@ -171,45 +229,16 @@
           "Ecos Radio Añadir como fuente en Buenas Nuevas - Efecto Haaland: cuando una zanahoria se convierte en una tentación para los niños 17 de diciembre de 2026 | 11:28 Ads En las Buenas Nuevas de Desde Temprano, Micky nos compartió una historia que demuestra que los buenos hábitos también se contagian. El protagonista es Erling Haaland , el delantero noruego del Manchester City, conocido por su afición a comer zanahorias . Su popularidad llegó tan lejos que muchos chicos de Noruega comenzaron a imitarlo y a pedir zanahorias en lugar de golosinas. ¡Un pequeño de seis años hasta las bautizó como los «caramelos Haaland»!",
           "Durante el Mundial de 2026, las ventas de zanahorias en Noruega aumentaron un 25%. Porque los buenos ejemplos también contagian. Y a veces, una pequeña acción puede inspirar grandes cambios, incluso empezar por algo tan simple como elegir una zanahoria en lugar de una golosina."
         ],
-        "generated": "2026-12-17T16:30:57.071089+00:00"
+        "generated": "2026-12-17T17:00:38.007301+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
-    },
-    {
-      "key": "necochea accidente dos autos 56 65",
-      "title": "Necochea: Accidente entre dos autos en 56 y 65",
-      "score": 1.014,
-      "sources_count": 1,
-      "first_seen": "2026-12-17T14:16:05+00:00",
-      "image": "https://cdnartic.ar/-cAuGpYSBeZGYxTkLSU3-QT2s5U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/accidente_3.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Necochea: Accidente entre dos autos en 56 y 65",
-          "url": "https://elecos.com.ar/necochea-accidente-entre-dos-autos-en-56-y-65",
-          "published_at": "2026-12-17T14:16:05+00:00",
-          "first_seen": "2026-12-17T16:03:06.923729+00:00",
-          "category": "13",
-          "image": "https://cdnartic.ar/-cAuGpYSBeZGYxTkLSU3-QT2s5U=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/accidente_3.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Policiales Añadir como fuente en Necochea: Accidente entre dos autos en 56 y 65 No hubo heridos, sólo daños materiales 17 de diciembre de 2026 | 11:16 Choque en 56 y 65 Ads En la mañana de este jueves, dos automóviles sufrieron daños materiales , producto de un choque en la intersección de las calles 56 y 65. Se trata de un Ford Focus y un Peugeot 206. Ads Si bien se desconoce aún la mecánica del incidente, no se registraron heridos.",
-          "En el lugar actuaron oficiales de la Policía Bonaerense y personal de la Dirección de Tránsito . Ads Ads Temas Accidentes tránsito AUTOR Ecos Diarios Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
-        ],
-        "generated": "2026-12-17T16:30:57.550101+00:00"
-      },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "lanzaron actividades deportivas gratuitas verano como sumarse",
       "title": "Ya se lanzaron las actividades deportivas gratuitas para el verano: cómo sumarse",
-      "score": 0.955,
+      "score": 0.536,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:30:27+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/06-02-FOTO-Aquagym2-640x360-1.jpg",
@@ -229,16 +258,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | actividades | Deporte Ya se lanzaron las actividades deportivas gratuitas para el verano: cómo sumarse La propuesta incluye aquagym, actividades recreativas y caminatas guiadas. Por Redacción TSN 17/12/2026 · 11:30 AM Agregar TSN Necochea en La Dirección de Deportes del municipio pone en marcha como cada temporada de verano una serie de actividades deportivas y recreativas gratuitas para que vecinos y turistas puedan disfrutar del verano al aire libre , mantenerse activos y compartir distintas experiencias en Necochea y Quequén.",
           "La programación incluye clases de aquagym, actividades deportivas y recreativas en la playa y caminatas guiadas , con diferentes días, horarios y puntos de encuentro. Mirá el detalle En Necochea, el aquagym se dictará los martes y jueves, de 13 a 13:45, en el balneario Trafwe; mientras que en Quequén tendrá lugar esos mismos días, de 14 a 14:45, en el Camping El Gringo."
         ],
-        "generated": "2026-12-17T16:30:58.580412+00:00"
+        "generated": "2026-12-17T17:00:39.146670+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "anmat prohibio todo pais destapa canerias serie cosmeticos registro",
       "title": "La ANMAT prohibió en todo el país un destapa cañerías y una serie de cosméticos sin registro",
-      "score": 0.891,
+      "score": 0.501,
       "sources_count": 1,
       "first_seen": "2026-12-17T13:40:35+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/1797507184187.webp",
@@ -258,16 +287,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | alerta sanitaria | Alerta sanitaria La ANMAT prohibió en todo el país un destapa cañerías y una serie de cosméticos sin registro Las medidas quedaron formalizadas en el Boletín Oficial e incluyen el retiro del mercado de un producto de uso profesional de Econor y la prohibición de cosméticos de las marcas AZBA y ANZA.",
           "Por Redacción TSN 17/12/2026 · 10:40 AM Agregar TSN Necochea en La Administración Nacional de Medicamentos, Alimentos y Tecnología Médica (ANMAT) prohibió en todo el país el uso, comercialización y distribución de un destapa cañerías y de una serie de productos cosméticos , según quedó oficializado a través de dos disposiciones publicadas en el Boletín Oficial ."
         ],
-        "generated": "2026-12-17T16:31:00.854198+00:00"
+        "generated": "2026-12-17T17:00:41.349063+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "necochea conmemoro 205 anos policia bonaerense reconocimientos efectivos",
       "title": "Necochea conmemoró los 205 años de la Policía Bonaerense con reconocimientos a efectivos",
-      "score": 0.873,
+      "score": 0.49,
       "sources_count": 1,
       "first_seen": "2026-12-17T15:37:05+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/17-12-FOTO-acto-Policia-1.jpeg",
@@ -287,16 +316,16 @@
           "La Municipalidad de Necochea fue sede del acto institucional por el 205° aniversario de la creación de la Policía de la Provincia de Buenos Aires. La ceremonia se desarrolló en el Salón de Actos “Domingo J. Taraborelli” y reunió a representantes del municipio, autoridades policiales, integrantes de la Justicia y miembros de distintas fuerzas de seguridad.",
           "Durante la jornada se realizó el tradicional izamiento de las banderas y se entonaron las estrofas del Himno Nacional. También hubo un minuto de silencio en memoria de los efectivos que perdieron la vida en cumplimiento del deber. Reconocimientos a integrantes de la fuerza Uno de los momentos centrales del acto fue la entrega de premios estímulo, distinciones al mérito y reconocimientos a policías pertenecientes a distintas dependencias de Necochea y de localidades del distrito."
         ],
-        "generated": "2026-12-17T16:31:03.584881+00:00"
+        "generated": "2026-12-17T17:00:44.370930+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "dulce mar prepara fiestas temporada servicios elaboracion propia",
       "title": "Dulce Mar se prepara para las fiestas y la temporada con más servicios y elaboración propia",
-      "score": 0.825,
+      "score": 0.463,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:56:20+00:00",
       "image": null,
@@ -316,16 +345,16 @@
           "Con mayor movimiento por la llegada de turistas y las celebraciones de fin de año, el comercio amplió su propuesta con carnicería, verdulería, fiambrería y productos elaborados. Ricardo, responsable de Dulce Mar, destacó las expectativas para el verano y la apuesta por ofrecer “todo en un mismo lugar”. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ , Ricardo, responsable de Dulce Mar , contó cómo atraviesa el comercio las semanas previas a las fiestas y el comienzo de una nueva temporada de verano, con un incremento en la circulación de vecinos y turistas en la Villa Balnearia.",
           "“Nos preparamos bien, estamos haciendo encargues y pedidos. Siempre para esta época empieza el movimiento y estamos contentos”, señaló, al referirse a las expectativas que genera diciembre para el sector comercial."
         ],
-        "generated": "2026-12-17T16:31:06.372529+00:00"
+        "generated": "2026-12-17T17:00:46.260378+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "uzcudun presenta nueva toyota hilux llega novena generacion tecnologia seguridad nuevas motorizaciones",
       "title": "Uzcudun presenta la nueva Toyota Hilux: llega la novena generación con tecnología, seguridad y nuevas motorizaciones",
-      "score": 0.823,
+      "score": 0.462,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:54:39+00:00",
       "image": null,
@@ -345,16 +374,16 @@
           "La concesionaria realizará desde las 19 una presentación especial de la nueva generación de la pick-up. Eduardo Uzcudun anticipó cambios en diseño, confort, seguridad y tecnología, confirmó disponibilidad de unidades y adelantó que durante 2027 también llegarán una Hilux 100% eléctrica y una versión híbrida. Desde el móvil y charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Eduardo Uzcudun, integrante de la tercera generación de la familia al frente de Uzcudun Toyota , anticipó los detalles de la presentación de la novena generación de Toyota Hilux , que tendrá su lanzamiento local desde las 19 horas en el Salón Neptuno.",
           "“Es una Hilux que veníamos esperando hace muchísimo tiempo. Ya pasaron más de diez años desde la última generación”, destacó Uzcudun mientras avanzaban los preparativos para el evento."
         ],
-        "generated": "2026-12-17T16:31:08.149860+00:00"
+        "generated": "2026-12-17T17:00:48.054800+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "sudamerica podria tener ocho selecciones mundial 2030",
       "title": "Sudamérica podría tener hasta ocho selecciones en el Mundial 2030",
-      "score": 0.271,
+      "score": 0.152,
       "sources_count": 1,
       "first_seen": "2026-12-17T13:45:03+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FOTO-Argentina-Brasil-eliminatorias.webp",
@@ -374,16 +403,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Mundial | Oportunidad histórica Sudamérica podría tener hasta ocho selecciones en el Mundial 2030 Conmebol tendrá seis plazas directas, tres ya asignadas a Argentina, Uruguay y Paraguay por ser sede de los partidos inaugurales. Otros dos seleccionados irán al repechaje intercontinental.",
           "Por Redacción TSN 17/12/2026 · 10:45 AM Agregar TSN Necochea en Comenzó la cuenta regresiva hacia el Mundial 20230, que significará el Centenario de aquella primera cita que ganó Uruguay como local en 1930, y la FIFA confirmó seis plazas directas para la Conmebol, tres de ellas ya asignadas a Argentina, Uruguay y Paraguay por ser sedes de los partidos conmemorativos. Además, la región contará con dos lugares en el repechaje intercontinental, que otorgará los últimos boletos para el torneo."
         ],
-        "generated": "2026-12-17T16:30:59.592350+00:00"
+        "generated": "2026-12-17T17:00:40.155898+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.284
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "quequen investigan amenazas muerte piedrazos disparos vivienda comercio",
       "title": "Quequén: investigan amenazas de muerte, piedrazos y disparos contra una vivienda y un comercio",
-      "score": 0.269,
+      "score": 0.151,
       "sources_count": 1,
       "first_seen": "2026-12-17T13:39:31+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/FOTO-Comisaria-Segunda-Quequen.webp",
@@ -403,45 +432,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Departamento Judicial de Necochea | Procedimiento policial Quequén: investigan amenazas de muerte, piedrazos y disparos contra una vivienda y un comercio La Justicia local abrió tres causas para esclarecer una escalada de violencia en la vecina ciudad. Un vecino denunció agresiones, intimidaciones y ataques con armas de fuego que también afectaron a un vehículo. Interviene la UFI N.º 1 del Departamento Judicial de Necochea.",
           "Por Redacción TSN 17/12/2026 · 10:39 AM Agregar TSN Necochea en La Justicia investiga una serie de graves hechos de violencia registrados en Quequén , que incluyen amenazas de muerte , un presunto disparo contra una vivienda y detonaciones de arma de fuego contra un comercio y un vehículo . ​Según la denuncia, uno de los episodios comenzó cuando varios sujetos insultaron al damnificado y lo acusaron verbalmente de estar relacionado con un hecho vinculado a una persona fallecida ."
         ],
-        "generated": "2026-12-17T16:31:01.870860+00:00"
+        "generated": "2026-12-17T17:00:42.509946+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.284
-    },
-    {
-      "key": "arturo rojas trazo balance 2026 lapidario nacion no hay ningun canal dialogo vuelto solo recurso necochea",
-      "title": "Arturo Rojas trazó su balance de 2026 y fue lapidario con Nación: “No hay ningún canal de diálogo, ni ha vuelto un solo recurso para Necochea”",
-      "score": 0.077,
-      "sources_count": 1,
-      "first_seen": "2026-12-17T13:00:03+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/02/04-06-FOTO-Arturo-Rojas-1.jpeg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Arturo Rojas trazó su balance de 2026 y fue lapidario con Nación: “No hay ningún canal de diálogo, ni ha vuelto un solo recurso para Necochea”",
-          "url": "https://tsnnecochea.com.ar/locales/arturo-rojas-trazo-su-balance-de-2026-y-fue-lapidario-con-nacion-no-hay-ningun-canal-de-dialogo-ni-ha-vuelto-un-solo-recurso-para-necochea-245204/",
-          "published_at": "2026-12-17T13:00:03+00:00",
-          "first_seen": "2026-12-17T13:00:00.514378+00:00",
-          "category": "Arturo Rojas",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/02/04-06-FOTO-Arturo-Rojas-1.jpeg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Arturo Rojas | Declaraciones Arturo Rojas trazó su balance de 2026 y fue lapidario con Nación: “No hay ningún canal de diálogo, ni ha vuelto un solo recurso para Necochea” El Intendente destacó que, pese a la caída de la coparticipación y el cierre de organismos nacionales, el municipio sostuvo los servicios y alcanzará casi el 95% de recambio de luminarias.",
-          "Por Redacción TSN 17/12/2026 · 10:00 AM Agregar TSN Necochea en Al trazar un balance de cierre de 2026, el intendente de Necochea, Arturo Rojas, destacó la capacidad del Departamento Ejecutivo para sostener los servicios esenciales y avanzar con obras de alumbrado público en un contexto financiero adverso, al tiempo que descartó cualquier expectativa de recomponer el vínculo institucional con el Gobierno Nacional durante el próximo año."
-        ],
-        "generated": "2026-12-17T16:31:04.621079+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.086
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "calle escuchar comerciantes taxistas evaluan suspender peatonalizacion verano",
       "title": "Calle 4: tras escuchar a comerciantes y taxistas, evalúan suspender la peatonalización durante el verano",
-      "score": 0.062,
+      "score": 0.035,
       "sources_count": 1,
       "first_seen": "2026-12-17T12:35:30+00:00",
       "image": null,
@@ -461,16 +461,16 @@
           "La concejal Silvina Jensen explicó que el Concejo Deliberante recibió a comerciantes y representantes de los taxistas para conocer sus posiciones sobre la conversión de calle 4 en peatonal. Aunque la ordenanza ya había sido aprobada, aseguró que puede suspenderse o derogarse momentáneamente y que existe voluntad de revisar la medida antes de aplicarla durante toda la temporada.",
           "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Silvina Jensen, concejal de Nueva Necochea , brindó detalles de la reunión mantenida en el Concejo Deliberante con comerciantes de calle 4 y representantes de los taxistas, en medio del debate por la implementación de la peatonalización prevista para el sector durante el verano. La edil explicó que ya habían mantenido un primer encuentro con parte de los comerciantes y que posteriormente decidieron ampliar la convocatoria para escuchar a todos los sectores involucrados."
         ],
-        "generated": "2026-12-17T16:31:09.871898+00:00"
+        "generated": "2026-12-17T17:00:49.789369+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.086
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "juan bernal rodrigo colombani campeones nacionales taekwondo necochea volvio destacarse podio",
       "title": "Juan Bernal y Rodrigo Colombani, campeones nacionales de taekwondo: Necochea volvió a destacarse en el podio",
-      "score": 0.033,
+      "score": 0.019,
       "sources_count": 1,
       "first_seen": "2026-12-17T12:18:46+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/3f9d155b-d529-4fbb-8888-659957e54698-scaled.jpg",
@@ -490,16 +490,16 @@
           "Los representantes locales tuvieron una destacada actuación en el Campeonato Nacional de Taekwondo de la CATITF. Bernal se consagró campeón en combate por equipos, mientras que Colombani obtuvo el oro en formas por equipos y la medalla de bronce en combate. Ambos repasaron su experiencia en Zoom El Deportivo.",
           "El taekwondo de Necochea volvió a tener protagonismo a nivel nacional. Juan Bernal y Rodrigo Colombani fueron parte del Campeonato Nacional de Taekwondo organizado por la Confederación Argentina de Taekwondo ITF (CATITF), donde consiguieron importantes resultados y coronaron una temporada de intensa actividad competitiva. En diálogo con Zoom El Deportivo, los deportistas compartieron sus sensaciones tras la competencia y analizaron un 2026 que estuvo marcado por los viajes, los entrenamientos y los desafíos en diferentes disciplinas de las artes marciales."
         ],
-        "generated": "2026-12-17T16:31:11.682334+00:00"
+        "generated": "2026-12-17T17:00:51.557446+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.047
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.028
     },
     {
       "key": "huracan dueno basquet local equipo gano titulos construyo identidad mira adelante",
       "title": "Huracán, el dueño del básquet local: un equipo que ganó títulos, construyó identidad y mira hacia adelante",
-      "score": 0.033,
+      "score": 0.019,
       "sources_count": 1,
       "first_seen": "2026-12-17T12:12:05+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/e69dbf4a-334b-4e00-a6c0-afaedd494297.jpg",
@@ -519,16 +519,16 @@
           "Tras consagrarse campeón del Torneo Clausura, los protagonistas del Globo pasaron por Zoom El Deportivo y analizaron una temporada inolvidable. La exigencia de la doble competencia, el crecimiento del básquet necochense, el trabajo con las formativas y la ilusión de dar un nuevo salto competitivo fueron algunos de los temas de una charla que dejó mucho más que festejos. En el básquet, ganar es importante.",
           "Pero sostener una idea, construir un equipo y mantener la ambición después de alcanzar los objetivos también habla de un proceso. Huracán de Necochea cerró una temporada sobresaliente, con los títulos del Apertura y el Clausura bajo el brazo, y dejó en claro que su presente no es producto de una casualidad."
         ],
-        "generated": "2026-12-17T16:31:13.484569+00:00"
+        "generated": "2026-12-17T17:00:53.312900+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.047
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.028
     },
     {
       "key": "atencion contribuyentes proximo viernes finaliza moratoria municipal",
       "title": "ATENCIÒN CONTRIBUYENTES: EL PRÒXIMO VIERNES FINALIZA LA MORATORIA MUNICIPAL.",
-      "score": 0.029,
+      "score": 0.017,
       "sources_count": 1,
       "first_seen": "2026-12-15T22:49:06+00:00",
       "image": null,
@@ -548,16 +548,16 @@
           "Locales Política Regionales ATENCIÒN CONTRIBUYENTES: EL PRÒXIMO VIERNES FINALIZA LA MORATORIA MUNICIPAL. Por admin - 15 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Necochea.- Últimos días para adherirse a la moratoria municipal: el plazo vence este viernes 18. La Municipalidad de Necochea recuerda que este viernes 18 de diciembre finalizará el plazo para adherirse al Régimen de Recuperación de Deudas y Facilidades de Pago , por lo que los contribuyentes con obligaciones pendientes cuentan con los últimos días para regularizar su situación y acceder a importantes descuentos sobre intereses y recargos.",
           "S eñalaron que el régimen mantiene las condiciones vigentes, con beneficios que varían de acuerdo con la modalidad de pago elegida: Pago al contado o hasta en una cuota: 80% de descuento sobre intereses y recargos. Hasta cinco cuotas: 60% de descuento. Hasta once cuotas: 40% de descuento."
         ],
-        "generated": "2026-12-17T16:33:55.784476+00:00"
+        "generated": "2026-12-17T17:03:19.990602+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "usina anuncio nuevo corte luz mantenimiento quequen",
       "title": "LA USINA ANUNCIÒ UN NUEVO CORTE DE LUZ POR MANTENIMIENTO EN QUEQUÈN.",
-      "score": 0.029,
+      "score": 0.017,
       "sources_count": 1,
       "first_seen": "2026-12-15T22:43:17+00:00",
       "image": null,
@@ -577,16 +577,16 @@
           "Regionales LA USINA ANUNCIÒ UN NUEVO CORTE DE LUZ POR MANTENIMIENTO EN QUEQUÈN. Por admin - 15 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Necochea .- La Usina Popular Cooperativa informó que este miércoles 16 de Diciembre de 2026, en el horario de 7 a 10 hs, siempre y cuando las condiciones del tiempo lo permitan, se realizarà un corte en el servicio eléctrico en Quequèn, que afectarà a los usuarios de la zona comprendida por 558 a 562 entre 559 y 599. Tambièn incluye la Zona Rural desde Ruta Provincial 227 hasta el Km 2..",
           "El corte tiene por finalidad el mantenimiento de las líneas aéreas de distribución. Etiquetas corte de luz mantenimiento Necochea Quequèn Facebook Twitter Pinterest WhatsApp Artículo anterior ATE ANUNCIÒ PARA EL 21 DE DICIEMBRE UNA HUELGA GENERAL CON MOVILIZACIÒN EN TODO EL PAÌS. Artículo siguiente ATENCIÒN CONTRIBUYENTES: EL PRÒXIMO VIERNES FINALIZA LA MORATORIA MUNICIPAL."
         ],
-        "generated": "2026-12-17T16:33:56.429255+00:00"
+        "generated": "2026-12-17T17:03:20.822040+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "ate anuncio 21 diciembre huelga general movilizacion todo pais",
       "title": "ATE ANUNCIÒ PARA EL 21 DE DICIEMBRE UNA HUELGA GENERAL CON MOVILIZACIÒN EN TODO EL PAÌS.",
-      "score": 0.029,
+      "score": 0.016,
       "sources_count": 1,
       "first_seen": "2026-12-15T22:38:20+00:00",
       "image": null,
@@ -606,16 +606,16 @@
           "Locales Nacionales Política Regionales ATE ANUNCIÒ PARA EL 21 DE DICIEMBRE UNA HUELGA GENERAL CON MOVILIZACIÒN EN TODO EL PAÌS. Por admin - 15 diciembre, 2026 0 5 Facebook Twitter Pinterest WhatsApp La Plata.- ATE para 24 horas y le marca la cancha a la CGT. Los estatales convocaron a una huelga nacional con movilización para el lunes 21 de diciembre, el mismo día en que la central obrera hará un cese de tareas de cuatro horas.",
           "Rodolfo Aguiar cuestionó el formato elegido por la CGT y dijo que, frente al ajuste de Javier Milei, hace falta “un paro de verdad”. El próximo lunes, mientras la central obrera hará asambleas en los lugares de trabajo durante cuatro horas, los estatales pararán todo el día y se movilizarán Etiquetas 21 de Diciembre ATE HUELGA GENERAL La Plata todo el Paìs Facebook Twitter Pinterest WhatsApp Artículo anterior DESDE ESTE MARTES 15/12 COMENZARÀ A OPERAR EL ESTACIONAMIENTO MEDIDO EN LA VILLA DIAZ VELEZ."
         ],
-        "generated": "2026-12-17T16:33:57.208394+00:00"
+        "generated": "2026-12-17T17:03:21.492814+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "martes 15 12 comenzara operar estacionamiento medido villa diaz velez",
       "title": "DESDE ESTE MARTES 15/12 COMENZARÀ A OPERAR EL ESTACIONAMIENTO MEDIDO EN LA VILLA DIAZ VELEZ.",
-      "score": 0.004,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-14T22:10:14+00:00",
       "image": null,
@@ -635,16 +635,16 @@
           "Locales Política Regionales DESDE ESTE MARTES 15/12 COMENZARÀ A OPERAR EL ESTACIONAMIENTO MEDIDO EN LA VILLA DIAZ VELEZ. Por admin - 14 diciembre, 2026 0 9 Facebook Twitter Pinterest WhatsApp Necochea.- El Estacionamiento Medido de la Villa Balnearia comenzará a funcionar este martes 15 de diciembre. La Municipalidad de Necochea, a través de la Dirección de Relaciones con la Comunidad , informa que desde este martes 15 de diciembre comenzará a funcionar el Sistema de Estacionamiento Medido (SEM) en la Villa Balnearia , manteniendo la misma extensión territorial que en la temporada anterior.",
           "El servicio estará operativo de lunes a domingo, en el horario de 11 a 23 horas, con una tarifa de 400 pesos por hora. La cuadrícula alcanzada comprende el sector delimitado por las calles 79 a 89, entre las Avenidas 2 y la 10 (excluida), incluyendo además la Avenida 2 desde la calle 71 hasta la 93 , tal como se detalla en el plano de referencia."
         ],
-        "generated": "2026-12-17T16:33:58.101555+00:00"
+        "generated": "2026-12-17T17:03:22.270381+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "rigen horarios verano servicio recoleccion residuos",
       "title": "YA RIGEN LOS HORARIOS DE VERANO DEL SERVICIO DE RECOLECCIÒN DE RESIDUOS.",
-      "score": 0.004,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-14T22:05:15+00:00",
       "image": null,
@@ -664,16 +664,16 @@
           "Locales Regionales YA RIGEN LOS HORARIOS DE VERANO DEL SERVICIO DE RECOLECCIÒN DE RESIDUOS. Por admin - 14 diciembre, 2026 0 10 Facebook Twitter Pinterest WhatsApp Necochea.- Comienzan a regir los nuevos horarios y refuerzos del servicio de recolección. Ante el inminente comienzo de la temporada de verano, la Municipalidad de Necochea informa que a partir de este sábado 12 de diciembre comenzarán a regir los nuevos horarios del servicio de recolección de residuos domiciliarios, tanto en las recorridas diurnas como nocturnas .",
           "Asimismo, se pondrán en marcha los refuerzos de temporada en la Villa Balnearia. A través del área de Higiene Urbana, desde la Secretaría de Planeamiento, Obras y Servicios Públicos adelantaron que el servicio matutino, que hasta ahora se realiza desde las 8 hs, se adelantará una hora y comenzará a las 7, mientras que las salidas nocturnas pasarán de las 20 a las 21 horas."
         ],
-        "generated": "2026-12-17T16:33:58.594892+00:00"
+        "generated": "2026-12-17T17:03:22.916270+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "kicillof rompe chancho poder pagar aguinaldos",
       "title": "KICILLOF ROMPE EL CHANCHO PARA PODER PAGAR LOS AGUINALDOS.",
-      "score": 0.004,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-14T21:59:16+00:00",
       "image": null,
@@ -693,11 +693,11 @@
           "Locales Política Regionales KICILLOF ROMPE EL CHANCHO PARA PODER PAGAR LOS AGUINALDOS. Por admin - 14 diciembre, 2026 0 12 Facebook Twitter Pinterest WhatsApp La Plata.- Con las cuentas al límite, Bianco aseguró que el aguinaldo se pagará antes del 24. El ministro de Gobierno bonaerense aseguró que la Provincia trabaja para depositar el m edio aguinaldo antes de las fiestas, aunque evitó garantizarlo. Reconoció que están haciendo números y que dependerán de la recaudación hasta último momento.",
           "Los salarios se pagarán durante diciembre. El pago del medio aguinaldo de diciembre todavía no tiene fecha confirmada para los trabajadores estatales bonaerenses. Así lo reconoció el ministro de Gobierno, Carlos Bianco, quien aseguró que la administración de Axel Kicillof trabaja para cumplir con el cronograma habitual y depositar los haberes antes de las fiestas, aunque admitió que la situación financiera de la Provincia condiciona los tiempos."
         ],
-        "generated": "2026-12-17T16:33:59.098224+00:00"
+        "generated": "2026-12-17T17:03:23.530348+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T16:30:00.522509+00:00",
-      "penalizacion": 0.94
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T17:00:00.855772+00:00",
+      "penalizacion": 0.55
     }
   ]
 }
