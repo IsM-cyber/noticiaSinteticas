@@ -1,12 +1,70 @@
 {
-  "generated_at": "2026-12-17T22:00:00.730178+00:00",
+  "generated_at": "2026-12-17T22:30:01.125895+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "gran despliegue avenidas 75 lanzamiento operativo sol",
+      "title": "Gran despliegue en avenidas 2 y 75 para el lanzamiento del Operativo Sol",
+      "score": 1.244,
+      "sources_count": 1,
+      "first_seen": "2026-12-17T21:58:32+00:00",
+      "image": "https://cdnartic.ar/2dEFpiefkd5WfPTpvJCW7yJWysU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/operativo_sol.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Gran despliegue en avenidas 2 y 75 para el lanzamiento del Operativo Sol",
+          "url": "https://elecos.com.ar/gran-despliegue-en-avenidas-2-y-75-para-el-lanzamiento-del-operativo-sol",
+          "published_at": "2026-12-17T21:58:32+00:00",
+          "first_seen": "2026-12-17T22:30:01.125895+00:00",
+          "category": "14",
+          "image": "https://cdnartic.ar/2dEFpiefkd5WfPTpvJCW7yJWysU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/operativo_sol.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La ciudad Añadir como fuente en Gran despliegue en avenidas 2 y 75 para el lanzamiento del Operativo Sol El acto se realizará este viernes, en 75 y 2. Rigen cortes de tránsito 17 de diciembre de 2026 | 18:58 En 75 y 2.",
+          "Gran despliegue de móviles policiales Ads Necochea será escenario este viernes del lanzamiento del Operativo Sol , el dispositivo de seguridad que despliega cada verano el Gobierno de la provincia de Buenos Aires en los principales destinos turísticos. Ads La presentación se realizará durante la mañana en la zona de avenida 75 y 2, con la presentación del gobernador, Axel Kicillof , donde se exhibirán los móviles, el equipamiento y parte del personal policial que tendrá a su cargo las tareas de prevención y vigilancia en la costa bonaerense."
+        ],
+        "generated": "2026-12-17T22:31:23.731993+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00"
+    },
+    {
+      "key": "golpe banda narco manejada batan siete aprehendidos arsenal uzi",
+      "title": "Golpe a una banda narco manejada desde Batán: siete aprehendidos y un arsenal con una UZI",
+      "score": 1.183,
+      "sources_count": 1,
+      "first_seen": "2026-12-17T22:20:03+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261217_191938_Gallery.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Golpe a una banda narco manejada desde Batán: siete aprehendidos y un arsenal con una UZI",
+          "url": "https://tsnnecochea.com.ar/zona/golpe-a-una-banda-narco-manejada-desde-batan-siete-aprehendidos-y-un-arsenal-con-una-uzi-245284/",
+          "published_at": "2026-12-17T22:20:03+00:00",
+          "first_seen": "2026-12-17T22:30:01.125895+00:00",
+          "category": "Allanamientos",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261217_191938_Gallery.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Zona | Allanamientos | Procedimiento policial Golpe a una banda narco manejada desde Batán: siete aprehendidos y un arsenal con una UZI ​Tras seis meses de investigación, la Policía realizó un operativo simultáneo en la Unidad Penal 44 y en viviendas de Mar del Plata. Secuestraron cocaína, marihuana, armas de fuego, más de $1,3 millones y una máquina de contar dinero. Por Redacción TSN 17/12/2026 · 07:20 PM Agregar TSN Necochea en La Policía realizó ocho allanamientos en viviendas de Mar del Plata y en la Unidad Penal 44 de Batán en el marco de una investigación por comercialización de estupefacientes.",
+          "Según la pesquisa, la organización tenía puntos de venta en un asentamiento y era presuntamente dirigida por un interno de la cárcel. Mirá el video del procedimiento difundido por la Policía: This browser does not support the video element."
+        ],
+        "generated": "2026-12-17T22:31:24.489999+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00"
+    },
+    {
       "key": "sigue inestabilidad necochea quequen como estara viernes finde",
       "title": "Sigue la inestabilidad en Necochea-Quequén: cómo estará el viernes y el finde",
-      "score": 1.2,
+      "score": 1.151,
       "sources_count": 1,
       "first_seen": "2026-12-17T22:00:03+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261206-WA0042-1.webp",
@@ -26,16 +84,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Alerta amarilla | El tiempo Sigue la inestabilidad en Necochea-Quequén: cómo estará el viernes y el finde Tras una tarde marcada por el alerta amarilla del Servicio Meteorológico Nacional, la jornada de hoy cierra con tormentas aisladas y descenso térmico. El viernes continuará inestable con chaparrones y máxima de 25 °C, antes de un fin de semana con nubosidad variable y nuevas lluvias.",
           "Por Redacción TSN 17/12/2026 · 07:00 PM Agregar TSN Necochea en De acuerdo con los datos actualizados del Servicio Meteorológico Nacional (SMN) , Necochea y Quequén transitan el cierre de este jueves 17 de diciembre bajo condiciones de inestabilidad, luego de una tarde alcanzada por el alerta amarilla por tormentas fuertes, ráfagas intensas, eventual caída de granizo y precipitaciones acumuladas de entre 30 y 60 milímetros."
         ],
-        "generated": "2026-12-17T22:01:21.195554+00:00"
+        "generated": "2026-12-17T22:31:25.228381+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "municipio avanza puesta punto costa 19 bajadas publicas accesos inclusivos",
       "title": "El municipio avanza con la puesta a punto de la costa, las 19 bajadas públicas y los accesos inclusivos",
-      "score": 1.181,
+      "score": 1.133,
       "sources_count": 1,
       "first_seen": "2026-12-17T21:48:49+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/17-12-FOTO-bajada-publica1.webp",
@@ -55,16 +113,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | bajadas | De cara a la temporada 2027 El municipio avanza con la puesta a punto de la costa, las 19 bajadas públicas y los accesos inclusivos Con personal propio, la Secretaría de Planeamiento, Obras y Servicios Públicos ejecuta tareas de refuncionalización, iluminación, pintura y señalización en Necochea, Quequén y Costa Bonita.",
           "Por Redacción TSN 17/12/2026 · 06:48 PM Agregar TSN Necochea en Con personal propio y a través de la Secretaría de Planeamiento, Obras y Servicios Públicos , la Municipalidad de Necochea lleva adelante un operativo integral de acondicionamiento y puesta en valor en todo el frente costero de Necochea y Quequén , con el objetivo de dejar las playas en óptimas condiciones para el inicio de la temporada 2027 ."
         ],
-        "generated": "2026-12-17T22:01:23.964978+00:00"
+        "generated": "2026-12-17T22:31:26.317703+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "inflacion mayorista registro ciento noviembre marco hito gestion",
       "title": "La inflación mayorista registró un 0 por ciento en noviembre y marcó un hito en la gestión",
-      "score": 1.173,
+      "score": 0.619,
       "sources_count": 1,
       "first_seen": "2026-12-17T20:45:59+00:00",
       "image": "https://cdnartic.ar/OW6bARqJs0S5iKXwfJkPVhgIPFU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/la_inflacion_mayorista_se_ubico_en_0_durante_noviembre_segun_el_ultimo_informe_difundido_por_el_indec_foto_reuters.webp",
@@ -84,16 +142,16 @@
           "Nacionales Añadir como fuente en La inflación mayorista registró un 0 por ciento en noviembre y marcó un hito en la gestión El Índice de Precios Internos al por Mayor alcanzó un valor nulo el mes pasado, impulsado por la baja en productos primarios, según informó el Indec. 17 de diciembre de 2026 | 17:45 La inflación mayorista se ubicó en 0% durante noviembre, según el último informe difundido por el Indec.",
           "(Foto: Reuters) Ads La inflación mayorista experimentó una fuerte desaceleración en noviembre al cerrar con una variación del 0 por ciento , lo que representa una caída de 1,6 puntos porcentuales respecto a la medición de octubre. Este dato oficial, difundido por el Instituto Nacional de Estadística y Censos (Indec), reveló además una variación interanual del 27,7 por ciento y un acumulado del 24,7 por ciento en lo que va del año."
         ],
-        "generated": "2026-12-17T22:01:25.435274+00:00"
+        "generated": "2026-12-17T22:31:26.826369+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "alberto franco repaso ano adelanto vendra 2027",
       "title": "Alberto Franco repasó el año y adelantó lo que vendrá en 2027",
-      "score": 1.17,
+      "score": 0.618,
       "sources_count": 1,
       "first_seen": "2026-12-17T20:44:23+00:00",
       "image": "https://cdnartic.ar/HUhadBdYkb5a3zMOwvajTosPLmQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/05/alberto_franco.jpeg",
@@ -113,16 +171,16 @@
           "La ciudad Añadir como fuente en Alberto Franco repasó el año y adelantó lo que vendrá en 2027 Balance positivo, nuevos proyectos y los 120 años de la biblioteca 17 de diciembre de 2026 | 17:44 Balance. De año positivo para el CCN por parte de su director, Alberto Franco. Ads ROCÍO MAGALÍ SÁNCHEZ Ads Para Ecos Diarios El Centro Cultural Necochea y Biblioteca Popular Andrés Ferreyra comenzó a despedir un año de intensa actividad, según destacó el director de la entidad, Alberto Franco , quien realizó un balance de lo que dejó 2026 y anticipó algunos de los principales proyectos para el año próximo.",
           "“Como siempre, ha sido un año muy positivo, donde la comunidad se apropia de este lugar, lo disfruta”, señaló Franco. Para graficar la dimensión de lo realizado, explicó que decidieron exhibir todos los afiches de las actividades desarrolladas durante el año. “Ver toda la cartelera junta no deja de sorprender."
         ],
-        "generated": "2026-12-17T22:01:26.906564+00:00"
+        "generated": "2026-12-17T22:31:27.350708+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "tragedia campo zona murio hombre caerle arbol encima",
       "title": "Tragedia en un campo de la zona: murió un hombre tras caerle un árbol encima",
-      "score": 1.132,
+      "score": 0.597,
       "sources_count": 1,
       "first_seen": "2026-12-17T21:17:43+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/06/policia-cientifica.jpg.webp",
@@ -142,16 +200,45 @@
           "TSN Necochea | ‹ VOLVER | Lobería | Accidente fatal | Lobería Tragedia en un campo de la zona: murió un hombre tras caerle un árbol encima Ocurrió en un establecimiento rural del paraje La Loma, en el partido de Lobería. La víctima, de 42 años y oriunda de Mar del Plata, realizaba tareas de desgajado. La autopsia, realizada en Necochea, confirmó que falleció por un traumatismo de cráneo.",
           "Por Redacción TSN 17/12/2026 · 06:17 PM Tras una pelea, matan a puñaladas a un hombre en Chascomús Agregar TSN Necochea en Un hombre de 42 años, oriundo de Mar del Plata , murió luego de que un árbol cayera sobre él mientras realizaba tareas para despejar un camino interno en un establecimiento rural del partido de Lobería . ​El hecho ocurrió en la zona del paraje La Loma, en el Cuartel IX . Según se informó, la víctima estaba trabajando en el desgajado del ejemplar, que obstruía el paso dentro del campo."
         ],
-        "generated": "2026-12-17T22:01:28.000997+00:00"
+        "generated": "2026-12-17T22:31:28.478886+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.55
+    },
+    {
+      "key": "actividades deportivas gratuitas verano necochea quequen",
+      "title": "Actividades deportivas gratuitas para el verano en Necochea y Quequén",
+      "score": 0.415,
+      "sources_count": 1,
+      "first_seen": "2026-12-17T11:56:35+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Actividades deportivas gratuitas para el verano en Necochea y Quequén",
+          "url": "https://necocheanews.com.ar/actividades-deportivas-gratuitas-para-el-verano-en-necochea-y-quequen/",
+          "published_at": "2026-12-17T11:56:35+00:00",
+          "first_seen": "2026-12-17T20:31:41.531119+00:00",
+          "category": "LOCALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La Dirección de Deportes de la municipalidad lanza una agenda de aquagym, juegos en la playa y caminatas guiadas para residentes y turistas. La Municipalidad de Necochea, a través de la Dirección de Deportes, anunció la programación de actividades deportivas y recreativas sin costo para la temporada estival. La oferta está dirigida a vecinos y visitantes que deseen mantenerse activos al aire libre y compartir distintas experiencias en los balnearios de Necochea y Quequén.",
+          "Aquagym en la costa – En el balneario Trafwe (Necochea) se impartirán clases de aquagym los martes y jueves, de 13:00 a 13:45. – En Quequén, la misma actividad se realizará en el Camping El Gringo, también los martes y jueves, pero de 14:00 a 14:45. Deportes y recreación en la playa En el balneario Tarsis se organizarán actividades deportivas y recreativas los lunes, miércoles y viernes, en el horario de 9:00 a 12:00."
+        ],
+        "generated": "2026-12-17T22:33:05.376663+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00"
     },
     {
       "key": "justicia ordeno retirar tobillera electronica cristina kirchner habilito visitas",
       "title": "La Justicia ordenó retirar la tobillera electrónica a Cristina Kirchner y habilitó las visitas",
-      "score": 0.708,
+      "score": 0.374,
       "sources_count": 2,
       "first_seen": "2026-12-17T19:32:00+00:00",
       "image": "https://cdnartic.ar/NSj1rv5rvIbsWyYVrL5_Qu6cJ7o=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/cristina_kirchner_en_san_jose_1111.webp",
@@ -180,54 +267,16 @@
           "Nacionales Añadir como fuente en La Justicia ordenó retirar la tobillera electrónica a Cristina Kirchner y habilitó las visitas La Sala IV de la Cámara Federal de Casación Penal revocó las restricciones impuestas a la exmandataria, quien cumple prisión domiciliaria, al considerar que no se registraron incumplimientos en el último año y medio. 17 de diciembre de 2026 | 17:08 Cristina Kirchner en San José 1111.",
           "Ads La Sala IV de la Cámara Federal de Casación Penal resolvió este jueves hacer lugar a un recurso de la defensa de Cristina Kirchner y dejar sin efecto el uso del dispositivo de vigilancia electrónica, así como las restricciones para recibir visitas en su prisión domiciliaria. Ads El fallo, que contó con los votos de los jueces Mariano Hernán Borinsky y Diego Barroetaveña , revocó la resolución del 30 de noviembre de 2026 que mantenía las medidas vigentes."
         ],
-        "generated": "2026-12-17T22:01:20.462798+00:00"
+        "generated": "2026-12-17T22:31:23.213176+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
-    },
-    {
-      "key": "lanzaron actividades deportivas gratuitas verano como sumarse",
-      "title": "Ya se lanzaron las actividades deportivas gratuitas para el verano: cómo sumarse",
-      "score": 0.36,
-      "sources_count": 2,
-      "first_seen": "2026-12-17T11:56:35+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/06-02-FOTO-Aquagym2-640x360-1.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Ya se lanzaron las actividades deportivas gratuitas para el verano: cómo sumarse",
-          "url": "https://tsnnecochea.com.ar/deportes/ya-se-lanzaron-las-actividades-deportivas-gratuitas-para-el-verano-como-sumarse-245225/",
-          "published_at": "2026-12-17T14:30:27+00:00",
-          "first_seen": "2026-12-17T20:31:41.531119+00:00",
-          "category": "actividades",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/09/06-02-FOTO-Aquagym2-640x360-1.jpg"
-        },
-        {
-          "portal": "Necochea News",
-          "title": "Actividades deportivas gratuitas para el verano en Necochea y Quequén",
-          "url": "https://necocheanews.com.ar/actividades-deportivas-gratuitas-para-el-verano-en-necochea-y-quequen/",
-          "published_at": "2026-12-17T11:56:35+00:00",
-          "first_seen": "2026-12-17T20:31:41.531119+00:00",
-          "category": "LOCALES",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Deportes | actividades | Deporte Ya se lanzaron las actividades deportivas gratuitas para el verano: cómo sumarse La propuesta incluye aquagym, actividades recreativas y caminatas guiadas. Por Redacción TSN 17/12/2026 · 11:30 AM Agregar TSN Necochea en La Dirección de Deportes del municipio pone en marcha como cada temporada de verano una serie de actividades deportivas y recreativas gratuitas para que vecinos y turistas puedan disfrutar del verano al aire libre , mantenerse activos y compartir distintas experiencias en Necochea y Quequén.",
-          "La programación incluye clases de aquagym, actividades deportivas y recreativas en la playa y caminatas guiadas , con diferentes días, horarios y puntos de encuentro. Mirá el detalle En Necochea, el aquagym se dictará los martes y jueves, de 13 a 13:45, en el balneario Trafwe; mientras que en Quequén tendrá lugar esos mismos días, de 14 a 14:45, en el Camping El Gringo."
-        ],
-        "generated": "2026-12-17T22:01:23.247798+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "valentin callegari bicampeon iae basquet marplatense",
       "title": "Valentín Callegari es bicampeón con IAE en el básquet marplatense",
-      "score": 0.175,
+      "score": 0.092,
       "sources_count": 1,
       "first_seen": "2026-12-17T19:26:28+00:00",
       "image": "https://cdnartic.ar/FTZZaKRpFCIzoU6aUjHpuDwVYd8=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/con_el_trofeo_valentin_callegari_posa_junto_al_resto_del_plantel_de_iae_bicampeon.webp",
@@ -247,16 +296,16 @@
           "Deportes locales Añadir como fuente en Valentín Callegari es bicampeón con IAE en el básquet marplatense El necochense repitió el título del Torneo Oficial de la AMB tras lo que fue el triunfo de IAE sobre Unión en la final 17 de diciembre de 2026 | 16:26 Con el trofeo. Valentín Callegari posa junto al resto del plantel de IAE bicampeón. Gentileza: Planeta Naranja Ads Valentín Callegari volvió a celebrar un título con la camiseta de IAE de Mar del Plata .",
           "El conjunto del que forma parte el basquetbolista necochense se consagró campeón del Torneo Oficial de Primera División de la Asociación Marplatense de Básquetbol (AMB), luego de superar a Unión por 68-66 como visitante, en el tercer y decisivo encuentro de la serie final. De esta manera, el Einstein repitió la conquista de 2025 y se quedó nuevamente con el máximo certamen de la temporada. Ads La definición tuvo tres capítulos y exigió una reacción del flamante bicampeón."
         ],
-        "generated": "2026-12-17T22:01:29.065364+00:00"
+        "generated": "2026-12-17T22:31:28.994395+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.092
     },
     {
       "key": "diputados rechazo crear comision investigadora denuncias pami",
       "title": "Diputados rechazó crear una comisión investigadora por las denuncias en el PAMI",
-      "score": 0.164,
+      "score": 0.086,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:38:24+00:00",
       "image": null,
@@ -276,16 +325,16 @@
           "El proyecto presentado por el diputado Esteban Paulón no alcanzó la mayoría especial de tres cuartas partes y quedó rechazado, pese a las denuncias de presunta corrupción en la obra social de los jubilados. La Cámara de Diputados votó el martes 16 de diciembre el pedido de apartamiento del reglamento que buscaba constituir una comisión investigadora para analizar las denuncias de irregularidades en el PAMI.",
           "La iniciativa obtuvo 127 votos a favor y 119 en contra, pero, al tratarse de una moción que requiere el apoyo de tres cuartas partes de los legisladores, el resultado no fue suficiente y la propuesta fue descartada. Acusaciones contra el gobierno Durante su intervención, el diputado Paulón señaló que el gobierno de Javier Milei estaría utilizando los recursos del PAMI para financiar a La Libertad Avanza y para realizar negocios políticos."
         ],
-        "generated": "2026-12-17T22:03:03.263081+00:00"
+        "generated": "2026-12-17T22:32:55.633340+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "diputado leiva rompio bandera britanica debate ley malvinas criminal thatcher",
       "title": "El diputado Leiva rompió una bandera británica durante el debate de la Ley Malvinas: “Es para la criminal Thatcher”",
-      "score": 0.161,
+      "score": 0.085,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:26:07+00:00",
       "image": null,
@@ -305,16 +354,16 @@
           "El legislador de Unión por la Patria, Aldo Leiva, rasgó una bandera del Reino Unido durante el debate de la Ley de Defensa de la Soberanía Nacional y la dedicó a la ex primera ministra inglesa. En el transcurso de la discusión sobre el proyecto conocido como “ley Malvinas”, el diputado nacional por Chaco, Aldo Leiva, tomó una bandera del Reino Unido, la partió en dos y arrojó los restos al suelo del hemiciclo. El gesto fue acompañado de un discurso en el que calificó a Margaret Thatcher de “criminal de guerra” y lo vinculó al recuerdo de los 649 soldados argentinos fallecidos en el conflicto de 1982.",
           "Leiva explicó que su acción respondía a la “defensa de nuestra soberanía” y al homenaje a los “pibes de Malvinas”. Recordó que estuvo en las islas durante 48 días, desde el 26 de abril de 1982, y describió su experiencia como “nuestro bautismo de fuego”, al mencionar enfrentamientos con helicópteros y bombardeos."
         ],
-        "generated": "2026-12-17T22:03:04.235351+00:00"
+        "generated": "2026-12-17T22:32:56.595142+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "micro trasladaba argentinos brasil choco frente camion hay dos muertos",
       "title": "Micro que trasladaba argentinos hacia Brasil chocó de frente contra un camión: hay dos muertos",
-      "score": 0.16,
+      "score": 0.085,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:23:11+00:00",
       "image": null,
@@ -334,16 +383,16 @@
           "Un accidente ocurrido a las 2 h 15 de la madrugada en el kilómetro 284 de la BR‑386, cerca de San José do Herval, cobró la vida de los conductores de ambos vehículos y dejó a siete personas lesionadas. Detalles del siniestro Un micro de la empresa Río Uruguay, que transportaba a 53 turistas argentinos con destino a Camboriú, partió de Misiones el miércoles por la tarde. En la madrugada del jueves, un camión con matrícula de Taquara (RS) y cargado de piezas de metal invadió el carril opuesto, colisionando frontalmente con el colectivo argentino.",
           "Víctimas y heridos Los conductores de los dos vehículos fallecieron: el del camión murió en el lugar, mientras que el chofer del micro fue trasladado al hospital de Soledade con heridas graves y falleció poco después. El acompañante del camión, un hombre de 45 años originario de Capão da Canoa (RS), resultó gravemente herido y también fue ingresado en el mismo hospital."
         ],
-        "generated": "2026-12-17T22:03:05.192207+00:00"
+        "generated": "2026-12-17T22:32:57.567025+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "argentina asegura lugar mundial 2030 definen cupos repechaje cada confederacion",
       "title": "Argentina asegura su lugar en el Mundial 2030; se definen cupos y repechaje de cada confederación",
-      "score": 0.129,
+      "score": 0.068,
       "sources_count": 1,
       "first_seen": "2026-12-17T11:44:27+00:00",
       "image": null,
@@ -363,16 +412,16 @@
           "La FIFA confirmó que Argentina, Uruguay y Paraguay participarán automáticamente en la Copa del Mundo 2030 como países anfitriones. Además, se publicaron los números de plazas asignadas a cada confederación y el formato del repechaje internacional que se jugará en marzo de 2030. Clasificación automática de los anfitriones En una reunión celebrada en Doha, Qatar, el Consejo de la FIFA ratificó la participación directa de los tres países sudamericanos que serán sede del torneo: Argentina, Uruguay y Paraguay.",
           "Al ser organizadores, sus selecciones no tendrán que disputar las eliminatorias continentales. Distribución de cupos por confederación – CONMEBOL: tres plazas para los organizadores, tres cupos directos para las selecciones que no son anfitrionas y dos puestos que se decidirán en el repechaje intercontinental. En total, Sudamérica podría contar con hasta ocho equipos si ambos representantes del repechaje logran clasificar."
         ],
-        "generated": "2026-12-17T22:03:13.391716+00:00"
+        "generated": "2026-12-17T22:33:06.348153+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "cristiano ronaldo anota doble acerca 000 goles oficiales nassr",
       "title": "Cristiano Ronaldo anota doble y se acerca a los 1.000 goles oficiales con Al Nassr",
-      "score": 0.128,
+      "score": 0.067,
       "sources_count": 1,
       "first_seen": "2026-12-17T11:39:20+00:00",
       "image": null,
@@ -392,45 +441,16 @@
           "El delantero portugués marcó dos tantos en la victoria 4‑2 de Al Nassr ante Al Feiha, alcanzó 991 goles oficiales y quedó a solo nueve del histórico récord de mil. En el encuentro disputado como visitante, Ronaldo abrió el marcador tras recibir un centro de Nawaf Boushal. El portugués superó al guardameta panameño Orlando Mosquera con un potente cabezazo, poniendo a su equipo en ventaja. Más adelante, aprovechó un rebote dentro del área y definió de forma segura, completando su doblete y sellando el 4‑2 definitivo.",
           "Con 991 goles oficiales, Ronaldo se mantiene a nueve tantos de convertirse en el primer futbolista en la historia en superar la barrera de los mil tantos en partidos oficiales. A sus 42 años, el delantero sigue en buena forma, habiendo anotado en sus tres partidos previos con Al Nassr. El triunfo mantiene a Al Nassr en la cima de la liga saudí, con 40 puntos acumulados."
         ],
-        "generated": "2026-12-17T22:03:14.350726+00:00"
+        "generated": "2026-12-17T22:33:07.213074+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
-    },
-    {
-      "key": "riesgo pais argentino cae 877 puntos respaldo fmi renovacion swap ee uu",
-      "title": "Riesgo país argentino cae a 877 puntos tras respaldo del FMI y renovación del swap con EE.UU.",
-      "score": 0.127,
-      "sources_count": 1,
-      "first_seen": "2026-12-17T11:37:03+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Riesgo país argentino cae a 877 puntos tras respaldo del FMI y renovación del swap con EE.UU.",
-          "url": "https://necocheanews.com.ar/riesgo-pais-argentino-cae-a-877-puntos-tras-respaldo-del-fmi-y-renovacion-del-swap-con-ee-uu/",
-          "published_at": "2026-12-17T11:37:03+00:00",
-          "first_seen": "2026-12-17T20:31:41.531119+00:00",
-          "category": "ECONOMIA",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El índice de riesgo país de JP Morgan cerró en 877 puntos, su nivel más bajo desde mediados de noviembre, después de que el Fondo Monetario Internacional aprobara un desembolso y el Tesoro estadounidense renovara el swap cambiario. El riesgo país retrocedió 71 unidades, equivalente a una caída del 7,4 % en el balance diario, situándose en 877 puntos básicos. Este descenso se produjo tras la autorización del directorio del FMI de un desembolso cercano a los 900 millones de dólares, destinado a reforzar las reservas internacionales del Banco Central dentro del programa vigente.",
-          "Paralelamente, el ministro de Economía, Luis Caputo, y el secretario del Tesoro de EE. UU., Scott Bessent, renovaron el swap con el Tesoro norteamericano durante la cumbre del G20, lo que también contribuyó a la mejora del indicador."
-        ],
-        "generated": "2026-12-17T22:03:15.314135+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "malcom christensen conto experiencia cruce saucony 2026",
       "title": "Malcom Christensen contó su experiencia en El Cruce Saucony 2026",
-      "score": 0.093,
+      "score": 0.049,
       "sources_count": 1,
       "first_seen": "2026-12-17T19:02:09+00:00",
       "image": "https://cdnartic.ar/1le4-N4eLqFhTcLaURLTrw3b0wY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/malcom_christensen_destacado_entre_la_gran_cantidad_de_deportistas_en_el_cruce.webp",
@@ -450,45 +470,16 @@
           "Deportes locales Añadir como fuente en Malcom Christensen contó su experiencia en El Cruce Saucony 2026 El necochense fue segundo en su categoría en Bariloche y relató en Ecos Radio los desafíos de la exigente prueba 17 de diciembre de 2026 | 16:02 Malcom Christensen, destacado entre la gran cantidad de deportistas en El Cruce Ads Malcom Christensen vivió una experiencia deportiva de alto nivel en una nueva edición de El Cruce Saucony 2026 , una de las competencias de trail running más exigentes de Sudamérica , que se desarrolló en San Carlos de Bariloche . El necochense completó las tres etapas con un tiempo acumulado de 10 horas, 32 minutos y 31 segundos, resultado que le permitió alcanzar el segundo puesto en la categoría Caballeros de 0 a 29 años.",
           "Tras su actuación, compartió sus sensaciones en una entrevista con el programa “Lo Dije o Lo Pensé?” de Ecos Radio . Ads “Una locura El Cruce."
         ],
-        "generated": "2026-12-17T22:01:29.930503+00:00"
-      },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.091
-    },
-    {
-      "key": "thriller netflix furor mario casas nicolas francella protagonizan historia suspenso imperdible",
-      "title": "El thriller de Netflix que es furor: Mario Casas y Nicolás Francella protagonizan una historia de suspenso imperdible",
-      "score": 0.05,
-      "sources_count": 1,
-      "first_seen": "2026-12-17T18:39:14+00:00",
-      "image": "https://cdnartic.ar/PIMqnCJQv9Bu5GhCSIdf0r0OpRo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/mario_casas.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "El thriller de Netflix que es furor: Mario Casas y Nicolás Francella protagonizan una historia de suspenso imperdible",
-          "url": "https://elecos.com.ar/el-thriller-de-netflix-que-es-furor-mario-casas-y-nicolas-francella-protagonizan-una-historia-de-suspenso-imperdible",
-          "published_at": "2026-12-17T18:39:14+00:00",
-          "first_seen": "2026-12-17T19:00:00.322461+00:00",
-          "category": "ecos-radio",
-          "image": "https://cdnartic.ar/PIMqnCJQv9Bu5GhCSIdf0r0OpRo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/mario_casas.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Ecos Radio Añadir como fuente en El thriller de Netflix que es furor: Mario Casas y Nicolás Francella protagonizan una historia de suspenso imperdible La película En nombre de otro se convirtió en una de las producciones más vistas en la plataforma, destacándose por su trama de suspenso y giros inesperados 17 de diciembre de 2026 | 15:39 El thriller español con Mario Casas y Nico Francella que lidera el ranking de Netflix Ads El catálogo de Netflix se encuentra en constante renovación y, en diciembre, una producción española comenzó a captar la atención de los suscriptores. Se trata de En nombre de otro, un thriller psicológico dirigido por Oriol Paulo que escala posiciones en el ranking global.",
-          "Ads La historia se centra en un misterioso hombre que se presenta en una comisaría durante la mañana de Nochebuena ."
-        ],
-        "generated": "2026-12-17T22:01:30.451982+00:00"
+        "generated": "2026-12-17T22:31:29.511596+00:00"
       },
       "apariciones": 7,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.05
     },
     {
       "key": "concejales derogaron calle sea peatonal aprobaron fiscal impositiva",
       "title": "Concejales derogaron que la calle 4 sea peatonal y aprobaron la Fiscal Impositiva",
-      "score": 0.024,
+      "score": 0.013,
       "sources_count": 1,
       "first_seen": "2026-12-17T18:08:27+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-15.04.37.webp",
@@ -508,16 +499,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Conecjo Delibernate | Sesión Concejales derogaron que la calle 4 sea peatonal y aprobaron la Fiscal Impositiva Varios de los temas fueron a tratamiento. Hubo homenajes a Raúl Alfonsín y a Alejandro Barberon Por Redacción TSN 17/12/2026 · 03:08 PM Agregar TSN Necochea en En una extensa sesión del Concejo Deliberante los ediles tomaron varias decisiones de interés directo para la comunidad.",
           "El tema más importante fue la aprobación de la ordenanza fiscal impositiva, que regula los valores de los tasas, tributos y derechos municipales. La misma incluye la continúe la fórmula polinómica para actualizar el valor de las tasas e implementa la afectación de un 70% para la tasa de hectárea."
         ],
-        "generated": "2026-12-17T22:01:57.540677+00:00"
+        "generated": "2026-12-17T22:31:55.848624+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "hombre 51 anos aprehendido quequen resistencia autoridad",
       "title": "Aprehendieron a un hombre de 51 años por resistencia a la autoridad en Quequén",
-      "score": 0.013,
+      "score": 0.007,
       "sources_count": 1,
       "first_seen": "2026-12-17T17:48:47+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-14.20.16.webp",
@@ -537,16 +528,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Comando de Patrullas | Comando de Patrullas Aprehendieron a un hombre de 51 años por resistencia a la autoridad en Quequén El individuo se encontraba en estado de exaltación e intentó confrontar con los efectivos del Comando de Patrullas que acudieron tras un llamado al 911. Fue trasladado a la Comisaría Segunda y la Fiscalía avaló su detención.",
           "Por Redacción TSN 17/12/2026 · 02:48 PM Agregar TSN Necochea en Un hombre de 51 años fue aprehendido por personal del Comando de Patrullas en un sector de Quequén , luego de protagonizar un incidente e intentar confrontar con los efectivos policiales que intervinieron ante un alerta. Según el parte oficial, el procedimiento se inició a partir de un llamado al servicio de emergencias 911 ."
         ],
-        "generated": "2026-12-17T22:01:58.257178+00:00"
+        "generated": "2026-12-17T22:31:56.583988+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
+      "penalizacion": 0.008
     },
     {
       "key": "necochea conmemoro 205 anos policia bonaerense reconocimientos efectivos",
       "title": "Necochea conmemoró los 205 años de la Policía Bonaerense con reconocimientos a efectivos",
-      "score": 0.001,
+      "score": 0.0,
       "sources_count": 1,
       "first_seen": "2026-12-17T15:37:05+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/17-12-FOTO-acto-Policia-1.jpeg",
@@ -566,16 +557,16 @@
           "La Municipalidad de Necochea fue sede del acto institucional por el 205° aniversario de la creación de la Policía de la Provincia de Buenos Aires. La ceremonia se desarrolló en el Salón de Actos “Domingo J. Taraborelli” y reunió a representantes del municipio, autoridades policiales, integrantes de la Justicia y miembros de distintas fuerzas de seguridad.",
           "Durante la jornada se realizó el tradicional izamiento de las banderas y se entonaron las estrofas del Himno Nacional. También hubo un minuto de silencio en memoria de los efectivos que perdieron la vida en cumplimiento del deber. Reconocimientos a integrantes de la fuerza Uno de los momentos centrales del acto fue la entrega de premios estímulo, distinciones al mérito y reconocimientos a policías pertenecientes a distintas dependencias de Necochea y de localidades del distrito."
         ],
-        "generated": "2026-12-17T22:02:57.411654+00:00"
+        "generated": "2026-12-17T22:32:49.983384+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.001
     },
     {
       "key": "dulce mar prepara fiestas temporada servicios elaboracion propia",
       "title": "Dulce Mar se prepara para las fiestas y la temporada con más servicios y elaboración propia",
-      "score": 0.001,
+      "score": 0.0,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:56:20+00:00",
       "image": null,
@@ -595,16 +586,16 @@
           "Con mayor movimiento por la llegada de turistas y las celebraciones de fin de año, el comercio amplió su propuesta con carnicería, verdulería, fiambrería y productos elaborados. Ricardo, responsable de Dulce Mar, destacó las expectativas para el verano y la apuesta por ofrecer “todo en un mismo lugar”. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ , Ricardo, responsable de Dulce Mar , contó cómo atraviesa el comercio las semanas previas a las fiestas y el comienzo de una nueva temporada de verano, con un incremento en la circulación de vecinos y turistas en la Villa Balnearia.",
           "“Nos preparamos bien, estamos haciendo encargues y pedidos. Siempre para esta época empieza el movimiento y estamos contentos”, señaló, al referirse a las expectativas que genera diciembre para el sector comercial."
         ],
-        "generated": "2026-12-17T22:02:59.768646+00:00"
+        "generated": "2026-12-17T22:32:52.312988+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.001
     },
     {
       "key": "uzcudun presenta nueva toyota hilux llega novena generacion tecnologia seguridad nuevas motorizaciones",
       "title": "Uzcudun presenta la nueva Toyota Hilux: llega la novena generación con tecnología, seguridad y nuevas motorizaciones",
-      "score": 0.001,
+      "score": 0.0,
       "sources_count": 1,
       "first_seen": "2026-12-17T14:54:39+00:00",
       "image": null,
@@ -624,10 +615,10 @@
           "La concesionaria realizará desde las 19 una presentación especial de la nueva generación de la pick-up. Eduardo Uzcudun anticipó cambios en diseño, confort, seguridad y tecnología, confirmó disponibilidad de unidades y adelantó que durante 2027 también llegarán una Hilux 100% eléctrica y una versión híbrida. Desde el móvil y charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Eduardo Uzcudun, integrante de la tercera generación de la familia al frente de Uzcudun Toyota , anticipó los detalles de la presentación de la novena generación de Toyota Hilux , que tendrá su lanzamiento local desde las 19 horas en el Salón Neptuno.",
           "“Es una Hilux que veníamos esperando hace muchísimo tiempo. Ya pasaron más de diez años desde la última generación”, destacó Uzcudun mientras avanzaban los preparativos para el evento."
         ],
-        "generated": "2026-12-17T22:03:02.279727+00:00"
+        "generated": "2026-12-17T22:32:54.674397+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.001
     },
     {
@@ -653,10 +644,10 @@
           "La concejal Silvina Jensen explicó que el Concejo Deliberante recibió a comerciantes y representantes de los taxistas para conocer sus posiciones sobre la conversión de calle 4 en peatonal. Aunque la ordenanza ya había sido aprobada, aseguró que puede suspenderse o derogarse momentáneamente y que existe voluntad de revisar la medida antes de aplicarla durante toda la temporada.",
           "Charlando con Fede Cañadas en “Esta Mañana”, por NEC Radio 98.3 del Multimedio NQ, Silvina Jensen, concejal de Nueva Necochea , brindó detalles de la reunión mantenida en el Concejo Deliberante con comerciantes de calle 4 y representantes de los taxistas, en medio del debate por la implementación de la peatonalización prevista para el sector durante el verano. La edil explicó que ya habían mantenido un primer encuentro con parte de los comerciantes y que posteriormente decidieron ampliar la convocatoria para escuchar a todos los sectores involucrados."
         ],
-        "generated": "2026-12-17T22:03:07.645706+00:00"
+        "generated": "2026-12-17T22:32:59.774074+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.0
     },
     {
@@ -682,10 +673,10 @@
           "Los representantes locales tuvieron una destacada actuación en el Campeonato Nacional de Taekwondo de la CATITF. Bernal se consagró campeón en combate por equipos, mientras que Colombani obtuvo el oro en formas por equipos y la medalla de bronce en combate. Ambos repasaron su experiencia en Zoom El Deportivo.",
           "El taekwondo de Necochea volvió a tener protagonismo a nivel nacional. Juan Bernal y Rodrigo Colombani fueron parte del Campeonato Nacional de Taekwondo organizado por la Confederación Argentina de Taekwondo ITF (CATITF), donde consiguieron importantes resultados y coronaron una temporada de intensa actividad competitiva. En diálogo con Zoom El Deportivo, los deportistas compartieron sus sensaciones tras la competencia y analizaron un 2026 que estuvo marcado por los viajes, los entrenamientos y los desafíos en diferentes disciplinas de las artes marciales."
         ],
-        "generated": "2026-12-17T22:03:09.972749+00:00"
+        "generated": "2026-12-17T22:33:02.220002+00:00"
       },
-      "apariciones": 18,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 19,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.0
     },
     {
@@ -711,10 +702,10 @@
           "Tras consagrarse campeón del Torneo Clausura, los protagonistas del Globo pasaron por Zoom El Deportivo y analizaron una temporada inolvidable. La exigencia de la doble competencia, el crecimiento del básquet necochense, el trabajo con las formativas y la ilusión de dar un nuevo salto competitivo fueron algunos de los temas de una charla que dejó mucho más que festejos. En el básquet, ganar es importante.",
           "Pero sostener una idea, construir un equipo y mantener la ambición después de alcanzar los objetivos también habla de un proceso. Huracán de Necochea cerró una temporada sobresaliente, con los títulos del Apertura y el Clausura bajo el brazo, y dejó en claro que su presente no es producto de una casualidad."
         ],
-        "generated": "2026-12-17T22:03:12.424459+00:00"
+        "generated": "2026-12-17T22:33:04.406620+00:00"
       },
-      "apariciones": 18,
-      "ultima_impresion": "2026-12-17T22:00:00.730178+00:00",
+      "apariciones": 19,
+      "ultima_impresion": "2026-12-17T22:30:01.125895+00:00",
       "penalizacion": 0.0
     }
   ]
