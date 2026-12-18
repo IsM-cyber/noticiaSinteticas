@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-18T21:06:15.084077+00:00",
+  "generated_at": "2026-12-18T21:30:01.052129+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
       "key": "povilaitis participo lanzamiento operativo sol sol necochea",
-      "title": "Povilaitis participó del lanzamiento del Operativo Sol a Sol en Necochea",
-      "score": 2.63,
+      "title": "Povilaitis en el lanzamiento del Operativo Sol a Sol en Necochea",
+      "score": 2.247,
       "sources_count": 2,
       "first_seen": "2026-12-18T20:34:01+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261218-WA0024-scaled.webp",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-16.37.29.webp",
       "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Povilaitis en el lanzamiento del Operativo Sol a Sol en Necochea",
+          "url": "https://tsnnecochea.com.ar/locales/povilaitis-en-el-lanzamiento-del-operativo-sol-a-sol-en-necochea-245390/",
+          "published_at": "2026-12-18T21:24:25+00:00",
+          "first_seen": "2026-12-18T21:30:01.052129+00:00",
+          "category": "Gobernador",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-16.37.29.webp"
+        },
         {
           "portal": "TSN Necochea",
           "title": "Povilaitis participó del lanzamiento del Operativo Sol a Sol en Necochea",
@@ -32,19 +41,48 @@
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Axel Kicillof Povilaitis participó del lanzamiento del Operativo Sol a Sol en Necochea ​El presidente del Consorcio de Gestión de Puerto Quequén coincidió con el gobernador Axel Kicillof en el inicio del despliegue de seguridad para la temporada 2026/2027 y le brindó detalles sobre la actividad portuaria. Por Redacción TSN 18/12/2026 · 05:59 PM Agregar TSN Necochea en El gobernador de la provincia de Buenos Aires, Axel Kicillof , encabezó en Necochea el lanzamiento del Operativo Sol a Sol , el dispositivo de seguridad dispuesto para la temporada de verano 2026/2027 .",
-          "​En el marco de la jornada, el mandatario provincial mantuvo un cordial saludo con el presidente del Consorcio de Gestión de Puerto Quequén, Dr. Ernesto Povilaitis , quien participó del acto."
+          "TSN Necochea | ‹ VOLVER | Locales | Gobernador | Operativo Sol a Sol Povilaitis en el lanzamiento del Operativo Sol a Sol en Necochea Le transmitió al Gobernador algunos detalles sobre la actualidad de Puerto Quequén, el movimiento portuario y la actividad operativa Por Redacción TSN 18/12/2026 · 06:24 PM Agregar TSN Necochea en El gobernador de la provincia de Buenos Aires, Axel Kicillof, encabezó en Necochea el lanzamiento del Operativo Sol a Sol, dispositivo de seguridad implementado para la temporada de verano 2026/2027. En el marco de la jornada, el mandatario provincial mantuvo un cordial saludo con el presidente del Consorcio de Gestión de Puerto Quequén, Dr.",
+          "Ernesto Povilaitis, quien participó del acto."
         ],
-        "generated": "2026-12-18T21:07:31.290351+00:00"
+        "generated": "2026-12-18T21:30:57.159299+00:00"
+      },
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
+    },
+    {
+      "key": "desempleo subio pais supero region",
+      "title": "El desempleo subió al 8,3% en el país y superó el 9% en la región",
+      "score": 1.189,
+      "sources_count": 1,
+      "first_seen": "2026-12-18T21:23:35+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/desempleo-mdp-1024x681-1.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "El desempleo subió al 8,3% en el país y superó el 9% en la región",
+          "url": "https://tsnnecochea.com.ar/locales/el-desempleo-subio-al-83-en-el-pais-y-supero-el-9-en-la-region-245389/",
+          "published_at": "2026-12-18T21:23:35+00:00",
+          "first_seen": "2026-12-18T21:30:01.052129+00:00",
+          "category": "desempleo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/desempleo-mdp-1024x681-1.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | desempleo | Economía y trabajo El desempleo subió al 8,3% en el país y superó el 9% en la región Según el último informe del INDEC correspondiente al tercer trimestre de 2026, la desocupación alcanzó su nivel más alto desde 2021.",
+          "Aunque Necochea no integra los 31 aglomerados medidos por la EPH, la Región Pampeana trepó al 9,2% Por Redacción TSN 18/12/2026 · 06:23 PM La falta de trabajo encabeza las preocupaciones de los argentinos, seguida de los bajos salarios y la corrupción, según una encuesta Agregar TSN Necochea en El Instituto Nacional de Estadística y Censos (INDEC) difundió este viernes los datos del mercado laboral correspondientes al tercer trimestre de 2026 , que arrojaron una tasa de desocupación del 8,3% a nivel nacional ."
+        ],
+        "generated": "2026-12-18T21:31:23.975555+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00"
     },
     {
       "key": "jack doohan continuara carrera super gt japones 2027",
       "title": "Jack Doohan continuará su carrera en el Super GT japonés durante 2027",
-      "score": 1.206,
+      "score": 1.03,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:11:57+00:00",
       "image": "https://cdnartic.ar/TXVc5rtHBDi-MJH6alZ59R1Lvgo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/jack_doohan.jpg",
@@ -64,16 +102,16 @@
           "maxima velocidad Añadir como fuente en Jack Doohan continuará su carrera en el Super GT japonés durante 2027 Tras su paso por la Fórmula 1 y su etapa como piloto reserva, el australiano se integrará al equipo TR Team SARD para competir en la categoría principal de Japón. 18 de diciembre de 2026 | 17:11 Ads El piloto australiano Jack Doohan encontró un nuevo rumbo en su carrera profesional tras confirmar su incorporación al Super GT japonés para la temporada 2027 . El anuncio fue realizado este viernes por Toyota, empresa que integrará al joven de 23 años en la división GT500, la categoría de mayor prestigio dentro del campeonato.",
           "Ads Doohan formará parte del TR Team SARD , donde compartirá la conducción del Toyota GR Supra número 39 junto a Yuhi Sekiguchi, quien obtuvo el título de campeón en 2021. Esta oportunidad le permitirá al deportista volver a competir con continuidad, alejándose de los Grandes Premios tras un periodo de transición."
         ],
-        "generated": "2026-12-18T21:07:59.000001+00:00"
+        "generated": "2026-12-18T21:31:25.345552+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "dolar hoy argentina cotizacion blue oficial 18 diciembre",
       "title": "Dólar hoy en Argentina: cotización del blue y el oficial este 18 de diciembre",
-      "score": 1.204,
+      "score": 1.029,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:10:57+00:00",
       "image": "https://cdnartic.ar/0MLRUbFHjlj80RnZX89jOBrxTMw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/dolar_hoy_argentina.jpg",
@@ -93,16 +131,16 @@
           "Nacionales Añadir como fuente en Dólar hoy en Argentina: cotización del blue y el oficial este 18 de diciembre En una jornada financiera marcada por la estabilidad, el dólar oficial cotiza a 1.650 pesos mientras que la divisa informal opera a 1.690 pesos en el mercado local. 18 de diciembre de 2026 | 17:10 Ads Este viernes 18 de diciembre de 2026, el dólar oficial sube a 1.650 pesos en las pizarras del Banco Nación, mientras que el dólar blue baja a 1.690 pesos en el mercado informal.",
           "La jornada se desarrolla con atención a las principales variables económicas y el comportamiento de los bonos argentinos. Ads Situación de las reservas y riesgo país El Banco Central reportó que cuenta con 51.822 millones de dólares de reserva , tras haber comprado 36 millones durante la jornada."
         ],
-        "generated": "2026-12-18T21:08:00.261421+00:00"
+        "generated": "2026-12-18T21:31:26.608560+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "indemnizan casi 100 millones pesos joven trabajo panaderia 13 anos",
       "title": "Indemnizan con casi 100 millones de pesos a una joven que trabajó en una panadería desde los 13 años",
-      "score": 1.203,
+      "score": 1.028,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:10:12+00:00",
       "image": "https://cdnartic.ar/kgg634XPM7TLZuRm93-OVk7atE0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/panaderia.png",
@@ -122,16 +160,16 @@
           "Nacionales Añadir como fuente en Indemnizan con casi 100 millones de pesos a una joven que trabajó en una panadería desde los 13 años El Tribunal del Trabajo N° 5 de La Matanza condenó a los responsables de un comercio por trabajo infantil y falta de registro laboral tras una demanda iniciada por una empleada que comenzó sus tareas siendo menor de edad. 18 de diciembre de 2026 | 17:10 Ads Una joven que comenzó a trabajar en una panadería de Gregorio de Laferrere a los 13 años de edad deberá ser indemnizada con $98.092.976,14 tras un fallo del Tribunal del Trabajo N° 5 de La Matanza.",
           "La trabajadora, que se desempeñó durante más de cinco años sin estar registrada, inició la demanda luego de que sus empleadoras ignoraran sus reclamos para regularizar su situación laboral. Ads Según consta en el expediente, la joven ingresó al establecimiento el 25 de junio de 2017 ."
         ],
-        "generated": "2026-12-18T21:08:01.568780+00:00"
+        "generated": "2026-12-18T21:31:27.891708+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "murio nestor lopez referente periodismo deportivo docencia",
       "title": "Murió Néstor López, referente del periodismo deportivo y la docencia",
-      "score": 1.201,
+      "score": 1.026,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:09:05+00:00",
       "image": "https://cdnartic.ar/4KyuPmILphxklLrDNB_tqDyRDAw=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/nestor_lopez_periodista.jpg",
@@ -151,16 +189,16 @@
           "Nacionales Añadir como fuente en Murió Néstor López, referente del periodismo deportivo y la docencia El reconocido periodista, escritor y profesor de Deportea falleció tras una extensa trayectoria en medios nacionales como Olé, El Gráfico y Clarín. 18 de diciembre de 2026 | 17:09 Ads El periodismo deportivo argentino atraviesa un momento de tristeza por la muerte de Néstor López , un profesional que construyó una extensa carrera en las principales redacciones del país y dejó una huella en la formación de nuevos comunicadores. Ads López, vecino de Haedo, combinó durante años su actividad en los medios gráficos con la docencia en Deportea , donde dedicó más de dos décadas a la enseñanza.",
           "En 2021, el periodista acumulaba 20 años de experiencia como profesor y tenía a su cargo cuatro cátedras. Sus primeros pasos profesionales estuvieron relacionados con la radio, aunque posteriormente consolidó su carrera en la prensa escrita."
         ],
-        "generated": "2026-12-18T21:08:02.892227+00:00"
+        "generated": "2026-12-18T21:31:29.183796+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "hallaron vida pareja turistas extraviada chalten tres dias busqueda",
       "title": "Hallaron con vida a la pareja de turistas extraviada en El Chaltén tras tres días de búsqueda",
-      "score": 1.196,
+      "score": 1.022,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:05:57+00:00",
       "image": "https://cdnartic.ar/BrTJnnIe0SRBHzRQfBNNnEQBHuY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/el_chalten.webp",
@@ -180,16 +218,16 @@
           "Nacionales Añadir como fuente en Hallaron con vida a la pareja de turistas extraviada en El Chaltén tras tres días de búsqueda Tras un intenso despliegue en la zona de montaña, personal especializado logró localizar a dos excursionistas que habían desaparecido mientras realizaban un circuito de trekking. 18 de diciembre de 2026 | 17:05 El Chaltén Ads Luego de un intenso operativo de búsqueda que mantuvo en vilo a las autoridades, fue hallada con vida la pareja de turistas que permanecía desaparecida desde hace tres días en la zona de El Chaltén .",
           "El rescate fue posible gracias al trabajo conjunto del personal del Parque Nacional Los Glaciares, la Comisión de Auxilio de El Chaltén y la Gendarmería Nacional, quienes lograron dar con el paradero de los excursionistas este viernes 18 de diciembre de 2026. Ads El intendente del Parque Nacional Los Glaciares, Horacio Pelozo , confirmó la noticia tras establecer contacto con los jóvenes."
         ],
-        "generated": "2026-12-18T21:08:04.189832+00:00"
+        "generated": "2026-12-18T21:31:30.441493+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "complejo recreativo aguas pinar inaugura temporada 26 27 san cayetano",
       "title": "El Complejo Recreativo Aguas del Pinar inaugura la temporada 26/27 en San Cayetano",
-      "score": 1.185,
+      "score": 1.012,
       "sources_count": 1,
       "first_seen": "2026-12-18T19:59:18+00:00",
       "image": "https://cdnartic.ar/awgj5hjEZzosn4OXUwH7XZnU9Mc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/01/aguas_del_pinar.jpeg",
@@ -209,16 +247,16 @@
           "La región y provincia Añadir como fuente en El Complejo Recreativo Aguas del Pinar inaugura la temporada 26/27 en San Cayetano El predio ubicado frente al Atlántico abre sus puertas este domingo 20 de diciembre a partir de las 10:00 horas, dando inicio oficial a las actividades estivales con una propuesta renovada para toda la comunidad y los visitantes. 18 de diciembre de 2026 | 16:59 Temporada.",
           "Este domingo se dará inicio a la temporada 26/27 Ads El Complejo Recreativo Aguas del Pinar se prepara para recibir a los turistas este domingo 20 de diciembre, marcando el comienzo formal de la temporada 26/27 . Aunque las condiciones climáticas obligaron a suspender la tradicional ceremonia de inauguración, las autoridades locales confirmaron que el espacio se encuentra en óptimas condiciones para ofrecer un verano inolvidable en este punto privilegiado de la costa de San Cayetano."
         ],
-        "generated": "2026-12-18T21:08:05.430097+00:00"
+        "generated": "2026-12-18T21:31:31.670025+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "ucr necochea repudio proyecto suprimir departamento judicial pidio inmediato retiro",
       "title": "La UCR de Necochea repudió el proyecto para suprimir el Departamento Judicial y pidió su “inmediato retiro”",
-      "score": 1.073,
+      "score": 0.917,
       "sources_count": 1,
       "first_seen": "2026-12-18T19:45:24+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/06/20240429211235_20220201095348-fuero-penal.jpg",
@@ -238,16 +276,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | departamento judicial | Comunicado La UCR de Necochea repudió el proyecto para suprimir el Departamento Judicial y pidió su “inmediato retiro” A través de un duro comunicado, el Comité local rechazó la iniciativa D-4446/26-27 impulsada por los diputados Diego Garciarena y Alejandro Rabinovich —marcando incluso una clara diferencia hacia adentro de su propio partido— y convocó a todas las fuerzas políticas e instituciones a defender la jurisdicción.",
           "Por Redacción TSN 18/12/2026 · 04:45 PM La justicia denegó la excarcelación de Aprea Agregar TSN Necochea en El Comité de la Unión Cívica Radical (UCR) de Necochea expresó su “más enérgico repudio” al proyecto de ley D-4446/26-27 , presentado por los diputados provinciales Diego Garciarena y Alejandro Rabinovich , que propone suprimir el Departamento Judicial de Necochea para incorporarlo al de Mar del Plata ."
         ],
-        "generated": "2026-12-18T21:08:06.564643+00:00"
+        "generated": "2026-12-18T21:31:32.800490+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "transferencia autos debuta tramite 100 digital enero",
       "title": "Transferencia de autos: debuta el trámite 100% digital en enero",
-      "score": 1.066,
+      "score": 0.911,
       "sources_count": 1,
       "first_seen": "2026-12-18T19:41:07+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/la-transferencia-de-dominio-es-el-primer-paso-tras-la-venta-2OOARONIKFB2BGEPCTVHGTVD6M.webp",
@@ -267,16 +305,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | autos usados | Menos burocracia Transferencia de autos: debuta el trámite 100% digital en enero El Gobierno nacional pondrá en marcha RUNA Ciudadano, una plataforma que permitirá completar la compraventa de vehículos sin ir al Registro del Automotor y con un costo 20% menor. Por Redacción TSN 18/12/2026 · 04:41 PM Agregar TSN Necochea en A partir del 1° de enero de 2027 , comprar o vender un vehículo usado en Argentina podrá realizarse de manera completamente remota .",
           "El Ministerio de Justicia anunció la puesta en marcha de RUNA Ciudadano (Registro Único Nacional del Automotor), una nueva herramienta digital que elimina la obligación de acudir personalmente a un Registro del Automotor . ​Durante su etapa inicial, el sistema online coexistirá con la modalidad presencial tradicional , permitiendo que los usuarios elijan el canal que prefieran para completar sus trámites en todo el país."
         ],
-        "generated": "2026-12-18T21:08:07.292024+00:00"
+        "generated": "2026-12-18T21:31:33.532506+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "reelecciones internas 2027 definiciones politicas dejo llegada kicillof necochea",
       "title": "Reelecciones, internas y 2027: las definiciones políticas que dejó la llegada de Kicillof a Necochea",
-      "score": 0.981,
+      "score": 0.838,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:52:26+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-5.51.14-PM-1.jpeg",
@@ -296,16 +334,16 @@
           "La visita de Axel Kicillof a Necochea no solamente dejó anuncios de gestión. Mientras se esperaba el comienzo del Operativo de Sol a Sol, diferentes dirigentes dialogaron con NEC Radio 98.3 del Multimedio NQ y dejaron definiciones sobre el escenario político que comenzará a tomar fuerza durante 2027. En diálogo con el periodista Miguel Abálsamo, referentes del peronismo local, funcionarios provinciales y dirigentes de la región hablaron sobre la figura de Kicillof, las internas partidarias, una eventual candidatura presidencial y el debate por las reelecciones.",
           "Camilo Vidal: “Hay que dejar de hablar de candidaturas individuales” Camilo Vidal destacó la realización del lanzamiento provincial en Necochea y valoró las reiteradas visitas del Gobernador al distrito. Al hablar del futuro del peronismo, pidió que la discusión no quede limitada a los nombres propios. “Hay que dejar de hablar de candidaturas individuales y hablar de los problemas."
         ],
-        "generated": "2026-12-18T21:08:09.798796+00:00"
+        "generated": "2026-12-18T21:31:35.703341+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "rojas no puede tomarse dias vacaciones sea lujo pocas familias",
       "title": "Rojas: “No puede ser que tomarse unos días de vacaciones sea un lujo para pocas familias”",
-      "score": 0.965,
+      "score": 0.825,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:40:38+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/18-12-FOTO-Operativo-Sol-a-Sol9.jpeg",
@@ -325,45 +363,16 @@
           "El intendente Arturo Rojas aprovechó la presencia del gobernador Axel Kicillof en Necochea para poner el foco en las expectativas y dificultades con las que los destinos turísticos afrontarán la próxima temporada de verano. Rojas destacó la importancia de que Necochea haya sido elegida como sede del lanzamiento provincial del Operativo de Sol a Sol y remarcó el impacto que genera una actividad de estas características para la promoción del destino. El jefe comunal sostuvo que recibir al Gobernador, ministros e intendentes de diferentes puntos de la provincia permite mostrar “todas las bondades naturales” y la potencialidad turística del distrito.",
           "Pero también advirtió que el verano llega en un contexto económico difícil. “Vamos a transitar una temporada complicada y compleja en la situación económica de la gente, de los trabajadores”, afirmó."
         ],
-        "generated": "2026-12-18T21:08:12.042687+00:00"
+        "generated": "2026-12-18T21:31:37.910987+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
-    },
-    {
-      "key": "operativo sol sol dispondra 30 000 policias 200 patrulleros 35 ambulancias helicoptero sanitario",
-      "title": "El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
-      "score": 0.964,
-      "sources_count": 1,
-      "first_seen": "2026-12-18T18:28:33+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/DSC8399.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
-          "url": "https://tsnnecochea.com.ar/locales/el-operativo-sol-a-sol-dispondra-de-30-000-policias-mas-de-200-patrulleros-35-ambulancias-y-un-helicoptero-sanitario-245368/",
-          "published_at": "2026-12-18T18:28:33+00:00",
-          "first_seen": "2026-12-18T18:30:00.391072+00:00",
-          "category": "Arturo Rojas",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/DSC8399.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Arturo Rojas | Seguridad El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario. Kicillof adelantó que alcanzará a 78 localidades de la Provincia. Discurso del Gobernador y de Rojas Por Redacción TSN 18/12/2026 · 03:28 PM Agregar TSN Necochea en El gobernador Axel Kicillof encabezó este viernes la presentación del Operativo de Sol a Sol 2026/27, que desplegará dispositivos de seguridad, salud y transporte en los distintos destinos turísticos y puntos estratégicos de la provincia de Buenos Aires.",
-          "Fue en el municipio de Necochea, junto a los ministros de Seguridad, Javier Alonso; de Salud, Nicolás Kreplak; de Transporte, Martín Marinucci; y el intendente local, Arturo Rojas. Además, anunció que durante los primeros meses del año próximo se iniciarán las obras del primer tramo para convertir en autovía a la Ruta Provincial N°88."
-        ],
-        "generated": "2026-12-18T21:08:12.789528+00:00"
-      },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 1.0
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
       "key": "kicillof anuncio necochea 2027 comenzara primer tramo convertir ruta 88 autopista",
       "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
-      "score": 0.959,
+      "score": 0.82,
       "sources_count": 1,
       "first_seen": "2026-12-18T20:36:03+00:00",
       "image": null,
@@ -383,45 +392,45 @@
           "Uno de los anuncios más importantes que dejó la visita de Axel Kicillof a Necochea estuvo vinculado directamente con uno de los reclamos históricos de toda la región: la transformación de la Ruta Provincial 88. Durante su discurso en el lanzamiento del Operativo de Sol a Sol, el Gobernador confirmó que durante el primer trimestre de 2027 comenzarán los trabajos correspondientes al primer tramo de la obra para convertir la ruta en autopista.",
           "“En el primer trimestre del año que viene vamos a estar iniciando el primer tramo de convertir en autopista la Ruta 88 provincial, tan esperada”, anunció Kicillof ante funcionarios, intendentes, representantes de las fuerzas de seguridad y vecinos. El mandatario provincial calificó el proyecto como “una inversión histórica” y vinculó directamente la construcción de la doble vía con la necesidad de reducir la gravedad de los siniestros viales."
         ],
-        "generated": "2026-12-18T21:08:15.055486+00:00"
+        "generated": "2026-12-18T21:31:40.816918+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.883
     },
     {
-      "key": "municipio avanza puesta punto costa 19 bajadas publicas accesos inclusivos",
-      "title": "El municipio avanza con la puesta a punto de la costa, las 19 bajadas públicas y los accesos inclusivos",
-      "score": 0.574,
+      "key": "operativo sol sol dispondra 30 000 policias 200 patrulleros 35 ambulancias helicoptero sanitario",
+      "title": "El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
+      "score": 0.137,
       "sources_count": 1,
-      "first_seen": "2026-12-18T17:55:31+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/18-12-FOTO-trabajos-en-la-costa6.webp",
+      "first_seen": "2026-12-18T18:28:33+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/DSC8399.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "El municipio avanza con la puesta a punto de la costa, las 19 bajadas públicas y los accesos inclusivos",
-          "url": "https://tsnnecochea.com.ar/generales/el-municipio-avanza-con-la-puesta-a-punto-de-la-costa-las-19-bajadas-publicas-y-los-accesos-inclusivos-2-245361/",
-          "published_at": "2026-12-18T17:55:31+00:00",
-          "first_seen": "2026-12-18T18:00:00.641637+00:00",
-          "category": "bajadas",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/18-12-FOTO-trabajos-en-la-costa6.webp"
+          "title": "El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
+          "url": "https://tsnnecochea.com.ar/locales/el-operativo-sol-a-sol-dispondra-de-30-000-policias-mas-de-200-patrulleros-35-ambulancias-y-un-helicoptero-sanitario-245368/",
+          "published_at": "2026-12-18T18:28:33+00:00",
+          "first_seen": "2026-12-18T18:30:00.391072+00:00",
+          "category": "Arturo Rojas",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/DSC8399.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | bajadas | De cara a la temporada 2027 El municipio avanza con la puesta a punto de la costa, las 19 bajadas públicas y los accesos inclusivos Con personal propio, la Secretaría de Planeamiento, Obras y Servicios Públicos ejecuta tareas de refuncionalización, iluminación, pintura y señalización en Necochea, Quequén y Costa Bonita. El titular del área, Adrián Furno, destacó que se trabaja “contra reloj” para dejar en condiciones los sectores turísticos.",
-          "Por Redacción TSN 18/12/2026 · 02:55 PM Agregar TSN Necochea en Con personal propio y a través de la Secretaría de Planeamiento, Obras y Servicios Públicos , la Municipalidad de Necochea lleva adelante un operativo integral de acondicionamiento y puesta en valor en todo el frente costero de Necochea y Quequén , con el objetivo de dejar las playas en óptimas condiciones para la temporada 2027 ."
+          "TSN Necochea | ‹ VOLVER | Locales | Arturo Rojas | Seguridad El Operativo Sol a Sol dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario. Kicillof adelantó que alcanzará a 78 localidades de la Provincia. Discurso del Gobernador y de Rojas Por Redacción TSN 18/12/2026 · 03:28 PM Agregar TSN Necochea en El gobernador Axel Kicillof encabezó este viernes la presentación del Operativo de Sol a Sol 2026/27, que desplegará dispositivos de seguridad, salud y transporte en los distintos destinos turísticos y puntos estratégicos de la provincia de Buenos Aires.",
+          "Fue en el municipio de Necochea, junto a los ministros de Seguridad, Javier Alonso; de Salud, Nicolás Kreplak; de Transporte, Martín Marinucci; y el intendente local, Arturo Rojas. Además, anunció que durante los primeros meses del año próximo se iniciarán las obras del primer tramo para convertir en autovía a la Ruta Provincial N°88."
         ],
-        "generated": "2026-12-18T21:08:15.759104+00:00"
+        "generated": "2026-12-18T21:31:38.736159+00:00"
       },
       "apariciones": 5,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 0.623
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.147
     },
     {
       "key": "axel kicillof anuncio autovia ruta 88",
       "title": "Kicillof anunció el inicio de la primera etapa de la autovía en la Ruta 88",
-      "score": 0.201,
+      "score": 0.025,
       "sources_count": 2,
       "first_seen": "2026-12-18T19:35:00+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261218-WA0013.webp",
@@ -450,16 +459,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | autovía Ruta 88 | OPERATIVO SOL A SOL EN NECOCHEA Kicillof anunció el inicio de la primera etapa de la autovía en la Ruta 88 Durante el lanzamiento del operativo Sol a Sol en Necochea, el gobernador confirmó que las obras comenzarán el próximo año, aunque advirtió que su ejecución dependerá de la situación económica. Por Redacción TSN 18/12/2026 · 05:32 PM Agregar TSN Necochea en El gobernador de la provincia de Buenos Aires, Axel Kicillof , confirmó este viernes que durante el primer trimestre de 2027 comenzarán los trabajos para transformar en autovía el primer tramo de la Ruta 88 , un reclamo histórico de los vecinos y las instituciones de toda la región por la alta siniestralidad del corredor que une nuestra ciudad con Mar del Plata.",
           "​El anuncio se realizó en el marco del lanzamiento local del Operativo de Sol a Sol ."
         ],
-        "generated": "2026-12-18T21:07:57.647947+00:00"
+        "generated": "2026-12-18T21:31:22.820145+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 0.104
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.013
     },
     {
       "key": "fiesta deporte completo 37 ternas premios puente colgante",
       "title": "La Fiesta del Deporte completó las 37 ternas para los premios “Puente Colgante”",
-      "score": 0.007,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-18T10:54:58+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/10/05f667a7-461e-4639-8a0b-a1cf1a6b5c02.jpg",
@@ -479,11 +488,11 @@
           "El Círculo de Periodistas Deportivos confirmó las últimas cinco categorías y actualizó las nóminas de Golf y Natación. La ceremonia se realizará este lunes 21 de diciembre en el salón del Club Del Valle. El Círculo de Periodistas Deportivos de Necochea confirmó las últimas cinco ternas y completó un total de 37 categorías para la 27ª Fiesta del Deporte “Juan Alberto Poteca” 2026, que tendrá lugar el próximo lunes 21 de diciembre en el salón del Club Del Valle, donde se entregarán los tradicionales premios “Puente Colgante”.",
           "En esta última comunicación se incorporaron las disciplinas Fútbol Masculino, Surf, Tenis, Tenis de Mesa y Tiro con Arco, completando así la nómina de ternas que reconocerán a los deportistas más destacados de la temporada. Además, la organización informó modificaciones en las categorías Golf y Natación, con la incorporación de nuevos nombres."
         ],
-        "generated": "2026-12-18T21:10:03.786468+00:00"
+        "generated": "2026-12-18T21:33:25.253425+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 0.017
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.002
     },
     {
       "key": "justicia ordeno retirar tobillera electronica cristina kirchner habilito visitas",
@@ -526,10 +535,10 @@
           "Locales Nacionales Política LA JUSTICIA ORDENÒ QUITARLE LA TOBILLERA ELECTRÒNICA A CRISTINA Y FLEXIBILIZAR LAS VISITAS. Por admin - 17 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Caba.- Los jueces de Casación definieron el retiro de la tobillera electrónica a Cristina Kirchner y flexibilizaron su régimen de visitas. La Sala IV de la Cámara Federal de Casación Penal, integrada por los jueces Gustavo M.",
           "Hornos, Mariano Hernán Borinsky y Diego G. Barroetaveña, hizo lugar, por mayoría, al recurso de casación interpuesto por la defensa de la ex presidenta. El máximo tribunal penal federal del país tomó esa decisión luego de una audiencia que tuvo lugar este jueves y tras la oposición de la fiscalía ."
         ],
-        "generated": "2026-12-18T21:10:01.575458+00:00"
+        "generated": "2026-12-18T21:33:22.923962+00:00"
       },
-      "apariciones": 44,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 45,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     },
     {
@@ -555,11 +564,11 @@
           "Boca Juniors y Palmeiras disputarán la Recopa Sudamericana 2027 en una serie ida‑y‑vuelta que se jugará los jueves 18 y 25 de febrero, con inicio a las 21:30 (hora de Argentina). Fechas y sedes La Conmebol confirmó que el primer encuentro tendrá lugar el 18 de febrero en La Bombonera, casa del Xeneize. La revancha se realizará una semana después, el 25 de febrero, en el Allianz Parque de São Paulo, donde el Palmeiras buscará imponerse como local.",
           "Ambos partidos arrancarán a las 21:30, hora argentina. Camino a la Recopa Boca Juniors accedió a la final tras coronarse campeón de la Copa Sudamericana 2026, al vencer 2‑0 a Atlético Mineiro en la final disputada en Barranquilla. Por su parte, Palmeiras se clasificó como campeón de la Copa Libertadores 2026, después de derrotar 1‑0 a Estudiantes de La Plata en el Estadio Centenario de Montevideo."
         ],
-        "generated": "2026-12-18T21:10:04.752787+00:00"
+        "generated": "2026-12-18T21:33:26.152215+00:00"
       },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 0.001
+      "apariciones": 17,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.0
     },
     {
       "key": "cambios fondos universitarios senado aprobo presupuesto 2027",
@@ -584,11 +593,11 @@
           "*El proyecto de presupuesto para el próximo año fue aprobado en la Cámara Alta con 44 votos positivos, 27 negativos y una abstención, y ahora debe volver al Congreso de Diputados para su ratificación.* El Senado dio luz verde al Presupuesto Nacional 2027, una de las prioridades del gobierno de Javier Milei, que incluye la suspensión de las PASO y la Ley Malvinas. El dictamen, votado este jueves, se enviará nuevamente a la Cámara de Diputados para que se confirmen los cambios acordados en los fondos destinados a las universidades públicas.",
           "Resultados de la votación y apoyos políticos El proyecto recibió 44 votos afirmativos, 27 en contra y una abstención. Además del bloque de La Libertad Avanza, lo respaldaron la UCR, el PRO, Movimiento por Misiones, Independencia, Provincias Unidas, Convicción Federal y Despierta Chubut."
         ],
-        "generated": "2026-12-18T21:10:05.769388+00:00"
+        "generated": "2026-12-18T21:33:27.082899+00:00"
       },
-      "apariciones": 16,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
-      "penalizacion": 0.001
+      "apariciones": 17,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
+      "penalizacion": 0.0
     },
     {
       "key": "congreso nacional dejo aprobada suspension elecciones paso",
@@ -613,10 +622,10 @@
           "Generales EL CONGRESO NACIONAL DEJÒ APROBADA LA SUSPENSIÒN DE LAS ELECCIONES PASO. Por admin - 17 diciembre, 2026 0 3 Facebook Twitter Pinterest WhatsApp Caba.- El Congreso suspendió las PASO y avanzó con cambios en el sistema electoral. Con 139 votos a favor, 113 en contra y 1 abstención, el gobierno logró suspender las Primarias para las próximas elecciones.",
           "La iniciativa incluye modificaciones en el financiamiento de las campañas, la publicidad política y los requisitos para constituir y mantener a los partidos políticos. El oficialismo logró su objetivo tras un largo debate y con chicanas por parte de legisladores de todos los espacios. Acompañaron al gobierno los bloques del PRO, la UCR, el MID, Provincias Unidas, Producción y Trabajo, La Neuquinidad y Argentina Federal."
         ],
-        "generated": "2026-12-18T21:11:20.478968+00:00"
+        "generated": "2026-12-18T21:34:42.850853+00:00"
       },
-      "apariciones": 39,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 40,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     },
     {
@@ -642,10 +651,10 @@
           "Generales Locales Política LA COMISIÒN DE POLÌTICA ECONÒMICA DEL HCD TRABAJA EN LA FISCAL IMPOSITIVA DE 2027. Por admin - 17 diciembre, 2026 0 3 Facebook Twitter Pinterest WhatsApp Necochea.- El lunes 14 de diciembre de 2026 se realizó una reunión de la Comisión de Política Económica y Finanzas Públicas del Honorable Concejo Deliberante de Necochea. Durante la misma se avanzó en el tratamiento de la nueva Ordenanza Fiscal Impositiva 2027, instancia previa al tratamiento del presupuesto.",
           "Por otra parte, se continuó analizando el proyecto presentado por el bloque de La Libertad Avanza el cual propone dejar sin efecto el Ente Municipal de Servicios Urbanos y Rurales (EMSUR) y recuperar el Ente Municipal Vial Rural. Los expedientes obtuvieron despacho favorable para ser tratados en la próxima Sesión Ordinaria. También se abordaron expedientes vinculados a exenciones de impuestos y minutas de comunicación."
         ],
-        "generated": "2026-12-18T21:11:21.035591+00:00"
+        "generated": "2026-12-18T21:34:43.505333+00:00"
       },
-      "apariciones": 39,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 40,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     },
     {
@@ -671,10 +680,10 @@
           "La Municipalidad de Necochea fue sede del acto institucional por el 205° aniversario de la creación de la Policía de la Provincia de Buenos Aires. La ceremonia se desarrolló en el Salón de Actos “Domingo J. Taraborelli” y reunió a representantes del municipio, autoridades policiales, integrantes de la Justicia y miembros de distintas fuerzas de seguridad.",
           "Durante la jornada se realizó el tradicional izamiento de las banderas y se entonaron las estrofas del Himno Nacional. También hubo un minuto de silencio en memoria de los efectivos que perdieron la vida en cumplimiento del deber. Reconocimientos a integrantes de la fuerza Uno de los momentos centrales del acto fue la entrega de premios estímulo, distinciones al mérito y reconocimientos a policías pertenecientes a distintas dependencias de Necochea y de localidades del distrito."
         ],
-        "generated": "2026-12-18T21:11:23.430149+00:00"
+        "generated": "2026-12-18T21:34:45.356514+00:00"
       },
-      "apariciones": 53,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 54,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     },
     {
@@ -700,10 +709,10 @@
           "Con mayor movimiento por la llegada de turistas y las celebraciones de fin de año, el comercio amplió su propuesta con carnicería, verdulería, fiambrería y productos elaborados. Ricardo, responsable de Dulce Mar, destacó las expectativas para el verano y la apuesta por ofrecer “todo en un mismo lugar”. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ , Ricardo, responsable de Dulce Mar , contó cómo atraviesa el comercio las semanas previas a las fiestas y el comienzo de una nueva temporada de verano, con un incremento en la circulación de vecinos y turistas en la Villa Balnearia.",
           "“Nos preparamos bien, estamos haciendo encargues y pedidos. Siempre para esta época empieza el movimiento y estamos contentos”, señaló, al referirse a las expectativas que genera diciembre para el sector comercial."
         ],
-        "generated": "2026-12-18T21:11:25.526183+00:00"
+        "generated": "2026-12-18T21:34:47.857270+00:00"
       },
-      "apariciones": 53,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 54,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     },
     {
@@ -729,10 +738,10 @@
           "El proyecto presentado por el diputado Esteban Paulón no alcanzó la mayoría especial de tres cuartas partes y quedó rechazado, pese a las denuncias de presunta corrupción en la obra social de los jubilados. La Cámara de Diputados votó el martes 16 de diciembre el pedido de apartamiento del reglamento que buscaba constituir una comisión investigadora para analizar las denuncias de irregularidades en el PAMI.",
           "La iniciativa obtuvo 127 votos a favor y 119 en contra, pero, al tratarse de una moción que requiere el apoyo de tres cuartas partes de los legisladores, el resultado no fue suficiente y la propuesta fue descartada. Acusaciones contra el gobierno Durante su intervención, el diputado Paulón señaló que el gobierno de Javier Milei estaría utilizando los recursos del PAMI para financiar a La Libertad Avanza y para realizar negocios políticos."
         ],
-        "generated": "2026-12-18T21:11:26.148141+00:00"
+        "generated": "2026-12-18T21:34:48.774986+00:00"
       },
-      "apariciones": 28,
-      "ultima_impresion": "2026-12-18T21:06:15.084077+00:00",
+      "apariciones": 29,
+      "ultima_impresion": "2026-12-18T21:30:01.052129+00:00",
       "penalizacion": 0.0
     }
   ]
