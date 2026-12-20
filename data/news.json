@@ -1,12 +1,70 @@
 {
-  "generated_at": "2026-12-20T02:30:00.385132+00:00",
+  "generated_at": "2026-12-20T03:00:01.064868+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "sal no sala",
+      "title": "La sal no sala",
+      "score": 1.241,
+      "sources_count": 1,
+      "first_seen": "2026-12-20T02:26:49+00:00",
+      "image": "https://cdnartic.ar/SqBYfC_fPyqyUkYfNiCxcR95cCM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/comentario_1.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "La sal no sala",
+          "url": "https://elecos.com.ar/la-sal-no-sala",
+          "published_at": "2026-12-20T02:26:49+00:00",
+          "first_seen": "2026-12-20T03:00:01.064868+00:00",
+          "category": "17",
+          "image": "https://cdnartic.ar/SqBYfC_fPyqyUkYfNiCxcR95cCM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/comentario_1.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Comentarios Añadir como fuente en La sal no sala Maximiliano Caloni - Redacción 19 de diciembre de 2026 | 23:26 Ads La visita de Axel Kicillof a Necochea para encabezar el lanzamiento del Operativo Sol a Sol dejó algo más que una postal política y el despliegue de recursos provinciales para la temporada de verano. La ciudad fue elegida como escenario de una presentación que habitualmente se realizaba en Mar del Plata y que en los últimos años había rotado por otros destinos de la costa bonaerense.",
+          "Pero, además, el gobernador llegó con un anuncio que despierta una expectativa largamente esperada en toda la región: durante el primer trimestre de 2027 comenzarían las obras para transformar en autovía el primer tramo de la Ruta Provincial 88 . Ads El anuncio, realizado en el marco del acto desarrollado en la intersección de las avenidas 2 y 75, representa un paso importante para un reclamo que lleva décadas."
+        ],
+        "generated": "2026-12-20T03:00:37.079844+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00"
+    },
+    {
+      "key": "river goleo belgrano kempes cerro ano otra estrella",
+      "title": "River goleó a Belgrano en el Kempes y cerró el año con otra estrella",
+      "score": 1.207,
+      "sources_count": 1,
+      "first_seen": "2026-12-20T02:06:45+00:00",
+      "image": "https://cdnartic.ar/5_z6wsTIR-uqyWzLHT3CyIqpKYQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/river.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "River goleó a Belgrano en el Kempes y cerró el año con otra estrella",
+          "url": "https://elecos.com.ar/river-goleo-a-belgrano-en-el-kempes-y-cerro-el-ano-con-otra-estrella",
+          "published_at": "2026-12-20T02:06:45+00:00",
+          "first_seen": "2026-12-20T03:00:01.064868+00:00",
+          "category": "deportes-nacional",
+          "image": "https://cdnartic.ar/5_z6wsTIR-uqyWzLHT3CyIqpKYQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/river.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Deportes nacionales Añadir como fuente en River goleó a Belgrano en el Kempes y cerró el año con otra estrella El equipo de Leonardo Ponzio ganó 4-0 en Córdoba con goles de Driussi, Almada, Montiel y Correa. Se cobró la revancha de la final del Apertura y sumó su segundo título en siete días. 19 de diciembre de 2026 | 23:06 Ads River termina el 2026 a lo grande. Esta noche, en el estadio Mario Alberto Kempes de Córdoba, venció 4-0 a Belgrano en la final del Trofeo de Campeones , con tantos de Sebastián Driussi, Thiago Almada, Gonzalo Montiel y Ángel Correa .",
+          "Así levanta la segunda copa en una semana. Ads El partido tenía sabor a revancha. En mayo, en el mismo escenario, el Pirata se había quedado con su primer campeonato de liga al ganarle 3-2 al Millonario en la final del Apertura."
+        ],
+        "generated": "2026-12-20T03:00:38.214938+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00"
+    },
+    {
       "key": "choque fatal ruta camionero murio otros dos estan graves",
       "title": "Choque fatal en la Ruta 5: un camionero murió y otros dos están graves",
-      "score": 1.195,
+      "score": 1.146,
       "sources_count": 1,
       "first_seen": "2026-12-20T02:26:59+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/360-6.avif",
@@ -26,16 +84,45 @@
           "TSN Necochea | ‹ VOLVER | Provincia | accidente vial | Tragedia en la ruta Choque fatal en la Ruta 5: un camionero murió y otros dos están graves Ocurrió en el kilómetro 361 e involucró a cinco camiones en un impacto frontal múltiple. Trabajó personal de la Policía bonaerense y se mantuvo un corte parcial con afectación del tránsito en la zona. Por Redacción TSN 19/12/2026 · 11:26 PM Choque fatal de camiones en Pehuajó.",
           "Agregar TSN Necochea en Un quíntuple choque entre camiones ocurrido este sábado por la tarde sobre la Ruta Nacional 5 , en territorio bonaerense, dejó como saldo un conductor fallecido y otros dos choferes con lesiones graves , según informaron fuentes policiales. Choque fatal de camiones en Pehuajó."
         ],
-        "generated": "2026-12-20T02:30:39.521249+00:00"
+        "generated": "2026-12-20T03:00:39.195016+00:00"
+      },
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 1.0
+    },
+    {
+      "key": "rojas no puede tomarse dias vacaciones sea lujo pocas familias",
+      "title": "Rojas: “No puede ser que tomarse unos días de vacaciones sea un lujo para pocas familias”",
+      "score": 0.08,
+      "sources_count": 1,
+      "first_seen": "2026-12-18T20:40:38+00:00",
+      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/18-12-FOTO-Operativo-Sol-a-Sol9.jpeg",
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Rojas: “No puede ser que tomarse unos días de vacaciones sea un lujo para pocas familias”",
+          "url": "https://diarionq.com.ar/rojas-no-puede-ser-que-tomarse-unos-dias-de-vacaciones-sea-un-lujo-para-pocas-familias/",
+          "published_at": "2026-12-18T20:40:38+00:00",
+          "first_seen": "2026-12-20T03:00:01.064868+00:00",
+          "category": "Interés General",
+          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/18-12-FOTO-Operativo-Sol-a-Sol9.jpeg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El intendente Arturo Rojas aprovechó la presencia del gobernador Axel Kicillof en Necochea para poner el foco en las expectativas y dificultades con las que los destinos turísticos afrontarán la próxima temporada de verano. Rojas destacó la importancia de que Necochea haya sido elegida como sede del lanzamiento provincial del Operativo de Sol a Sol y remarcó el impacto que genera una actividad de estas características para la promoción del destino. El jefe comunal sostuvo que recibir al Gobernador, ministros e intendentes de diferentes puntos de la provincia permite mostrar “todas las bondades naturales” y la potencialidad turística del distrito.",
+          "Pero también advirtió que el verano llega en un contexto económico difícil. “Vamos a transitar una temporada complicada y compleja en la situación económica de la gente, de los trabajadores”, afirmó."
+        ],
+        "generated": "2026-12-20T03:03:34.393691+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00"
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00"
     },
     {
       "key": "nos unieramos cambiaria todo",
       "title": "“Si nos uniéramos, cambiaría todo”",
-      "score": 0.093,
+      "score": 0.049,
       "sources_count": 1,
       "first_seen": "2026-12-19T23:32:42+00:00",
       "image": "https://cdnartic.ar/qHK0STufdDjaM1hLwfpN_GZUi1g=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/sabrina_sanchez.webp",
@@ -55,45 +142,16 @@
           "La ciudad Añadir como fuente en “Si nos uniéramos, cambiaría todo” Sabrina Sánchez expresó su deseo de que se dejen los egos de lado y se aprenda a “trabajar juntos” en distintos ámbitos de la ciudad. Se refirió también a la realidad comercial y dio un mensaje para los jóvenes 19 de diciembre de 2026 | 20:32 En Ecos Diarios.",
           "Sabrina Sánchez dio su punto de vista sobre la ciudad Ads Julieta Moreno Ads Redacción “ Es triste ir al centro y ver un montón de locales cerrados . Entiendo que los hábitos cambiaron y que hoy se consume mucho por Internet, pero a veces se castiga al comerciante por las exigencias, habilitaciones y gastos que representa sostener un local a la calle, algo que no tiene quien vende desde las redes o un garaje”, expresó Sabrina Sánchez , al referirse a la situación que atraviesa el comercio en un contexto marcado por dificultades económicas."
         ],
-        "generated": "2026-12-20T02:30:40.769071+00:00"
+        "generated": "2026-12-20T03:00:40.332477+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.091
-    },
-    {
-      "key": "kicillof anuncio necochea 2027 comenzara primer tramo convertir ruta 88 autopista",
-      "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
-      "score": 0.083,
-      "sources_count": 1,
-      "first_seen": "2026-12-18T20:36:03+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
-          "url": "https://diarionq.com.ar/kicillof-anuncio-en-necochea-que-en-2027-comenzara-el-primer-tramo-para-convertir-la-ruta-88-en-autopista/",
-          "published_at": "2026-12-18T20:36:03+00:00",
-          "first_seen": "2026-12-20T02:30:00.385132+00:00",
-          "category": "La Región",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Uno de los anuncios más importantes que dejó la visita de Axel Kicillof a Necochea estuvo vinculado directamente con uno de los reclamos históricos de toda la región: la transformación de la Ruta Provincial 88. Durante su discurso en el lanzamiento del Operativo de Sol a Sol, el Gobernador confirmó que durante el primer trimestre de 2027 comenzarán los trabajos correspondientes al primer tramo de la obra para convertir la ruta en autopista.",
-          "“En el primer trimestre del año que viene vamos a estar iniciando el primer tramo de convertir en autopista la Ruta 88 provincial, tan esperada”, anunció Kicillof ante funcionarios, intendentes, representantes de las fuerzas de seguridad y vecinos. El mandatario provincial calificó el proyecto como “una inversión histórica” y vinculó directamente la construcción de la doble vía con la necesidad de reducir la gravedad de los siniestros viales."
-        ],
-        "generated": "2026-12-20T02:33:55.804863+00:00"
-      },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00"
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "rama negra cerro gran 2026 proyecta nuevos desafios seguir creciendo arqueria necochea",
       "title": "Rama Negra cerró un gran 2026 y proyecta nuevos desafíos para seguir creciendo con la arquería en Necochea",
-      "score": 0.075,
+      "score": 0.04,
       "sources_count": 1,
       "first_seen": "2026-12-20T00:10:44+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/35a46f40-7ba2-4c8f-ac5a-98a5c140f57b.jpg",
@@ -113,16 +171,16 @@
           "La escuela de arquería Rama Negra realizó un balance positivo de la temporada, con nuevos participantes, importantes resultados deportivos y un crecimiento sostenido en distintas modalidades. Gastón Bávaro y Esteban Millet pasaron por los micrófonos de Zoom El Deportivo , donde repasaron los logros del año y adelantaron los proyectos para 2027. Con siete años de trayectoria, cumplidos el pasado 12 de diciembre, la Escuela de Arquería Rama Negra atraviesa un momento de crecimiento y consolidación en Necochea.",
           "La incorporación de nuevos arqueros, la participación en competencias y el desarrollo de modalidades como la arquería histórica marcaron una temporada que dejó importantes satisfacciones. Durante la entrevista, Gastón Bávaro destacó que uno de los principales objetivos de 2026 era sumar nuevos participantes a la escuela, algo que pudieron concretar."
         ],
-        "generated": "2026-12-20T02:31:16.645597+00:00"
+        "generated": "2026-12-20T03:01:12.737479+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "inaugura temporada corte cintas peatonal 83",
       "title": "Se inaugura la temporada con el corte de cintas en la Peatonal 83",
-      "score": 0.027,
+      "score": 0.014,
       "sources_count": 1,
       "first_seen": "2026-12-19T23:02:13+00:00",
       "image": "https://cdnartic.ar/VvhF_vMTWOnQoaU0U7dCzbelp9o=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/peatonal_mural_recien_pintado.webp",
@@ -142,16 +200,16 @@
           "La ciudad Añadir como fuente en Se inaugura la temporada con el corte de cintas en la Peatonal 83 El acto incluirá espectáculos artísticos, este domingo, desde las 18 19 de diciembre de 2026 | 20:02 Peatonal. Mural recién pintado Ads La Secretaría de Turismo y Desarrollo Productivo convoca a vecinos, comerciantes, artistas y turistas a sumarse a la apertura de la Temporada 2026/27 , que tendrá lugar este domingo 20, desde las 18, en la Peatonal 83 , entre las calles 2 y 6.",
           "Ads El acto oficial contará con el tradicional corte de cinta, encabezado por el intendente municipal, Arturo Rojas , y la bendición del párroco de Nuestra Señora de Lourdes de Necochea, Pablo Boldrini . La jornada tendrá distintas intervenciones artísticas a cargo de artistas callejeros que formarán parte de la propuesta cultural y recreativa de la Peatonal durante toda la temporada estival."
         ],
-        "generated": "2026-12-20T02:30:41.892628+00:00"
+        "generated": "2026-12-20T03:00:41.425826+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "dos docentes dejaron huella aulas frente escuelas",
       "title": "Dos docentes que dejaron huella en las aulas y al frente de sus escuelas",
-      "score": 0.027,
+      "score": 0.014,
       "sources_count": 1,
       "first_seen": "2026-12-19T22:55:25+00:00",
       "image": "https://cdnartic.ar/fjqEy-I6r0ki3hjsQ1k06evt-D4=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/victoria_felizia_y_cecilia_vian_se_jubilaron_este_ano_como_directoras.webp",
@@ -171,16 +229,16 @@
           "La ciudad Añadir como fuente en Dos docentes que dejaron huella en las aulas y al frente de sus escuelas Victoria Felizia y Cecilia Vian se jubilaron este año como directoras 19 de diciembre de 2026 | 19:55 Victoria Felizia y Cecilia Vian se jubilaron este año como directoras Ads Julieta Moreno Ads Redacción Después de muchos años frente a las aulas y conduciendo instituciones educativas, Victoria Felizia y Cecilia Vian cerraron una importante etapa de sus vidas profesionales con su jubilación. Ambas comenzaron su recorrido como docentes y, con el paso del tiempo, asumieron la responsabilidad de conducir escuelas secundarias privadas de Necochea , una tarea que les permitió conocer la educación desde diferentes lugares.",
           "En el caso de Cecilia Vian, profesora de inglés, su vínculo con la enseñanza comenzó desde muy chica. \"Yo estaba en segundo grado de primaria cuando vivíamos en Salta y fui a inglés por primera vez."
         ],
-        "generated": "2026-12-20T02:30:42.969483+00:00"
+        "generated": "2026-12-20T03:00:41.891714+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "festi orillas reunio arte musica emprendimientos",
       "title": "El Festi Orillas reunió arte, música y emprendimientos",
-      "score": 0.026,
+      "score": 0.014,
       "sources_count": 1,
       "first_seen": "2026-12-19T22:39:46+00:00",
       "image": "https://cdnartic.ar/aC-tWOqf69L1m2a9M1RCHW5ItSA=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/orillas_ii.webp",
@@ -200,16 +258,16 @@
           "La ciudad Añadir como fuente en El Festi Orillas reunió arte, música y emprendimientos La propuesta contó con la participación de estudiantes, docentes y artistas de la institución en la Escuela de Arte “Orillas del Quequén” 19 de diciembre de 2026 | 19:39 Varias actividades. Se presentaron durante el festival Ads La Escuela Superior de Arte Nº 1 “Orillas del Quequén” realizó este sábado el “ Festi Orillas ”, una jornada abierta a la comunidad que reunió música en vivo, producciones artísticas y una feria de emprendimientos estudiantiles.",
           "Ads El encuentro se desarrolló en la sede de la institución y permitió que estudiantes y docentes compartieran sus producciones por fuera del ámbito áulico. La propuesta surgió por iniciativa de los estudiantes y contó con la participación de bandas e intérpretes vinculados a la institución, entre ellos Las Señoras de Rockoni, Dos Decibeles, Guada Mónaco y Brenda Llobet."
         ],
-        "generated": "2026-12-20T02:30:44.096342+00:00"
+        "generated": "2026-12-20T03:00:42.970597+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "extiende alerta amarillo necochea domingo",
       "title": "Se extiende el alerta amarillo en Necochea para este domingo",
-      "score": 0.025,
+      "score": 0.013,
       "sources_count": 1,
       "first_seen": "2026-12-19T23:14:07+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/1797718774474-scaled.webp",
@@ -229,16 +287,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | alerta amarillo | Clima en Necochea y Quequén Se extiende el alerta amarillo en Necochea para este domingo El Servicio Meteorológico Nacional (SMN) prolongó la advertencia para la mañana y la tarde del domingo 20 de diciembre. Se esperan tormentas fuertes, máxima de 26 °C, granizo, ráfagas de hasta 90 km/h y entre 30 y 60 mm de lluvia. Por Redacción TSN 19/12/2026 · 08:14 PM Imagen ilustrativa generada con IA (Gemini).",
           "Agregar TSN Necochea en El Servicio Meteorológico Nacional (SMN) confirmó que se extiende el alerta amarillo por tormentas para este domingo 20 de diciembre en Necochea, Quequén y la región . La advertencia oficial regirá durante la mañana y la tarde , mientras que el pronóstico extendido anticipa una jornada mayormente inestable desde la madrugada hasta la noche . Imagen ilustrativa generada con IA (Gemini)."
         ],
-        "generated": "2026-12-20T02:30:46.231965+00:00"
+        "generated": "2026-12-20T03:00:43.960113+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "marcela pascual pasion newcom deporte volvio despertar ganas competir despues 50",
       "title": "Marcela Pascual y su pasión por el Newcom: un deporte que volvió a despertar las ganas de competir después de los 50",
-      "score": 0.021,
+      "score": 0.011,
       "sources_count": 1,
       "first_seen": "2026-12-19T23:14:38+00:00",
       "image": null,
@@ -258,16 +316,16 @@
           "La jugadora de Necochea, capitana del equipo femenino y también integrante del conjunto mixto, atraviesa un gran presente deportivo. En una entrevista con Zoom El Deportivo , contó cómo llegó a esta disciplina, el crecimiento de la actividad en la ciudad y la pasión que encontró en el deporte, que le permitió recuperar el entusiasmo por competir, compartir y disfrutar del juego. El Newcom se convirtió en mucho más que una actividad física para Marcela Pascual. Después de los 50 años, encontró en esta disciplina una nueva oportunidad para volver a sentirse deportista, disfrutar del compañerismo y experimentar nuevamente la adrenalina de la competencia.",
           "Su llegada fue casi por casualidad. Fue convocada por Paula Sabaté, quien junto a Gabriela Espinosa impulsaba la actividad en Necochea. La invitación fue simplemente probar, sin conocer demasiado sobre el deporte."
         ],
-        "generated": "2026-12-20T02:31:18.799210+00:00"
+        "generated": "2026-12-20T03:01:14.725413+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "halterofilia comienza dar primeros pasos necochea nueva escuela apuesta levantamiento olimpico pesas",
       "title": "La halterofilia comienza a dar sus primeros pasos en Necochea: una nueva escuela apuesta al levantamiento olímpico de pesas",
-      "score": 0.021,
+      "score": 0.011,
       "sources_count": 1,
       "first_seen": "2026-12-19T23:10:41+00:00",
       "image": null,
@@ -287,74 +345,16 @@
           "La ciudad de Necochea cuenta con una nueva propuesta deportiva: la primera escuela de halterofilia o levantamiento olímpico de pesas. El proyecto es impulsado por el profesor Cristian Norgaard, quien comenzó a desarrollar la actividad con un grupo de jóvenes y ya tuvo su primera experiencia competitiva en Mar del Plata. En una entrevista con Leo Menna y Hugo Miraglia, Norgaardcontó cómo nació esta iniciativa, cuáles son las características de la disciplina y los objetivos de crecimiento para el próximo año.",
           "Actualmente, la escuela trabaja con cuatro alumnas de entre 16 y 18 años, aunque la propuesta está destinada a mujeres a partir de los 12. Las deportistas llevan aproximadamente seis meses de entrenamiento y recientemente participaron de su primera competencia en Mar del Plata, donde compartieron una jornada con una escuela que cuenta con alrededor de 15 años de trayectoria."
         ],
-        "generated": "2026-12-20T02:31:21.018095+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "defensa civil incorporo 20 binoculares cuerpo guardavidas",
-      "title": "Defensa Civil incorporó 20 binoculares para el cuerpo de guardavidas",
-      "score": 0.014,
-      "sources_count": 1,
-      "first_seen": "2026-12-19T22:24:47+00:00",
-      "image": "https://cdnartic.ar/x6VWBEoS9L3lrov0ZkKtZ55PGUM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/defensa_civil_1.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Defensa Civil incorporó 20 binoculares para el cuerpo de guardavidas",
-          "url": "https://elecos.com.ar/defensa-civil-incorporo-20-binoculares-para-el-cuerpo-de-guardavidas",
-          "published_at": "2026-12-19T22:24:47+00:00",
-          "first_seen": "2026-12-19T22:58:19.827304+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/x6VWBEoS9L3lrov0ZkKtZ55PGUM=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/defensa_civil_1.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Defensa Civil incorporó 20 binoculares para el cuerpo de guardavidas Los elementos serán destinados a las playas de Necochea y Quequén para reforzar las tareas de observación y prevención 19 de diciembre de 2026 | 19:24 Defensa Civil incorporó 20 binoculares para el cuerpo de guardavidas Ads La Dirección General de Defensa Civil informó la incorporación de 20 nuevos binoculares que serán destinados al equipamiento del cuerpo de guardavidas que presta servicio en las playas de Necochea y Quequén .",
-          "Ads Según se indicó, la adquisición tiene como objetivo fortalecer las tareas de observación, vigilancia y prevención a lo largo de la franja costera, además de mejorar la capacidad de detección temprana ante posibles situaciones de emergencia."
-        ],
-        "generated": "2026-12-20T02:30:45.168082+00:00"
+        "generated": "2026-12-20T03:01:16.700655+00:00"
       },
       "apariciones": 9,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.015
-    },
-    {
-      "key": "feria cooperadora abrira lunes hospital",
-      "title": "La feria de la Cooperadora abrirá este lunes en el Hospital",
-      "score": 0.014,
-      "sources_count": 1,
-      "first_seen": "2026-12-19T22:10:14+00:00",
-      "image": "https://cdnartic.ar/tlzZBxRpBTPe6Y44honm9wsWNKE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/02/cooperadora_del_hospital_ferreyra_1.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "La feria de la Cooperadora abrirá este lunes en el Hospital",
-          "url": "https://elecos.com.ar/la-feria-de-la-cooperadora-abrira-este-lunes-en-el-hospital",
-          "published_at": "2026-12-19T22:10:14+00:00",
-          "first_seen": "2026-12-19T22:58:19.827304+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/tlzZBxRpBTPe6Y44honm9wsWNKE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/02/cooperadora_del_hospital_ferreyra_1.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en La feria de la Cooperadora abrirá este lunes en el Hospital Con motivo de las fiestas, atenderá entre las 9 y las 10.30 19 de diciembre de 2026 | 19:10 La feria solidaria. Tendrá una jornada en el Hospital este lunes Ads La Asociación Cooperadora del Hospital Municipal Dr. “Emilio Ferreyra” de Necochea anunció la realización de la feria solidaria este lunes, en la previa de las fiestas de Navidad .",
-          "Ads Bajo el lema “ Abrimos nuestras manos y las de los que nos ayudan ”, la iniciativa tiene como objetivo colaborar recaudar fondos para el Hospital. La feria se desarrollará esta vez, en forma excepcional, en la sede del Hospital, ubicada en avenida 59 entre calles 102 y 104, y contará con prendas a precios muy accesibles, desde $1.000 y más."
-        ],
-        "generated": "2026-12-20T02:30:47.316661+00:00"
-      },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.015
     },
     {
       "key": "abren bancos 24 31 necochea cajeros transferencias",
       "title": "¿Abren los bancos el 24 y 31 en Necochea? Cajeros y transferencias",
-      "score": 0.013,
+      "score": 0.007,
       "sources_count": 1,
       "first_seen": "2026-12-19T22:45:43+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/10/Captura-de-pantalla-2023-10-18-175807.jpg",
@@ -374,16 +374,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | bancos Necochea | Servicio en Necochea y Quequén ¿Abren los bancos el 24 y 31 en Necochea? Cajeros y transferencias En la previa de Navidad y Año Nuevo, los vecinos de Necochea y Quequén organizan pagos, trámites y retiros de efectivo.",
           "Cómo suele funcionar la atención en sucursales, la recarga de cajeros automáticos y las operaciones digitales durante ambos jueves y los feriados del viernes 25 y el 1° de enero. Por Redacción TSN 19/12/2026 · 07:45 PM Banco Santander Necochea Agregar TSN Necochea en Con la llegada de las fiestas de fin de año, la actividad bancaria en Necochea y Quequén ingresa en un esquema especial que alcanza tanto a vecinos y comerciantes como a quienes ya comenzaron a llegar para la temporada de verano."
         ],
-        "generated": "2026-12-20T02:31:13.836431+00:00"
+        "generated": "2026-12-20T03:01:09.726877+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.008
     },
     {
       "key": "victor bicarelli paso asumir como dt nicanor olivera objetivo ascender primera",
       "title": "Víctor Bicarelli, a un paso de asumir como DT de Nicanor Olivera: el objetivo es ascender a Primera",
-      "score": 0.011,
+      "score": 0.006,
       "sources_count": 1,
       "first_seen": "2026-12-19T22:55:51+00:00",
       "image": null,
@@ -403,16 +403,16 @@
           "El entrenador tiene prácticamente acordado su regreso al frente del equipo de La Dulce y anticipó que buscará recuperar la identidad histórica del Deportivo, fortalecer el plantel y conformar un equipo competitivo para pelear por el ascenso en 2027. Víctor Bicarelli está muy cerca de convertirse nuevamente en entrenador de Nicanor Olivera (Deportivo La Dulce) .",
           "Si bien todavía resta el anuncio oficial de la institución, el propio técnico confirmó que las conversaciones con la dirigencia están encaminadas y que el proyecto deportivo ya comenzó a tomar forma. En diálogo con el programa, Zoom El Deportivo Bicarelli dejó en claro cuál será la premisa de su trabajo: armar un equipo protagonista y conseguir el ascenso a la Primera División de la Liga Necochea de Fútbol ."
         ],
-        "generated": "2026-12-20T02:31:23.155928+00:00"
+        "generated": "2026-12-20T03:01:18.457473+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.008
     },
     {
       "key": "incorporan 20 nuevos binoculares reforzar seguridad playas",
       "title": "Incorporan 20 nuevos binoculares para reforzar la seguridad en las playas",
-      "score": 0.007,
+      "score": 0.004,
       "sources_count": 1,
       "first_seen": "2026-12-19T22:00:44+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261219-WA00952.webp",
@@ -432,16 +432,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | binoculares | Defensa Civil Incorporan 20 nuevos binoculares para reforzar la seguridad en las playas Nuevo equipamiento para la temporada en Necochea y Quequén. Por Redacción TSN 19/12/2026 · 07:00 PM Agregar TSN Necochea en La Dirección General de Defensa Civil sumó nuevo equipamiento destinado al cuerpo de guardavidas que trabaja en la costa local , con el objetivo de fortalecer las tareas de observación, vigilancia y prevención durante la temporada de verano.",
           "Se trata de 20 binoculares que permitirán optimizar el control visual de la franja costera y mejorar la capacidad de detección temprana ante posibles situaciones de emergencia. La incorporación apunta a brindar más herramientas operativas a los guardavidas en los distintos sectores de las playas de Necochea y Quequén , reforzando así las condiciones de seguridad para vecinos y turistas."
         ],
-        "generated": "2026-12-20T02:31:14.948333+00:00"
+        "generated": "2026-12-20T03:01:10.701211+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.005
     },
     {
       "key": "povilaitis lanzamiento operativo sol sol necochea",
       "title": "Povilaitis en el lanzamiento del Operativo Sol a Sol en Necochea",
-      "score": 0.006,
+      "score": 0.003,
       "sources_count": 2,
       "first_seen": "2026-12-18T20:34:01+00:00",
       "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-11.36.44-AM.jpeg",
@@ -470,11 +470,11 @@
           "El gobernador de la provincia de Buenos Aires, Axel Kicillof, encabezó en Necochea el lanzamiento del Operativo Sol a Sol, dispositivo de seguridad implementado para la temporada de verano 2026/2027. En el marco de la jornada, el mandatario provincial mantuvo un cordial saludo con el presidente del Consorcio de Gestión de Puerto Quequén, Dr. Ernesto Povilaitis, quien participó del acto.",
           "La ocasión sirvió para que Povilaitis le transmitiera al gobernador algunos detalles sobre la actualidad de Puerto Quequén, el movimiento portuario y la actividad operativa de una de las principales estaciones marítimas de la provincia de Buenos Aires. El encuentro tuvo lugar en una jornada que reunió a autoridades provinciales, municipales e institucionales, en vísperas del inicio de una nueva temporada estival."
         ],
-        "generated": "2026-12-20T02:33:50.928398+00:00"
+        "generated": "2026-12-20T03:03:29.812911+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "mientras mira reojo clima invita todos apertura temporada domingo",
@@ -499,16 +499,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | Apertura | En la Peatonal 83 Mientras se mira de reojo al clima, se invita a todos a la Apertura de la Temporada este domingo Si bien hay un alerta amarillo vigente y pronostican lluvia durante la mañana y la tarde, aún se mantiene en pie la programación para recibir al verano en Necochea.",
           "Por Redacción TSN 19/12/2026 · 05:41 PM Agregar TSN Necochea en La Secretaría de Turismo y Desarrollo Productivo, a cargo de Silvia Jensen, palpita la llegada del verano y convoca a vecinos, comerciantes, artistas y turistas a sumarse a la apertura de la Temporada 2026/27, que tendrá lugar este domingo 20, desde las 18, en la Peatonal 83, entre las calles 2 y 6 ."
         ],
-        "generated": "2026-12-20T02:31:24.168436+00:00"
+        "generated": "2026-12-20T03:01:19.435824+00:00"
       },
-      "apariciones": 13,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 14,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.001
     },
     {
       "key": "destructores preparan nueva travesia acuatica tendra nivel excelencia",
       "title": "Los ‘Destructores’ se preparan para una nueva travesía acuática que tendrá un nivel de excelencia",
-      "score": 0.001,
+      "score": 0.0,
       "sources_count": 1,
       "first_seen": "2026-12-19T20:17:42+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/12/Screenshot_20251221_1732452.webp",
@@ -528,11 +528,11 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Destructores | Natación Los ‘Destructores’ se preparan para una nueva travesía acuática que tendrá un nivel de excelencia Se nadará en distancias de 5 y 10 kilómetros. Por Redacción TSN 19/12/2026 · 05:17 PM Se espera un marco multitudinario para Los Destructores Agregar TSN Necochea en Este domingo 20 de diciembre se correrá en las aguas del Río Quequén una nueva travesía acuática conocida como ‘Destructores’ , para lo que han crecido las expectativas en los últimos días y se espera una gran cantidad de nadadores.",
           "Desde la organización dispusieron dos distancias para esta nueva travesía: 5 y 10 kilómetros . La principal tendrá largada a las 15 hs desde el primer salto (cuarta cruz) hasta el predio de Cabañas de Río Quequén; mientras que la distancia de 5K largará a las 15.40 desde la Sociedad Española hasta las Cabañas."
         ],
-        "generated": "2026-12-20T02:31:25.175691+00:00"
+        "generated": "2026-12-20T03:01:20.414308+00:00"
       },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
-      "penalizacion": 0.001
+      "apariciones": 15,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
+      "penalizacion": 0.0
     },
     {
       "key": "visita necochea kicillof dejo activo operativo sol sol temporada estival",
@@ -557,10 +557,10 @@
           "Locales Política Regionales DE VISITA EN NECOCHEA, KICILLOF DEJÒ ACTIVO EL OPERATIVO «DE SOL A SOL» PARA LA TEMPORADA ESTIVAL. Por admin - 18 diciembre, 2026 0 3 Facebook Twitter Pinterest WhatsApp Necochea.- Acompañado por el Intendente Rojas, Kicillof presentó en Necochea el Operativo de Sol a Sol más grande de la historia.",
           "La Municipalidad de Necochea acompañó este viernes la presentación del Operativo de Sol a Sol 2026/2027, encabezada por el gobernador Axel Kicillof en el sector costero de avenidas 2 y 75, con la presencia del intendente Arturo Rojas , ministros provinciales, jefes comunales de la región y autoridades policiales. Durante el acto, Kicillof destacó la magnitud del dispositivo y aseguró que, pese al complejo contexto económico, la Provincia pone en marcha “el Operativo de Sol a Sol más grande” ."
         ],
-        "generated": "2026-12-20T02:33:51.412056+00:00"
+        "generated": "2026-12-20T03:03:30.294787+00:00"
       },
-      "apariciones": 53,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 54,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     },
     {
@@ -586,10 +586,10 @@
           "La visita de Axel Kicillof a Necochea no solamente dejó anuncios de gestión. Mientras se esperaba el comienzo del Operativo de Sol a Sol, diferentes dirigentes dialogaron con NEC Radio 98.3 del Multimedio NQ y dejaron definiciones sobre el escenario político que comenzará a tomar fuerza durante 2027. En diálogo con el periodista Miguel Abálsamo, referentes del peronismo local, funcionarios provinciales y dirigentes de la región hablaron sobre la figura de Kicillof, las internas partidarias, una eventual candidatura presidencial y el debate por las reelecciones.",
           "Camilo Vidal: “Hay que dejar de hablar de candidaturas individuales” Camilo Vidal destacó la realización del lanzamiento provincial en Necochea y valoró las reiteradas visitas del Gobernador al distrito. Al hablar del futuro del peronismo, pidió que la discusión no quede limitada a los nombres propios. “Hay que dejar de hablar de candidaturas individuales y hablar de los problemas."
         ],
-        "generated": "2026-12-20T02:33:53.590241+00:00"
+        "generated": "2026-12-20T03:03:32.145467+00:00"
       },
-      "apariciones": 56,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 57,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     },
     {
@@ -615,10 +615,10 @@
           "Boca Juniors y Palmeiras disputarán la Recopa Sudamericana 2027 en una serie ida‑y‑vuelta que se jugará los jueves 18 y 25 de febrero, con inicio a las 21:30 (hora de Argentina). Fechas y sedes La Conmebol confirmó que el primer encuentro tendrá lugar el 18 de febrero en La Bombonera, casa del Xeneize. La revancha se realizará una semana después, el 25 de febrero, en el Allianz Parque de São Paulo, donde el Palmeiras buscará imponerse como local.",
           "Ambos partidos arrancarán a las 21:30, hora argentina. Camino a la Recopa Boca Juniors accedió a la final tras coronarse campeón de la Copa Sudamericana 2026, al vencer 2‑0 a Atlético Mineiro en la final disputada en Barranquilla. Por su parte, Palmeiras se clasificó como campeón de la Copa Libertadores 2026, después de derrotar 1‑0 a Estudiantes de La Plata en el Estadio Centenario de Montevideo."
         ],
-        "generated": "2026-12-20T02:33:56.605524+00:00"
+        "generated": "2026-12-20T03:03:35.195700+00:00"
       },
-      "apariciones": 36,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 37,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     },
     {
@@ -644,10 +644,10 @@
           "La Cámara Federal de Casación Penal decidió, por mayoría, retirar el brazalete electrónico y ampliar el régimen de visitas de la expresidenta, tras constatar el cumplimiento de las condiciones impuestas en su arresto domiciliario. La resolución, adoptada con los votos de los magistrados Mariano Borinsky y Diego Barroetaveña, mientras Gustavo Hornos se manifestó en disidencia, modificó dos de los requisitos que regían la prisión domiciliaria de Cristina Fernández de Kirchner en el departamento de San José 1111.",
           "Los jueces argumentaron que, desde el inicio de la ejecución de la pena en junio 2024, han transcurrido un año y medio sin registrarse incumplimientos de las obligaciones establecidas."
         ],
-        "generated": "2026-12-20T02:33:57.400139+00:00"
+        "generated": "2026-12-20T03:03:35.964245+00:00"
       },
-      "apariciones": 19,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 20,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     },
     {
@@ -673,10 +673,10 @@
           "*El proyecto de presupuesto para el próximo año fue aprobado en la Cámara Alta con 44 votos positivos, 27 negativos y una abstención, y ahora debe volver al Congreso de Diputados para su ratificación.* El Senado dio luz verde al Presupuesto Nacional 2027, una de las prioridades del gobierno de Javier Milei, que incluye la suspensión de las PASO y la Ley Malvinas. El dictamen, votado este jueves, se enviará nuevamente a la Cámara de Diputados para que se confirmen los cambios acordados en los fondos destinados a las universidades públicas.",
           "Resultados de la votación y apoyos políticos El proyecto recibió 44 votos afirmativos, 27 en contra y una abstención. Además del bloque de La Libertad Avanza, lo respaldaron la UCR, el PRO, Movimiento por Misiones, Independencia, Provincias Unidas, Convicción Federal y Despierta Chubut."
         ],
-        "generated": "2026-12-20T02:33:57.971051+00:00"
+        "generated": "2026-12-20T03:03:36.770064+00:00"
       },
-      "apariciones": 36,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 37,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     },
     {
@@ -702,10 +702,10 @@
           "Generales EL CONGRESO NACIONAL DEJÒ APROBADA LA SUSPENSIÒN DE LAS ELECCIONES PASO. Por admin - 17 diciembre, 2026 0 6 Facebook Twitter Pinterest WhatsApp Caba.- El Congreso suspendió las PASO y avanzó con cambios en el sistema electoral. Con 139 votos a favor, 113 en contra y 1 abstención, el gobierno logró suspender las Primarias para las próximas elecciones.",
           "La iniciativa incluye modificaciones en el financiamiento de las campañas, la publicidad política y los requisitos para constituir y mantener a los partidos políticos. El oficialismo logró su objetivo tras un largo debate y con chicanas por parte de legisladores de todos los espacios. Acompañaron al gobierno los bloques del PRO, la UCR, el MID, Provincias Unidas, Producción y Trabajo, La Neuquinidad y Argentina Federal."
         ],
-        "generated": "2026-12-20T02:33:58.478184+00:00"
+        "generated": "2026-12-20T03:03:37.261692+00:00"
       },
-      "apariciones": 94,
-      "ultima_impresion": "2026-12-20T02:30:00.385132+00:00",
+      "apariciones": 95,
+      "ultima_impresion": "2026-12-20T03:00:01.064868+00:00",
       "penalizacion": 0.0
     }
   ]
