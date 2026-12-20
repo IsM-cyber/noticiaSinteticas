@@ -1,12 +1,79 @@
 {
-  "generated_at": "2026-12-20T17:00:00.594184+00:00",
+  "generated_at": "2026-12-20T17:30:00.917384+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "musica danza color realiza apertura temporada domingo peatonal",
+      "title": "Con música, danza y color se realiza la Apertura de la Temporada este domingo en la peatonal",
+      "score": 2.189,
+      "sources_count": 2,
+      "first_seen": "2026-12-20T14:45:45+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/17-12-FOTO-avance-mural-peatonal-1.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Con música, danza y color se realiza la Apertura de la Temporada este domingo en la peatonal",
+          "url": "https://tsnnecochea.com.ar/generales/conmusica-danza-y-color-se-realiza-la-apertura-de-la-temporada-este-domingo-en-la-peatonal-245510/",
+          "published_at": "2026-12-20T17:04:17+00:00",
+          "first_seen": "2026-12-20T17:30:00.917384+00:00",
+          "category": "inauguración de la temporada",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/17-12-FOTO-avance-mural-peatonal-1.webp"
+        },
+        {
+          "portal": "Necochea News",
+          "title": "Apertura de la Temporada 2026/27: música, artistas y actividades este domingo en la Peatonal 83",
+          "url": "https://necocheanews.com.ar/apertura-de-la-temporada-2026-27-musica-artistas-y-actividades-este-domingo-en-la-peatonal-83/",
+          "published_at": "2026-12-20T14:45:45+00:00",
+          "first_seen": "2026-12-20T15:00:00.753608+00:00",
+          "category": "LOCALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | inauguración de la temporada | Verano Con música, danza y color se realiza la Apertura de la Temporada este domingo en la peatonal Convocan a vecinos y turistas a participar y a todos los comerciantes también para que se sumen y a los artistas que son parte de esta peatonal durante todo el verano Por Redacción TSN 20/12/2026 · 02:04 PM Agregar TSN Necochea en La Secretaría de Turismo y Desarrollo Productivo, a cargo de Silvia Jensen, palpita la llegada del verano y convoca a vecinos, comerciantes, artistas y turistas a sumarse a la apertura de la Temporada 2026/27, que tendrá lugar este domingo 20, desde las 18, en la Peatonal 83, entre las calles 2 y 6 . El acto oficial contará con el tradicional corte de cinta, encabezado por el intendente municipal, Dr.",
+          "Arturo Rojas, y la bendición del párroco de Nuestra Señora de Lourdes de Necochea, Pablo Boldrini."
+        ],
+        "generated": "2026-12-20T17:30:57.291367+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00"
+    },
+    {
+      "key": "murio luis landriscina 91 anos mismo dia cumpleanos",
+      "title": "Murió Luis Landriscina a los 91 años, el mismo día de su cumpleaños",
+      "score": 0.758,
+      "sources_count": 1,
+      "first_seen": "2026-12-20T14:10:44+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Murió Luis Landriscina a los 91 años, el mismo día de su cumpleaños",
+          "url": "https://necocheanews.com.ar/fallece-a-los-91-anos-el-humorista-luis-landriscina-en-su-cumpleanos/",
+          "published_at": "2026-12-20T14:10:44+00:00",
+          "first_seen": "2026-12-20T17:30:00.917384+00:00",
+          "category": "ESPECTACULOS",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La familia confirmó el deceso del reconocido cuentista chaqueño a través de Instagram y anunció el velatorio para el domingo 20 de diciembre. Luis Landriscina murió el sábado 19 de diciembre, el mismo día en que cumplía 91 años. Sus familiares comunicaron la noticia en la cuenta oficial del artista en Instagram, expresando su profundo dolor y agradeciendo las muestras de cariño recibidas.",
+          "En la publicación también incluyeron la frase “Intentando siempre sonrisas en el día de su natalicio, cerrando el cuento de su vida”. El comunicado indicó que la despedida se realizará el domingo 20 de diciembre y que en breve se informará el lugar del velorio. Nacido el 19 de diciembre de 1935 en Colonia Baranda, Chaco, bajo el nombre de Luigi Landriscina, el humorista se hizo conocido por sus relatos sobre personajes populares, costumbres regionales y situaciones cotidianas."
+        ],
+        "generated": "2026-12-20T17:32:01.969692+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00"
+    },
+    {
       "key": "asado 100 cerdo cuesta casi mitad uno vacuno fiestas",
       "title": "Un asado 100% de cerdo cuesta casi la mitad que uno vacuno en estas Fiestas",
-      "score": 1.126,
+      "score": 0.594,
       "sources_count": 1,
       "first_seen": "2026-12-20T16:13:56+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/1797783209655-scaled.webp",
@@ -26,45 +93,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | asado Un asado 100% de cerdo cuesta casi la mitad que uno vacuno en estas Fiestas Según un informe de la Federación Porcina Argentina, elegir cortes porcinos permite ahorrar en promedio un 45,5% en la parrilla de Navidad y Año Nuevo. En mesas numerosas la brecha llega al 96,4% y las mollejas de cerdo se consiguen casi cinco veces más baratas que las vacunas.",
           "Por Redacción TSN 20/12/2026 · 01:13 PM Agregar TSN Necochea en Armar un asado íntegramente de cerdo cuesta en promedio 45,5% menos que su equivalente vacuno, según reveló un informe de la Federación Porcina Argentina (FPA) . Con esa brecha sobre la mesa, prender el fuego en Navidad y Año Nuevo ya no obliga a sacrificar medio aguinaldo y cada vez más familias se vuelcan a los cortes porcinos para sostener el ritual festivo sin desarmar el presupuesto."
         ],
-        "generated": "2026-12-20T17:01:12.784857+00:00"
+        "generated": "2026-12-20T17:30:58.386678+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 1.0
-    },
-    {
-      "key": "apertura temporada 2026 27 musica artistas actividades domingo peatonal 83",
-      "title": "Apertura de la Temporada 2026/27: música, artistas y actividades este domingo en la Peatonal 83",
-      "score": 0.138,
-      "sources_count": 1,
-      "first_seen": "2026-12-20T14:45:45+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Apertura de la Temporada 2026/27: música, artistas y actividades este domingo en la Peatonal 83",
-          "url": "https://necocheanews.com.ar/apertura-de-la-temporada-2026-27-musica-artistas-y-actividades-este-domingo-en-la-peatonal-83/",
-          "published_at": "2026-12-20T14:45:45+00:00",
-          "first_seen": "2026-12-20T15:00:00.753608+00:00",
-          "category": "LOCALES",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La Villa Balnearia dará la bienvenida al verano este domingo 20 de diciembre con una jornada de espectáculos, propuestas culturales y actividades gratuitas. La celebración comenzará a las 18 en la Peatonal 83, entre calles 2 y 6. La apertura oficial contará con el tradicional corte de cinta, encabezado por el intendente Arturo Rojas, y la bendición del párroco de Nuestra Señora de Lourdes, Pablo Boldrini.",
-          "La propuesta incluirá distintas intervenciones de artistas callejeros, juegos y sorteos. Además, habrá espectáculos musicales en el escenario ubicado en la intersección de la Peatonal 83 y Plaza San Martín. Música en vivo Durante la jornada se presentarán Litio, Juan Etchegoyen y La Rutera, banda que estará a cargo del cierre musical."
-        ],
-        "generated": "2026-12-20T17:02:13.859329+00:00"
-      },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.166
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "horas finales gobierno rua 25 anos estallido social huida presidente helicoptero",
       "title": "Las horas finales del gobierno de De la Rúa, a 25 años del estallido social y la huida del presidente en helicóptero",
-      "score": 0.135,
+      "score": 0.071,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:28:35+00:00",
       "image": null,
@@ -84,16 +122,16 @@
           "El presidente firmó su renuncia y, a las 19:52, salió de la Casa Rosada mientras la represión dejaba 39 muertos y cientos de heridos. El miércoles 19 de diciembre de 2001 la tensión social en la capital alcanzó niveles críticos. El gobierno de Fernando de la Rúa, que había reinstaurado a Domingo Cavallo como ministro de Economía, impuso el “corralito”, limitando la extracción de efectivo a 250 pesos semanales.",
           "La medida golpeó a la clase media ahorrista y avivó los piquetes y saqueos en el centro de Buenos Aires y en el conurbano. Ante la escalada de violencia, a las 22 hs el presidente anunció por cadena nacional la declaración del estado de sitio en todo el país, suspendiendo garantías constitucionales."
         ],
-        "generated": "2026-12-20T17:02:14.681429+00:00"
+        "generated": "2026-12-20T17:31:58.337382+00:00"
       },
-      "apariciones": 5,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.166
+      "apariciones": 6,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.092
     },
     {
       "key": "river boca disputaran dos finales ganar river trofeo campeones",
       "title": "River jugará dos finales contra Boca tras ganar el Trofeo de Campeones: cuáles serán y para cuándo",
-      "score": 0.074,
+      "score": 0.039,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:26:01+00:00",
       "image": null,
@@ -113,16 +151,16 @@
           "El Millonario se llevó el Trofeo de Campeones en Córdoba y ahora jugará la Supercopa Argentina y la Supercopa Internacional contra su archirrival, con fechas previstas para el primer semestre de 2027. River Plate se consagró este sábado en Córdoba al vencer a Belgrano por una contundente goleada, sumando así el Trofeo de Campeones a su palmarés. Con ese triunfo, el club se clasificó automáticamente para la Supercopa Argentina y para la Supercopa Internacional, torneos que se jugarán contra Boca Juniors.",
           "Boca llegó a la Supercopa Argentina al imponerse 3‑0 ante Platense en la final de la Copa Argentina. Además, el Xeneize clasificó a la Supercopa Internacional por haber obtenido el título de la Tabla Anual, tras una ajustada definición que le dio el primer puesto del campeonato. Aún no se han definido los horarios ni los estadios de ambas finales, pero la AFA confirmó que se disputarán en el primer semestre de 2027."
         ],
-        "generated": "2026-12-20T17:02:15.514978+00:00"
+        "generated": "2026-12-20T17:31:59.141088+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "boca presento bostero nuevo chatbot atencion socio whatsapp",
       "title": "Boca presentó a Bostero, su nuevo chatbot de atención al socio por WhatsApp",
-      "score": 0.073,
+      "score": 0.039,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:21:57+00:00",
       "image": null,
@@ -142,16 +180,16 @@
           "El club xeneíz pone a disposición de sus asociados un asistente virtual 24 horas, al que se accede enviando un mensaje al número +54 9 11 3630‑0012. Boca Juniors anunció el 15 de diciembre de 2026, a través de sus cuentas oficiales, la incorporación de “Bostero”, un chatbot basado en inteligencia artificial que funcionará por la plataforma de mensajería WhatsApp. El objetivo es ofrecer a los socios una vía digital para resolver sus consultas de forma automatizada y sin horarios limitados.",
           "Para usar el servicio, los asociados deben guardar el número +54 9 11 3630‑0012 en su agenda y enviar sus preguntas por WhatsApp; el asistente responderá de manera inmediata, cubriendo temas habituales de la gestión de socios. El avatar del chatbot es un mono caricaturesco con la camiseta de Boca y auriculares, una referencia frecuente en las redes de los hinchas."
         ],
-        "generated": "2026-12-20T17:02:16.093431+00:00"
+        "generated": "2026-12-20T17:31:59.976472+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "river plate avanza negociacion fichar nicolas tagliafico",
       "title": "River Plate avanza en la negociación para fichar a Nicolás Tagliafico",
-      "score": 0.073,
+      "score": 0.039,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:19:51+00:00",
       "image": null,
@@ -171,16 +209,16 @@
           "El club ha acordado los términos del contrato con el defensor del Olympique de Lyon, pero aún debe decidir si lo incorpora en enero o espera a junio de 2027, cuando finaliza su vínculo con el equipo francés. River Plate está trabajando para sumar a Nicolás Tagliafico, campeón del mundo y actual jugador del Olympique de Lyon, a su defensa de cara a la próxima temporada. Según informó la dirigencia, los términos del contrato ya están definidos; lo que resta es fijar la fecha de su incorporación.",
           "El cuerpo técnico, liderado por Leonardo Ponzio, contempla dos escenarios: adelantar la llegada del defensor durante el próximo mercado de pases o esperar hasta junio de 2027, cuando expira su contrato con el club francés. En la visión de Ponzio, Tagliafico no sería un lateral izquierdo, sino un segundo marcador central, lo que no interferiría con la posición de Marcos Acuña, cuyo vínculo con River se extiende hasta diciembre de 2027."
         ],
-        "generated": "2026-12-20T17:02:16.675936+00:00"
+        "generated": "2026-12-20T17:32:00.801025+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "fmi fijo condiciones eliminar cepo cambiario",
       "title": "El FMI fijó condiciones para eliminar el cepo cambiario",
-      "score": 0.073,
+      "score": 0.038,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:14:25+00:00",
       "image": null,
@@ -200,16 +238,16 @@
           "El organismo aprobó la tercera revisión del acuerdo con el gobierno de Javier Milei, habilitando un desembolso de US$ 900 millones y condicionando la eliminación definitiva del control cambiario a la consolidación de reservas y al acceso sostenible al crédito externo. El Fondo Monetario Internacional (FMI) anunció que la eliminación total del cepo cambiario en Argentina podría concretarse entre 2028 y 2030, siempre que se cumplan una serie de requisitos macroeconómicos.",
           "La decisión se dio tras aprobar la tercera revisión del programa con el gobierno de Javier Milei, lo que habilitó un nuevo desembolso cercano a los US$ 900 millones."
         ],
-        "generated": "2026-12-20T17:02:17.495485+00:00"
+        "generated": "2026-12-20T17:32:01.386532+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "encuentro funcionarios provinciales vecinos territorio justo habitat digno",
       "title": "Encuentro entre funcionarios provinciales y vecinos “Por un territorio justo y un hábitat digno”",
-      "score": 0.047,
+      "score": 0.025,
       "sources_count": 1,
       "first_seen": "2026-12-20T14:00:06+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-16.35.42.webp",
@@ -229,16 +267,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | derecho a la ciudad | En Lo de Néstor Encuentro entre funcionarios provinciales y vecinos “Por un territorio justo y un hábitat digno” Encabezaron la reunión Andrea Cáceres y Walter Gramajo. Debatieron sobre el derecho a la ciudad Por Redacción TSN 20/12/2026 · 11:00 AM Agregar TSN Necochea en En la jornada de ayer se llevó a cabo una charla debate en el Centro Cultural, Político y Social Lo de Néstor , que contó con la participación de la directora ejecutiva del Organismo Provincial de la Niñez y Adolescencia , Andrea Cáceres , y el coordinador del Colectivo Hábitat , Walter Gramajo .",
           "Bajo la consigna “Por un territorio justo y un hábitat digno” , la actividad convocó a un espacio de intercambio y reflexión centrado en el derecho a la ciudad , el acceso a un hábitat digno y el rol central de la organización comunitaria como herramienta para construir un distrito más equitativo."
         ],
-        "generated": "2026-12-20T17:01:13.872826+00:00"
+        "generated": "2026-12-20T17:30:59.290149+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.028
     },
     {
       "key": "encapuchados golpearon ataron pareja comerciantes necochea llevaron armas camioneta",
       "title": "Encapuchados golpearon y ataron a una pareja de comerciantes en Necochea: se llevaron armas y una camioneta",
-      "score": 0.047,
+      "score": 0.025,
       "sources_count": 1,
       "first_seen": "2026-12-20T13:55:37+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/05/patrullerojpg.webp",
@@ -258,16 +296,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | calle 106 | Inseguridad en Necochea Encapuchados golpearon y ataron a una pareja de comerciantes en Necochea: se llevaron armas y una camioneta El violento asalto ocurrió durante la noche en una vivienda de calle 106. Las víctimas, de 67 y 64 años, fueron sorprendidas al ingresar a su propiedad; el hombre sufrió un corte en la cabeza y debió ser hospitalizado.",
           "Por Redacción TSN 20/12/2026 · 10:55 AM Agregar TSN Necochea en ​Un violento episodio de inseguridad se registró durante la noche en una vivienda ubicada en calle 106 , donde tres delincuentes encapuchados sorprendieron a una pareja de comerciantes de 67 y 64 años en el momento en que ingresaban a su propiedad. ​Los asaltantes irrumpieron portando armas de fuego ."
         ],
-        "generated": "2026-12-20T17:01:14.979425+00:00"
+        "generated": "2026-12-20T17:31:00.381041+00:00"
       },
-      "apariciones": 7,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.05
+      "apariciones": 8,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.028
     },
     {
       "key": "rojas valoro despliegue operativo sol necochea permite nuestros turistas vecinos sientan cuidados",
       "title": "Rojas valoró el despliegue del Operativo Sol en Necochea: “Permite que nuestros turistas y vecinos se sientan más cuidados”",
-      "score": 0.024,
+      "score": 0.013,
       "sources_count": 1,
       "first_seen": "2026-12-20T13:00:28+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/18-12-FOTO-Operativo-Sol-a-Sol8-1.webp",
@@ -287,45 +325,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | Gobernadores | Discurso Rojas valoró el despliegue del Operativo Sol en Necochea: “Permite que nuestros turistas y vecinos se sientan más cuidados” También remarcó la importancia del turismo popular y el acompañamiento provincial para la temporada Por Redacción TSN 20/12/2026 · 10:00 AM Agregar TSN Necochea en El intendente Arturo Rojas se dirigió al público en la presentación del Operativo de Sol a Sol 2026/2027, encabezada por el gobernador Axel Kicillof en el sector costero de avenidas 2 y 75 En su discurso Rojas agradeció al gobernador por elegir a Necochea como sede del lanzamiento y destacó la importancia del acompañamiento provincial para afrontar una nueva temporada turística.",
           "“En Necochea cada vez que comienza una temporada hacemos un enorme esfuerzo en términos de inversión, junto con los sectores privados turísticos, para poder recibir a cada uno de los turistas."
         ],
-        "generated": "2026-12-20T17:01:44.537537+00:00"
+        "generated": "2026-12-20T17:31:25.715178+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "kicillof anuncio necochea 2027 comenzara primer tramo convertir ruta 88 autopista",
-      "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
-      "score": 0.014,
-      "sources_count": 1,
-      "first_seen": "2026-12-18T20:36:03+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
-          "url": "https://diarionq.com.ar/kicillof-anuncio-en-necochea-que-en-2027-comenzara-el-primer-tramo-para-convertir-la-ruta-88-en-autopista/",
-          "published_at": "2026-12-18T20:36:03+00:00",
-          "first_seen": "2026-12-20T16:00:00.978009+00:00",
-          "category": "La Región",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Uno de los anuncios más importantes que dejó la visita de Axel Kicillof a Necochea estuvo vinculado directamente con uno de los reclamos históricos de toda la región: la transformación de la Ruta Provincial 88. Durante su discurso en el lanzamiento del Operativo de Sol a Sol, el Gobernador confirmó que durante el primer trimestre de 2027 comenzarán los trabajos correspondientes al primer tramo de la obra para convertir la ruta en autopista.",
-          "“En el primer trimestre del año que viene vamos a estar iniciando el primer tramo de convertir en autopista la Ruta 88 provincial, tan esperada”, anunció Kicillof ante funcionarios, intendentes, representantes de las fuerzas de seguridad y vecinos. El mandatario provincial calificó el proyecto como “una inversión histórica” y vinculó directamente la construcción de la doble vía con la necesidad de reducir la gravedad de los siniestros viales."
-        ],
-        "generated": "2026-12-20T17:05:00.114264+00:00"
-      },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.55
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "video volco camion carne saquearon carga 20 minutos",
       "title": "VIDEO: Volcó un camión con carne y saquearon la carga en 20 minutos",
-      "score": 0.013,
+      "score": 0.007,
       "sources_count": 1,
       "first_seen": "2026-12-20T12:34:57+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261220_093440_Gallery.webp",
@@ -345,16 +354,45 @@
           "TSN Necochea | ‹ VOLVER | Nación | carne vacuna | Saqueo en la ruta VIDEO: Volcó un camión con carne y saquearon la carga en 20 minutos El transporte chocó contra una camioneta en la ruta y las imágenes muestran cómo los vecinos desbordaron el perímetro policial. Se llevaron los cortes envasados al vacío, los cajones y hasta las cajas antes de que retomaran las pericias. Por Redacción TSN 20/12/2026 · 09:34 AM Agregar TSN Necochea en Un camión que transportaba carne vacuna envasada al vacío chocó con una camioneta, volcó en la ruta provincial 1 , en el noreste de La Pampa, y vecinos se llevaron la carga en unos 20 minutos .",
           "This browser does not support the video element. ​​ Video: Gentileza InfoPico."
         ],
-        "generated": "2026-12-20T17:02:13.022789+00:00"
+        "generated": "2026-12-20T17:31:57.508172+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.008
+    },
+    {
+      "key": "kicillof anuncio necochea 2027 comenzara primer tramo convertir ruta 88 autopista",
+      "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
+      "score": 0.007,
+      "sources_count": 1,
+      "first_seen": "2026-12-18T20:36:03+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Kicillof anunció en Necochea que en 2027 comenzará el primer tramo para convertir la Ruta 88 en autopista",
+          "url": "https://diarionq.com.ar/kicillof-anuncio-en-necochea-que-en-2027-comenzara-el-primer-tramo-para-convertir-la-ruta-88-en-autopista/",
+          "published_at": "2026-12-18T20:36:03+00:00",
+          "first_seen": "2026-12-20T16:00:00.978009+00:00",
+          "category": "La Región",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Uno de los anuncios más importantes que dejó la visita de Axel Kicillof a Necochea estuvo vinculado directamente con uno de los reclamos históricos de toda la región: la transformación de la Ruta Provincial 88. Durante su discurso en el lanzamiento del Operativo de Sol a Sol, el Gobernador confirmó que durante el primer trimestre de 2027 comenzarán los trabajos correspondientes al primer tramo de la obra para convertir la ruta en autopista.",
+          "“En el primer trimestre del año que viene vamos a estar iniciando el primer tramo de convertir en autopista la Ruta 88 provincial, tan esperada”, anunció Kicillof ante funcionarios, intendentes, representantes de las fuerzas de seguridad y vecinos. El mandatario provincial calificó el proyecto como “una inversión histórica” y vinculó directamente la construcción de la doble vía con la necesidad de reducir la gravedad de los siniestros viales."
+        ],
+        "generated": "2026-12-20T17:34:41.022530+00:00"
+      },
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "domingo alerta amarilla tormentas necochea quequen cuando esperan lluvias",
       "title": "Domingo con alerta amarilla por tormentas en Necochea y Quequén: cuándo se esperan las lluvias",
-      "score": 0.011,
+      "score": 0.006,
       "sources_count": 2,
       "first_seen": "2026-12-19T04:29:00+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/c0a0653674dc71d3047ee5c483f6b1b4619505f9.jpg",
@@ -392,16 +430,16 @@
           "El Servicio Meteorológico Nacional mantiene vigente la alerta amarilla por tormentas para este domingo 20 de diciembre en Necochea y Quequén. Luego de las fuertes tormentas registradas durante el sábado, la inestabilidad continuará durante buena parte de la jornada, aunque el momento de mayor intensidad se espera para la tarde. Cómo estará el tiempo durante el día Para la mañana se prevé cielo mayormente nublado, con una probabilidad de precipitaciones de entre el 0% y el 10%. La temperatura rondará los 23°C y el viento soplará del noroeste entre 13 y 22 km/h.",
           "Durante la tarde las condiciones desmejorarán y se esperan tormentas fuertes. La probabilidad de precipitaciones aumentará hasta ubicarse entre el 40% y el 70%, mientras que la temperatura máxima llegará a los 26°C. Chaparrones hacia la noche Para el cierre del domingo se esperan chaparrones, con una probabilidad de lluvias de entre el 10% y el 40%."
         ],
-        "generated": "2026-12-20T17:04:57.486364+00:00"
+        "generated": "2026-12-20T17:34:38.252250+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.091
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "loberia firma convenio historico habilitar acceso cueva barrientos",
       "title": "Lobería firma un convenio histórico para habilitar el acceso a la Cueva de los Barrientos",
-      "score": 0.007,
+      "score": 0.004,
       "sources_count": 1,
       "first_seen": "2026-12-20T12:01:56+00:00",
       "image": "https://cdnartic.ar/YeRp68U9fmm3OhotvODN68Ui3fQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/loberia.webp",
@@ -421,16 +459,16 @@
           "La región y provincia Añadir como fuente en Lobería firma un convenio histórico para habilitar el acceso a la Cueva de los Barrientos La Municipalidad alcanzó un acuerdo con propietarios privados para permitir el ingreso a las sierras y poner en valor el emblemático refugio natural, estableciendo un esquema de visitas guiadas a partir de 2027. 20 de diciembre de 2026 | 09:01 Turismo.",
           "El acuerdo permitirá acceder a una nueva atracción turística en Lobería Ads La Municipalidad de Lobería concretó un acuerdo de gran relevancia para el patrimonio local al formalizar un convenio que permitirá el acceso público a las sierras del distrito. El intendente Pablo Barrena suscribió el documento junto a los propietarios del campo donde se localiza la Cueva de los Barrientos, un sitio de alto valor histórico y natural ubicado en las cercanías de la localidad de San Manuel."
         ],
-        "generated": "2026-12-20T17:01:45.176259+00:00"
+        "generated": "2026-12-20T17:31:26.379854+00:00"
       },
-      "apariciones": 10,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.008
+      "apariciones": 11,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
+      "penalizacion": 0.005
     },
     {
       "key": "gobierno loberia inicia obras infraestructura avenida san martin",
       "title": "El Gobierno de Lobería inicia obras de infraestructura en la avenida San Martín",
-      "score": 0.004,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-20T11:56:08+00:00",
       "image": "https://cdnartic.ar/icESx6RMcpTXbyWYBzt_6LJ6MKo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2024/07/municipalidad_de_loberia.jpg",
@@ -450,39 +488,10 @@
           "La región y provincia Añadir como fuente en El Gobierno de Lobería inicia obras de infraestructura en la avenida San Martín A partir del lunes 21 de diciembre, se llevarán a cabo trabajos de remodelación en el estacionamiento ubicado sobre la avenida San Martín, entre las calles Lavalle y Pueyrredón, por lo que se solicita a los vecinos evitar el estacionamiento de vehículos en la zona durante el desarrollo de las tareas. 20 de diciembre de 2026 | 08:56 Obras.",
           "Este lunes comenzarán a llevarse a cabo en la avenida San Martín | PH: Ecos Diarios Ads El Gobierno Local comenzará la obra en el estacionamiento de la avenida San Martín , específicamente en el tramo comprendido entre las calles Lavalle y Pueyrredón."
         ],
-        "generated": "2026-12-20T17:01:45.661556+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
-      "penalizacion": 0.005
-    },
-    {
-      "key": "juan martin astiz nuevo juez suma tribunal criminal",
-      "title": "Juan Martín Astiz es el nuevo juez que se suma al Tribunal en lo Criminal",
-      "score": 0.002,
-      "sources_count": 1,
-      "first_seen": "2026-12-20T12:00:37+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/07/Senado-Bonaerense-1024x683-1.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Juan Martín Astiz es el nuevo juez que se suma al Tribunal en lo Criminal",
-          "url": "https://tsnnecochea.com.ar/locales/juan-martin-astiz-es-el-nuevo-juez-que-se-suma-al-tribunal-en-los-criminal-245454/",
-          "published_at": "2026-12-20T12:00:37+00:00",
-          "first_seen": "2026-12-20T12:00:00.765363+00:00",
-          "category": "cargos",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/07/Senado-Bonaerense-1024x683-1.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | cargos | Cargos Juan Martín Astiz es el nuevo juez que se suma al Tribunal en lo Criminal Fue designado pro el Senado. También se cubrieron otros cuatro puestos Por Redacción TSN 20/12/2026 · 09:00 AM Agregar TSN Necochea en El Senado bonaerense aprobó 131 pliegos judiciales -entre ellos 5 del Departamento judicial de Necochea- para cubrir cargos de jueces, fiscales, defensores oficiales y otros funcionarios en la Justicia provincial. Se trata de una parte del paquete de designaciones que envió en las últimas semanas el gobernador Axel Kicillof.",
-          "Los nombramientos forman parte de una nómina de 265 postulantes promovidas por el Ejecutivo. La mayoría pasó el filtro de la comisión de Asuntos Constitucionales de la Cámara alta y 131, como se dijo, fueron aprobados en las últimas horas."
-        ],
-        "generated": "2026-12-20T17:02:18.673502+00:00"
+        "generated": "2026-12-20T17:31:26.863337+00:00"
       },
       "apariciones": 12,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.003
     },
     {
@@ -508,10 +517,10 @@
           "Deportes locales Añadir como fuente en Estación y Newbery definen al campeón de reserva El “Verde” y el “Aurinegro” juegan la final de vuelta 19 de diciembre de 2026 | 23:56 Ads Estación Quequén recibirá a Jorge Newbery en el Estadio Carlos Cuomo desde las 17, por el partido de vuelta de la final del campeonato de reserva. El “Verde” marcha con ventaja, tras el 2-1 conseguido en la ida en Lobería y buscará sellar el título en casa. Ads El conjunto quequenense dio un paso importante en el primer encuentro, cuando se impuso como visitante y quedó mejor posicionado de cara a la revancha.",
           "Thomás Peralta abrió el marcador para Estación, aunque Juan Valentín Gómez estableció la igualdad parcial para el equipo loberense. Más tarde, Maico García convirtió el segundo tanto del “Verde” y selló el triunfo por dos tantos contra uno. Con ese resultado, Estación Quequén tendrá la posibilidad de definir la serie en su cancha y ante su gente."
         ],
-        "generated": "2026-12-20T17:02:46.854107+00:00"
+        "generated": "2026-12-20T17:32:30.265306+00:00"
       },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 30,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -537,10 +546,10 @@
           "Deportes locales Añadir como fuente en Sur Cup: tomaron forma las finales y hoy se conoce a los campeones El torneo internacional de fútbol infanto-juvenil atraviesa su jornada decisiva 19 de diciembre de 2026 | 23:52 Ads La Sur Cup Internacional 2026 atraviesa durante la jornada de hoy los cruces finales, con el objetivo de conocer a los campeones de cada una de las categorías, luego de una intensa semana de competencia. Con el VAR como novedad, atractivos duelos definirán el título, en esta nueva edición del certamen que albergó más de 200 equipos de nueve países. Ads Las finales de la Copa de Oro En la categoría 2009, Independencia Santamarina y Selección Villense serán los protagonistas de la final.",
           "El conjunto de Santamarina superó por 2 a 0 a CM Sports Selección de Ecuador, mientras que Villense derrotó por 1 a 0 a Huracán de Necochea. Para 2010, la definición tendrá a La Armonía y Club Villa Obrera."
         ],
-        "generated": "2026-12-20T17:02:47.344157+00:00"
+        "generated": "2026-12-20T17:32:30.755005+00:00"
       },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 30,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -566,10 +575,10 @@
           "La ciudad Añadir como fuente en Entre marchas atrás, una autovía en camino y una autonomía que no se negocia Por Pedro Caracol 19 de diciembre de 2026 | 23:33 Ads —¡Hola! Ya no sabemos ni cómo salir de casa. Si anuncian lluvia, hace un calor bárbaro y si pronostican calor, llueve. El tiempo está como nuestros concejales… —¡Ya arrancaste!",
           "Ni siquiera te tomaste el café y ya estás repartiendo. —Bueno, dale, andá a pedir los cafés y te cuento… ¡Qué linda semanita tuvimos! Ads —Por cómo lo decís, me parece que voy a pedir dos dobles."
         ],
-        "generated": "2026-12-20T17:02:47.837828+00:00"
+        "generated": "2026-12-20T17:32:31.238904+00:00"
       },
-      "apariciones": 29,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 30,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -595,10 +604,10 @@
           "Comentarios Añadir como fuente en La sal no sala Maximiliano Caloni - Redacción 19 de diciembre de 2026 | 23:26 Ads La visita de Axel Kicillof a Necochea para encabezar el lanzamiento del Operativo Sol a Sol dejó algo más que una postal política y el despliegue de recursos provinciales para la temporada de verano. La ciudad fue elegida como escenario de una presentación que habitualmente se realizaba en Mar del Plata y que en los últimos años había rotado por otros destinos de la costa bonaerense.",
           "Pero, además, el gobernador llegó con un anuncio que despierta una expectativa largamente esperada en toda la región: durante el primer trimestre de 2027 comenzarían las obras para transformar en autovía el primer tramo de la Ruta Provincial 88 . Ads El anuncio, realizado en el marco del acto desarrollado en la intersección de las avenidas 2 y 75, representa un paso importante para un reclamo que lleva décadas."
         ],
-        "generated": "2026-12-20T17:02:48.323378+00:00"
+        "generated": "2026-12-20T17:32:31.728397+00:00"
       },
-      "apariciones": 30,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 31,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -624,10 +633,10 @@
           "La escuela de arquería Rama Negra realizó un balance positivo de la temporada, con nuevos participantes, importantes resultados deportivos y un crecimiento sostenido en distintas modalidades. Gastón Bávaro y Esteban Millet pasaron por los micrófonos de Zoom El Deportivo , donde repasaron los logros del año y adelantaron los proyectos para 2027. Con siete años de trayectoria, cumplidos el pasado 12 de diciembre, la Escuela de Arquería Rama Negra atraviesa un momento de crecimiento y consolidación en Necochea.",
           "La incorporación de nuevos arqueros, la participación en competencias y el desarrollo de modalidades como la arquería histórica marcaron una temporada que dejó importantes satisfacciones. Durante la entrevista, Gastón Bávaro destacó que uno de los principales objetivos de 2026 era sumar nuevos participantes a la escuela, algo que pudieron concretar."
         ],
-        "generated": "2026-12-20T17:02:50.642924+00:00"
+        "generated": "2026-12-20T17:32:34.071391+00:00"
       },
-      "apariciones": 36,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 37,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -653,10 +662,10 @@
           "La jugadora de Necochea, capitana del equipo femenino y también integrante del conjunto mixto, atraviesa un gran presente deportivo. En una entrevista con Zoom El Deportivo , contó cómo llegó a esta disciplina, el crecimiento de la actividad en la ciudad y la pasión que encontró en el deporte, que le permitió recuperar el entusiasmo por competir, compartir y disfrutar del juego. El Newcom se convirtió en mucho más que una actividad física para Marcela Pascual. Después de los 50 años, encontró en esta disciplina una nueva oportunidad para volver a sentirse deportista, disfrutar del compañerismo y experimentar nuevamente la adrenalina de la competencia.",
           "Su llegada fue casi por casualidad. Fue convocada por Paula Sabaté, quien junto a Gabriela Espinosa impulsaba la actividad en Necochea. La invitación fue simplemente probar, sin conocer demasiado sobre el deporte."
         ],
-        "generated": "2026-12-20T17:02:52.944760+00:00"
+        "generated": "2026-12-20T17:32:36.383126+00:00"
       },
-      "apariciones": 38,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 39,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -682,10 +691,10 @@
           "La ciudad de Necochea cuenta con una nueva propuesta deportiva: la primera escuela de halterofilia o levantamiento olímpico de pesas. El proyecto es impulsado por el profesor Cristian Norgaard, quien comenzó a desarrollar la actividad con un grupo de jóvenes y ya tuvo su primera experiencia competitiva en Mar del Plata. En una entrevista con Leo Menna y Hugo Miraglia, Norgaardcontó cómo nació esta iniciativa, cuáles son las características de la disciplina y los objetivos de crecimiento para el próximo año.",
           "Actualmente, la escuela trabaja con cuatro alumnas de entre 16 y 18 años, aunque la propuesta está destinada a mujeres a partir de los 12. Las deportistas llevan aproximadamente seis meses de entrenamiento y recientemente participaron de su primera competencia en Mar del Plata, donde compartieron una jornada con una escuela que cuenta con alrededor de 15 años de trayectoria."
         ],
-        "generated": "2026-12-20T17:02:55.155397+00:00"
+        "generated": "2026-12-20T17:32:38.664996+00:00"
       },
-      "apariciones": 38,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 39,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -711,10 +720,10 @@
           "El entrenador tiene prácticamente acordado su regreso al frente del equipo de La Dulce y anticipó que buscará recuperar la identidad histórica del Deportivo, fortalecer el plantel y conformar un equipo competitivo para pelear por el ascenso en 2027. Víctor Bicarelli está muy cerca de convertirse nuevamente en entrenador de Nicanor Olivera (Deportivo La Dulce) .",
           "Si bien todavía resta el anuncio oficial de la institución, el propio técnico confirmó que las conversaciones con la dirigencia están encaminadas y que el proyecto deportivo ya comenzó a tomar forma. En diálogo con el programa, Zoom El Deportivo Bicarelli dejó en claro cuál será la premisa de su trabajo: armar un equipo protagonista y conseguir el ascenso a la Primera División de la Liga Necochea de Fútbol ."
         ],
-        "generated": "2026-12-20T17:02:57.228484+00:00"
+        "generated": "2026-12-20T17:32:41.028220+00:00"
       },
-      "apariciones": 39,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 40,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     },
     {
@@ -740,10 +749,10 @@
           "Locales Política Regionales DE VISITA EN NECOCHEA, KICILLOF DEJÒ ACTIVO EL OPERATIVO «DE SOL A SOL» PARA LA TEMPORADA ESTIVAL. Por admin - 18 diciembre, 2026 0 3 Facebook Twitter Pinterest WhatsApp Necochea.- Acompañado por el Intendente Rojas, Kicillof presentó en Necochea el Operativo de Sol a Sol más grande de la historia.",
           "La Municipalidad de Necochea acompañó este viernes la presentación del Operativo de Sol a Sol 2026/2027, encabezada por el gobernador Axel Kicillof en el sector costero de avenidas 2 y 75, con la presencia del intendente Arturo Rojas , ministros provinciales, jefes comunales de la región y autoridades policiales. Durante el acto, Kicillof destacó la magnitud del dispositivo y aseguró que, pese al complejo contexto económico, la Provincia pone en marcha “el Operativo de Sol a Sol más grande” ."
         ],
-        "generated": "2026-12-20T17:04:58.200120+00:00"
+        "generated": "2026-12-20T17:34:38.950862+00:00"
       },
-      "apariciones": 83,
-      "ultima_impresion": "2026-12-20T17:00:00.594184+00:00",
+      "apariciones": 84,
+      "ultima_impresion": "2026-12-20T17:30:00.917384+00:00",
       "penalizacion": 0.0
     }
   ]
