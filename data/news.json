@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T17:30:00.376087+00:00",
+  "generated_at": "2026-12-24T18:00:00.529945+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
       "key": "navidad como funcionaran estaciones servicio necochea quequen anuncio cierre nacional",
       "title": "Navidad: cómo funcionarán las estaciones de servicio en Necochea y Quequén ante el anuncio de cierre nacional",
-      "score": 1.597,
+      "score": 1.532,
       "sources_count": 2,
       "first_seen": "2026-12-24T12:07:32+00:00",
       "image": "http://nden.com.ar/uploads/noticias/5/2026/12/20261224140636_20261127201625-empleados-y-empresarios-de-estaciones-de-servicio-avanzan-en-la-negociacion-salarial-con-expectativa-de-acuerdo-previo-a-la-proxima-audiencia.jpg",
@@ -35,16 +35,45 @@
           "El transporte público finalizará sus recorridos más temprano este jueves 24 de diciembre y retomará el servicio el viernes 25 a partir de las 7 de la mañana. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ, se dieron a conocer los horarios de los últimos servicios de colectivos en Necochea y Quequén durante la jornada de Nochebuena. Con motivo de las celebraciones navideñas, las distintas líneas del transporte urbano finalizarán sus recorridos entre las 19.20 y las 20.15, dependiendo de cada ramal. Horarios de los últimos servicios del 24 de diciembre Línea 510: 19.40 desde cabecera y 20.10 desde la playa.",
           "Línea 511: 19.30 desde cabecera y 20.15 en la playa de Quequén (Pinocho). Línea 512: 19.20 desde cabecera y 19.55 desde la estación. Línea 502: 19.30 desde cabecera y 20 desde la playa."
         ],
-        "generated": "2026-12-24T17:31:55.030014+00:00"
+        "generated": "2026-12-24T18:01:43.452780+00:00"
+      },
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 1.0
+    },
+    {
+      "key": "allanamiento positivo aprehendieron hombre recuperaron celular sustraido caso violencia familiar",
+      "title": "Allanamiento positivo: aprehendieron a un hombre y recuperaron un celular sustraído en un caso de violencia familiar",
+      "score": 1.174,
+      "sources_count": 1,
+      "first_seen": "2026-12-24T17:44:25+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/939137600_2259392617973102_9180699281891251782_n.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Allanamiento positivo: aprehendieron a un hombre y recuperaron un celular sustraído en un caso de violencia familiar",
+          "url": "https://tsnnecochea.com.ar/locales/allanamiento-positivo-aprehendieron-a-un-hombre-y-recuperaron-un-celular-sustraido-en-un-caso-de-violencia-familiar-245931/",
+          "published_at": "2026-12-24T17:44:25+00:00",
+          "first_seen": "2026-12-24T18:00:00.529945+00:00",
+          "category": "allanamiento",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/939137600_2259392617973102_9180699281891251782_n.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | allanamiento | Comisaría Segunda Allanamiento positivo: aprehendieron a un hombre y recuperaron un celular sustraído en un caso de violencia familiar En el marco de una investigación originada por un episodio de violencia en el ámbito familiar. La Justicia otorgó la correspondiente orden de allanamiento Por Redacción TSN 24/12/2026 · 02:44 PM Agregar TSN Necochea en Un allanamiento con resultado positivo permitió esclarecer un hecho de hurto, recuperar un teléfono celular sustraído y concretar la aprehensión de un hombre de 45 años en Necochea , en el marco de una investigación originada por un episodio de violencia en el ámbito familiar.",
+          "Según la información policial, las actuaciones se iniciaron tras la denuncia radicada por la mujer víctima."
+        ],
+        "generated": "2026-12-24T18:01:44.322031+00:00"
       },
       "penalizacion": 1.0,
       "apariciones": 1,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00"
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00"
     },
     {
       "key": "musica vivo sorpresas brenda llobet anticipo show",
       "title": "Música en vivo y sorpresas: Brenda Llobet anticipó su show",
-      "score": 1.217,
+      "score": 1.168,
       "sources_count": 1,
       "first_seen": "2026-12-24T16:42:39+00:00",
       "image": "https://cdnartic.ar/Hmxj-_LP5VFj-bv7FXv2OvvxbYs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/brenda_llobet.webp",
@@ -64,16 +93,16 @@
           "Ecos Radio Añadir como fuente en Música en vivo y sorpresas: Brenda Llobet anticipó su show En diálogo con Ecos Radio, la artista contó cómo será la presentación de este sábado 26 en la Sala Cultural Cholet, junto a Ladrando Fuerte, y adelantó el estreno de un videoclip 24 de diciembre de 2026 | 13:42 Ads La música en vivo, el encuentro entre artistas y la posibilidad de compartir sus canciones con el público serán parte de la propuesta que Brenda Llobet llevará este sábado 26 de diciembre a la Sala Cultural Cholet , ubicada en Plaza Rocha .",
           "La artista se presentará junto a la banda local Ladrando Fuerte , en una fecha que también incluirá el estreno de un videoclip de su primer disco, “Artificio” ."
         ],
-        "generated": "2026-12-24T17:31:55.495214+00:00"
+        "generated": "2026-12-24T18:01:44.799090+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "navidad segura defensa civil difunde recomendaciones celebrar fiestas emergencias",
       "title": "Navidad Segura: Defensa Civil difunde recomendaciones para celebrar las fiestas sin emergencias",
-      "score": 1.199,
+      "score": 1.15,
       "sources_count": 1,
       "first_seen": "2026-12-24T17:29:26+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/23-12-FOTO-ILUSTRATIVA-Alcohol-Cero-Transito.webp",
@@ -93,16 +122,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | Defensa Civil | Prevención Navidad Segura: Defensa Civil difunde recomendaciones para celebrar las fiestas sin emergencias Las pautas se difundieron bajo el lema «La prevención es el mejor regalo». También informaron números de teléfono útiles Por Redacción TSN 24/12/2026 · 02:29 PM Agregar TSN Necochea en Con el objetivo de acompañar a los vecinos durante Navidad y Año Nuevo, el área de Defensa Civil de la Municipalidad compartió una serie de pautas preventivas bajo el lema «La prevención es el mejor regalo» .",
           "La propuesta busca reducir riesgos domésticos, viales y sanitarios, recordando que la mejor celebración es sin emergencias. Entre las principales medidas difundidas se destacan: -Botiquín y preparación: tener a mano un botiquín de primeros auxilios listo ante cualquier imprevisto."
         ],
-        "generated": "2026-12-24T17:31:56.487920+00:00"
+        "generated": "2026-12-24T18:01:45.794796+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "modernizacion alumbrado publico recambiaron 1472 luminarias amplio 20 intervencion plazas parque",
       "title": "Modernización del alumbrado público: recambiaron 1472 luminarias y se amplió un 20% la intervención en plazas y el Parque",
-      "score": 1.176,
+      "score": 1.128,
       "sources_count": 1,
       "first_seen": "2026-12-24T17:15:32+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/22-06-FOTO-recambio-luminarias.webp",
@@ -121,16 +150,16 @@
         "paragraphs": [
           "TSN Necochea | ‹ VOLVER | Generales | alumbrado publico | Plan Modernización del alumbrado público: recambiaron 1472 luminarias y se amplió un 20% la intervención en plazas y el Parque La intervención se llevó adelante mediante el Fondo de Emergencia y Fortalecimiento de la Inversión Municipal (FEFIM), a partir de una planificación impulsada por la gestión del intendente Arturo Rojas Por Redacción TSN 24/12/2026 · 02:15 PM Agregar TSN Necochea en La Municipalidad de Necochea, a través de la Secretaría de Planeamiento, Obras y Servicios Públicos, completó la colocación de las 1472 luminarias LED previstas en esta etapa del plan de modernización del alumbrado público , pero además logró ampliar un 20% el alcance de la obra, incorporando otras 294 unidades que fueron destinadas a reforzar la iluminación de plazas, espacios verdes y sectores internos del Parque Miguel Lillo ."
         ],
-        "generated": "2026-12-24T17:31:57.507404+00:00"
+        "generated": "2026-12-24T18:01:46.815903+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "cuenta regresiva necochea como seguir viaje papa noel vivo chicos",
       "title": "Cuenta regresiva en Necochea: cómo seguir el viaje de Papá Noel en vivo con los más chicos",
-      "score": 1.136,
+      "score": 0.6,
       "sources_count": 1,
       "first_seen": "2026-12-24T16:50:31+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261224_134724_Gallery.webp",
@@ -150,16 +179,16 @@
           "TSN Necochea | ‹ VOLVER | Generales | Google Santa Tracker | Navidad 2026 Cuenta regresiva en Necochea: cómo seguir el viaje de Papá Noel en vivo con los más chicos Google Santa Tracker y NORAD Tracks Santa permiten rastrear el trineo minuto a minuto desde celulares, tablets o computadoras, sin necesidad de descargas ni suscripciones. Además, ofrecen juegos gratuitos y un contador de regalos.",
           "Por Redacción TSN 24/12/2026 · 01:50 PM Agregar TSN Necochea en ​Con la llegada de la Nochebuena, las familias de Necochea, Quequén y todo el país cuentan con distintas herramientas digitales para acompañar la previa navideña junto a los más chicos. Las plataformas Google Santa Tracker y NORAD Tracks Santa permiten seguir en vivo el viaje de Papá Noel por todo el mundo, consultar sus próximas paradas y acceder a actividades interactivas."
         ],
-        "generated": "2026-12-24T17:31:58.155159+00:00"
+        "generated": "2026-12-24T18:01:47.511251+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "error involuntario faustino oro recibira finalmente premio olimpia oro",
       "title": "Tras un “error involuntario”, Faustino Oro recibirá finalmente el Premio Olimpia de Oro",
-      "score": 0.719,
+      "score": 0.379,
       "sources_count": 3,
       "first_seen": "2026-12-24T09:04:03+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/ORO-oro.webp",
@@ -197,16 +226,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | ajedrez | Deporte Tras un “error involuntario”, Faustino Oro recibirá finalmente el Premio Olimpia de Oro Luego del lamentable hecho suscitado por la premiación de Leandro Paredes como deportista del año, se filtró que quien había ganado la votación había sido el niño prodigio del ajedrez y debieron darle el galardón. Por Redacción TSN 24/12/2026 · 12:07 PM Agregar TSN Necochea en El ajedrecista Faustino Oro , de solo 13 años, será premiado con el Olimpia de Oro, el cual no recibió en la última gala de las condecoraciones, a pesar de haber sido elegido ganador por el Círculo de Periodistas Deportivos.",
           "Según un comunicado oficial publicado en los últimos minutos, la entidad lamentó que haya ocurrido un error “involuntario” que llevó a que el único receptor del galardón sea el futbolista de Boca, Leandro Paredes ."
         ],
-        "generated": "2026-12-24T17:30:56.480912+00:00"
+        "generated": "2026-12-24T18:00:54.086583+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "hombre aprehendido intentar sustraer tres botellas vodka",
       "title": "Un hombre fue aprehendido tras intentar sustraer tres botellas de vodka",
-      "score": 0.631,
+      "score": 0.333,
       "sources_count": 2,
       "first_seen": "2026-12-24T12:39:30+00:00",
       "image": "https://cdnartic.ar/vDQzSwlv0pnsG8PZC6KMn6znpEs=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/detenido_por_robar_bebidas.webp",
@@ -235,16 +264,16 @@
           "Policiales Añadir como fuente en Un hombre fue aprehendido tras intentar sustraer tres botellas de vodka En el marco de las tareas de prevención del Operativo Sol a Sol 2026-2027, un hombre de 30 años fue detenido por personal policial luego de intentar robar botellas de vodka de un comercio céntrico, tras una breve persecución a pie. 24 de diciembre de 2026 | 09:39 Bebidas.",
           "Un hombre se llevó tres botellas de alcohol | PH: Internet Ads En el marco de las tareas de seguridad desplegadas por el Operativo Sol a Sol 2026-2027 , efectivos policiales lograron la aprehensión de un hombre de 30 años que intentó perpetrar un ilícito en un autoservicio de la ciudad. El procedimiento se inició a partir de un alerta recibida a través del sistema de emergencias 911, que dio aviso sobre un hecho delictivo en curso dentro del establecimiento comercial."
         ],
-        "generated": "2026-12-24T17:30:58.096471+00:00"
+        "generated": "2026-12-24T18:00:55.683499+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "murio georgina melatini referente surf adaptado argentino",
       "title": "Murió Georgina Melatini, referente del surf adaptado argentino",
-      "score": 0.611,
+      "score": 0.322,
       "sources_count": 2,
       "first_seen": "2026-12-24T13:15:21+00:00",
       "image": "https://cdnartic.ar/fjOG2Eb0qdUbwWXK1V1rgF5c770=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/murio_georgina_melatini.jpg",
@@ -273,16 +302,16 @@
           "Deportes nacionales Añadir como fuente en Murió Georgina Melatini, referente del surf adaptado argentino La deportista de 27 años, bicampeona sudamericana y medallista mundial, falleció dejando un legado de inclusión a través de su escuela Santa Surf. 24 de diciembre de 2026 | 10:15 Ads El deporte argentino atraviesa un momento de profundo dolor por la muerte de Georgina Melatini , una de las grandes referentes del surf adaptado nacional. La joven, de 27 años , había construido una trayectoria destacada dentro y fuera del agua, siendo reconocida por su calidad humana y su compromiso con la disciplina.",
           "Ads La noticia fue comunicada por la Asociación de Surf Argentina , que recordó a la atleta como un símbolo del surf nacional. Melatini nació con mielomeningocele, una malformación congénita que afecta la columna vertebral."
         ],
-        "generated": "2026-12-24T17:31:26.186798+00:00"
+        "generated": "2026-12-24T18:01:18.746346+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "papa noel cambio trineo moto salio repartir centro necochea",
       "title": "Papá Noel cambió el trineo por la moto y salió a repartir en el centro de Necochea",
-      "score": 0.604,
+      "score": 0.319,
       "sources_count": 1,
       "first_seen": "2026-12-24T16:26:26+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261224-WA0011.webp",
@@ -302,45 +331,16 @@
           "TSN Necochea | ‹ VOLVER | Locales | #PedidosYa | Postal navideña Papá Noel cambió el trineo por la moto y salió a repartir en el centro de Necochea Con su tradicional traje rojo, casco y mochila de delivery, la curiosa escena sorprendió a vecinos y transeúntes en plena víspera de Navidad. Por Redacción TSN 24/12/2026 · 01:26 PM Agregar TSN Necochea en ​Una postal tan divertida como inesperada se robó todas las miradas en pleno centro de Necochea .",
           "En la antesala de la Navidad, Papá Noel decidió dejar por un rato el trineo y los renos para subirse a una moto y sumarse al reparto de PedidosYa . ​Vestido con su clásico traje rojo y barba blanca , aunque adaptado a la normativa de tránsito con casco , se dejó ver con la característica mochila térmica de la aplicación de delivery en su espalda."
         ],
-        "generated": "2026-12-24T17:31:59.130640+00:00"
-      },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.55
-    },
-    {
-      "key": "resultados gordo navidad 2026 numeros salieron donde vendieron",
-      "title": "Resultados del Gordo de Navidad 2026: qué números salieron y dónde se vendieron",
-      "score": 0.325,
-      "sources_count": 1,
-      "first_seen": "2026-12-24T16:09:41+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261224_130927_Chrome.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Resultados del Gordo de Navidad 2026: qué números salieron y dónde se vendieron",
-          "url": "https://tsnnecochea.com.ar/generales/resultados-del-gordo-de-navidad-2026-que-numeros-salieron-y-donde-se-vendieron-245911/",
-          "published_at": "2026-12-24T16:09:41+00:00",
-          "first_seen": "2026-12-24T16:25:07.117061+00:00",
-          "category": "Gordo de Navidad 2026",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261224_130927_Chrome.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | Gordo de Navidad 2026 | Más de $2.916 millones en juego Resultados del Gordo de Navidad 2026: qué números salieron y dónde se vendieron El Instituto Provincial de Lotería y Casinos realizó el tradicional sorteo con más de $2.916 millones en premios. El 85552 encabezó la pizarra con $1.400 millones por billete entero, seguido por el 39570 y el 57999. Por Redacción TSN 24/12/2026 · 01:09 PM Agregar TSN Necochea en El tradicional sorteo del Gordo de Navidad 2026 , organizado por el Instituto Provincial de Lotería y Casinos de la Provincia de Buenos Aires, ya tiene sus números ganadores.",
-          "La extracción se realizó este miércoles 23 de diciembre a las 21 horas en el Salón de Sorteos de la sede central del organismo y se transmitió en vivo a través de YouTube. ​En esta edición, el pozo total de premios superó los $2.916.600.000 ."
-        ],
-        "generated": "2026-12-24T17:31:59.801087+00:00"
+        "generated": "2026-12-24T18:01:48.454598+00:00"
       },
       "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "concejo deliberante suspendio articulos ordenanza cuidacoches necochea",
       "title": "El Concejo Deliberante suspendió artículos de la ordenanza de los cuidacoches en Necochea",
-      "score": 0.324,
+      "score": 0.171,
       "sources_count": 1,
       "first_seen": "2026-12-24T15:11:09+00:00",
       "image": "https://cdnartic.ar/Pv46k607BZxwBwe2eC-KICmfmDU=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/01/trapitos.jpeg",
@@ -360,16 +360,16 @@
           "La ciudad Añadir como fuente en El Concejo Deliberante suspendió artículos de la ordenanza de los cuidacoches en Necochea Hasta el 31 de diciembre. El Ejecutivo podrá prorrogarla hasta 60 días hábiles. 24 de diciembre de 2026 | 12:11 Hasta fin de año.",
           "Algunos artículos de la ordenanza de cuidacoches se suspenderán, pero el Intendente podrá prorrogar. Ads El Concejo Deliberante de Necochea aprobó por unanimidad, en la sesión ordinaria del miércoles, una modificación a la Ordenanza Nº 12328/26 , que regula la actividad de los cuidacoches , también conocidos como “trapitos”. Ads La iniciativa, consensuada entre todos los bloques políticos, dispone la suspensión hasta el 31 de diciembre de 2026 del último párrafo del artículo 3º, que impedía al Departamento Ejecutivo otorgar autorizaciones en sectores alcanzados por el Sistema de Estacionamiento Medido (SEM) y dentro de un radio de 200 metros de los accesos a hospitales."
         ],
-        "generated": "2026-12-24T17:32:00.274055+00:00"
+        "generated": "2026-12-24T18:01:48.943224+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "archivo historico baneros guardavidas historia quienes cuidan nuestras playas",
       "title": "Archivo histórico - De bañeros a guardavidas: la historia de quienes cuidan nuestras playas",
-      "score": 0.311,
+      "score": 0.164,
       "sources_count": 1,
       "first_seen": "2026-12-24T14:41:52+00:00",
       "image": "https://cdnartic.ar/fpvLk8UZAZ5OH4DlwfP8Kg9DbiE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/09/raul_jauregui.webp",
@@ -389,16 +389,16 @@
           "Ecos Radio Añadir como fuente en Archivo histórico - De bañeros a guardavidas: la historia de quienes cuidan nuestras playas 24 de diciembre de 2026 | 11:41 Ads En Desde Temprano, Raúl Jáuregui nos invitó a recorrer la historia de los guardavidas en Necochea y Quequén. Desde aquellos primeros bañeros que acompañaban a los turistas en el mar, hasta la profesionalización del oficio, sus protagonistas, anécdotas y el nacimiento de la Asociación de Guardavidas.",
           "Y, como ya es un clásico, nos compartió el Bonus Track con una curiosidad de nuestra historia local: ¿por qué la localidad de Claraz lleva ese nombre? Escuchá la columna completa en el siguiente link: Ads Ads Ads Temas archivo Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
         ],
-        "generated": "2026-12-24T17:32:00.735730+00:00"
+        "generated": "2026-12-24T18:01:49.473670+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "como funcionaran colectivos nochebuena navidad",
       "title": "Cómo funcionarán los colectivos durante Nochebuena y Navidad",
-      "score": 0.31,
+      "score": 0.164,
       "sources_count": 1,
       "first_seen": "2026-12-24T14:39:36+00:00",
       "image": "https://cdnartic.ar/kwGpH2IoquIYZ9w0lC3EQd_wcYQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/06/colectivos_urbanos.webp",
@@ -418,16 +418,16 @@
           "La ciudad Añadir como fuente en Cómo funcionarán los colectivos durante Nochebuena y Navidad Las últimas salidas serán esta tarde y mañana se retomarán a las 7. 24 de diciembre de 2026 | 11:39 Horarios. Habrá servicio este 24 hasta la tardecita y retornará muy temprano el 25 Ads Con motivo de los festejos de Nochebuena y Navidad , la Compañía de Transportes Necochea dispuso modificaciones en los horarios del servicio de transporte público de pasajeros durante este jueves 24 y el viernes 25 de diciembre.",
           "Ads De acuerdo con el cronograma difundido por la empresa, las últimas unidades partirán esta tarde de sus respectivas cabeceras entre las 19.20 y las 19.40 , mientras que los primeros servicios del día de Navidad comenzarán a circular a partir de las 7. Últimos servicios del 24 En el caso de la línea 510 , la última unidad saldrá a las 19.40 de cabecera, mientras que la partida desde la zona de la playa está prevista para las 20.10."
         ],
-        "generated": "2026-12-24T17:32:01.206601+00:00"
+        "generated": "2026-12-24T18:01:49.982365+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "act fiesta papelones concejo deliberante",
       "title": "La ACT y su fiesta de papelones en el Concejo Deliberante",
-      "score": 0.209,
+      "score": 0.11,
       "sources_count": 1,
       "first_seen": "2026-12-24T13:03:07+00:00",
       "image": null,
@@ -447,16 +447,16 @@
           "Por Miguel Abálsamo Hacer papelones significa quedar en ridículo, cometer errores que te generan vergüenza propia o ajena. Papelones perdiendo por goleada, equivocando nombres, mandarnos una macana, meter la pata, etc., etc. El tema es cuando hacés papelones en una función importante, como es representar a la gente como concejal, con todo lo que conlleva: votar o dejar de votar una ordenanza, implementar proyectos que benefician o afectan a la sociedad. No es un tema menor el de las responsabilidades políticas.",
           "Por eso hay que estar preparados, no se puede improvisar. No es simplemente un juego de “buenos vecinos”. La política requiere preparación, experiencia, saber, escuchar y ser escuchado, aprender cada día."
         ],
-        "generated": "2026-12-24T17:32:03.258385+00:00"
+        "generated": "2026-12-24T18:01:52.185519+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "navidad como sera recoleccion residuos necochea quequen",
       "title": "Navidad: cómo será la recolección de residuos en Necochea y Quequén",
-      "score": 0.2,
+      "score": 0.106,
       "sources_count": 1,
       "first_seen": "2026-12-24T12:32:33+00:00",
       "image": null,
@@ -476,16 +476,16 @@
           "El servicio nocturno no se prestará durante Nochebuena, mientras que el diurno se verá interrumpido el viernes 25. Los refuerzos en la Villa Balnearia se mantendrán. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ, Adrián Ciancaglini, subdirector de Servicios Públicos de Higiene Urbana, detalló cómo funcionará la recolección de residuos domiciliarios durante las celebraciones de Navidad. El funcionario explicó que habrá modificaciones tanto en los recorridos diurnos como nocturnos, por lo que solicitó a los vecinos respetar los horarios y evitar sacar los residuos cuando no haya servicio.",
           "Recolección nocturna Jueves 24: sin servicio. Viernes 25: servicio normal. Sábado 26: sin servicio, como ocurre habitualmente."
         ],
-        "generated": "2026-12-24T17:32:05.424358+00:00"
+        "generated": "2026-12-24T18:01:54.331622+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.302
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "maria angelica bernal advirtio posible desmembramiento departamento judicial necochea regresion 40 anos",
       "title": "María Angélica Bernal advirtió sobre el posible desmembramiento del Departamento Judicial de Necochea: “Es una regresión de 40 años”",
-      "score": 0.057,
+      "score": 0.03,
       "sources_count": 1,
       "first_seen": "2026-12-24T11:49:06+00:00",
       "image": null,
@@ -505,16 +505,16 @@
           "La exjueza necochense cuestionó los proyectos legislativos que buscan modificar el mapa judicial bonaerense, denunció la falta de fundamentos técnicos y advirtió sobre las consecuencias que tendría la pérdida de autonomía judicial para toda la región. Además, destacó la reacción conjunta de las instituciones y los distintos sectores políticos locales.",
           "La doctora María Angélica Bernal , exjueza de Necochea y presidenta de la Asociación de Magistrados y Funcionarios Judiciales Jubilados y Pensionados de la provincia de Buenos Aires, en diálogo con el periodista Miguel Abálsamo, en NEC Radio 98.3 del Multimedio NQ, manifestó su profunda preocupación ante los proyectos legislativos que podrían provocar el desmembramiento del Departamento Judicial de Necochea."
         ],
-        "generated": "2026-12-24T17:32:07.138226+00:00"
+        "generated": "2026-12-24T18:01:56.504945+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.092
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "franco benedictis elegido deportista ano automovilismo cerramos ano forma increible",
       "title": "Franco De Benedictis, tras ser elegido deportista del año en automovilismo: “Cerramos el año de una forma increíble”",
-      "score": 0.057,
+      "score": 0.03,
       "sources_count": 1,
       "first_seen": "2026-12-24T11:43:17+00:00",
       "image": null,
@@ -534,16 +534,16 @@
           "El piloto necochense celebró el reconocimiento recibido en la Fiesta del Deporte, realizó un balance de su regreso a la competición después de tres años de inactividad y adelantó sus planes para 2027. Su objetivo es continuar en el Turismo Pista junto al equipo Tigre Racing. El piloto necochense Franco De Benedictis , en diálogo con el periodista Miguel Abálsamo y el Pato Miraglia, en NEC Radio 98.3 del Multimedio NQ, compartió sus sensaciones luego de ser distinguido como el deportista del año en automovilismo durante la tradicional Fiesta del Deporte, organizada por el Círculo de Periodistas Deportivos en el Club Del Valle.",
           "El automovilista agradeció el reconocimiento y destacó la importancia de una ceremonia que, año tras año, pone en valor el esfuerzo y la dedicación de los deportistas locales. “Todos los años que me ha tocado estar ternado es un honor, y ganarlo ni hablar."
         ],
-        "generated": "2026-12-24T17:32:09.120371+00:00"
+        "generated": "2026-12-24T18:01:58.502942+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.092
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "municipalidad necochea abre segunda fase licitacion obras iluminacion tres ofertas",
       "title": "La Municipalidad de Necochea abre segunda fase de licitación para obras de iluminación con tres ofertas",
-      "score": 0.046,
+      "score": 0.024,
       "sources_count": 1,
       "first_seen": "2026-12-24T09:14:58+00:00",
       "image": null,
@@ -563,16 +563,16 @@
           "Con un presupuesto de 853 millones de pesos, la licitación avanza tras la exclusión de una empresa y la presentación de tres propuestas económicas de Fe e Hijos Construcciones. La Municipalidad de Necochea realizó el 23 de diciembre la apertura de sobres correspondiente a la licitación pública destinada a ejecutar obras de iluminación en distintos sectores del distrito. El acto se llevó a cabo en la oficina central de la Secretaría de Planeamiento, Obras y Servicios Públicos y estuvo encabezado por el titular del área, Adrián Furno.",
           "El presupuesto oficial asignado a los trabajos asciende a 853 millones de pesos y se financiará con recursos provenientes de la primera cuota abonada por la venta del Complejo Casino. En la apertura del primer sobre se constató la participación de dos empresas. Construcciones, Infraestructura y Servicios S.A."
         ],
-        "generated": "2026-12-24T17:32:09.938158+00:00"
+        "generated": "2026-12-24T18:01:59.287360+00:00"
       },
-      "apariciones": 6,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.092
+      "apariciones": 7,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.05
     },
     {
       "key": "martin karadagian vuelve pantalla serie pelicula titanes",
       "title": "Martín Karadagian vuelve a la pantalla con una serie y una película de Titanes",
-      "score": 0.002,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-24T09:06:54+00:00",
       "image": null,
@@ -592,16 +592,16 @@
           "La productora reveló los proyectos que buscarán revivir a Titanes en el Ring y acercar al legendario luchador a nuevas generaciones. Zeppelin Studio Latin America confirmó que en 2027 se estrenarán dos nuevas producciones sobre el creador de Titanes en el Ring. La primera será una serie de ficción titulada “Titán, la historia de Martín Karadagian: La verdadera lucha fue afuera del ring”, que recorrerá la vida personal y profesional del hombre que convirtió la lucha libre en un espectáculo televisivo familiar.",
           "El guion está a cargo de Leonel D’Agostino, ganador de los premios Sur, Cóndor de Plata y Argentores, autor de obras como *Nieve negra* y *El viento que arrasa*. Hasta el momento no se ha anunciado quién interpretará a Karadagian ni la fecha de estreno de la serie. Paralelamente, se producirá una película animada dirigida al público infantil y familiar, con los personajes históricos de Titanes en el Ring como protagonistas."
         ],
-        "generated": "2026-12-24T17:32:10.746227+00:00"
+        "generated": "2026-12-24T18:01:59.872269+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.005
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "cristiano ronaldo conquista supercopa arabia saudita nassr llega 992 goles",
       "title": "Cristiano Ronaldo conquista la Supercopa de Arabia Saudita con Al‑Nassr y llega a 992 goles",
-      "score": 0.002,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-24T09:05:04+00:00",
       "image": null,
@@ -621,16 +621,16 @@
           "El astro portugués anotó de penal en la victoria 3‑1 sobre Al‑Ahli, sumando su 37.º título y quedando a ocho goles de la cifra de mil. Al‑Nassr se impuso por 3 a 1 a Al‑Ahli en la definición de la Supercopa de Arabia Saudita, disputada en el Estadio Internacional Jaber Al‑Ahmad de Kuwait. Rakan Khalid Al‑Ghamdi abrió el marcador para los locales, Ivan Toney empató para Al‑Ahli y, a los 72 minutos, Cristiano Ronaldo convirtió un penal que puso 2‑1 al equipo saudí.",
           "Sadio Mané amplió la ventaja y selló el triunfo. Con el tanto, Ronaldo alcanzó los 992 goles en partidos oficiales, ocho lejos de los 1 000 que persigue. El gol se suma a los 450 anotados con el Real Madrid, 146 con la selección de Portugal, 145 con el Manchester United, 101 con la Juventus y 5 con el Sporting de Lisboa, totalizando 37 títulos en su carrera."
         ],
-        "generated": "2026-12-24T17:32:11.330151+00:00"
+        "generated": "2026-12-24T18:02:00.689700+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.005
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "milei enfrento rosemblat extensa entrevista cruzo acusaciones caso andis karina milei",
       "title": "Milei enfrentó a Rosemblat en una extensa entrevista y cruzó acusaciones por el caso ANDIS y Karina Milei",
-      "score": 0.002,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-24T09:02:10+00:00",
       "image": null,
@@ -650,16 +650,16 @@
           "En una charla de más de dos horas para el streaming Gelantina, el presidente abordó la economía, la situación de los jubilados y la guerra en Oriente Medio, entre otros temas. El presidente Javier Milei concedió una entrevista de más de dos horas a Pedro Rosemblat, referente del canal de streaming Gelantina, en la Casa Rosada. Durante el diálogo, que pasó por momentos tensos, el mandatario relativizó la recesión que atraviesa el país y cargó contra Rosemblat por los ataques dirigidos a su hija Karina y a Lali Espósito, esposa del periodista.",
           "Sobre la protesta de los jubilados, Milei rechazó la acusación de represión, asegurando que “a los jubilados no se les pega”. Defendió la actuación de las fuerzas de seguridad al afirmar que “el orden es un valor” y sostuvo que “muchos de los manifestantes son jóvenes para ser jubilados”."
         ],
-        "generated": "2026-12-24T17:32:12.141107+00:00"
+        "generated": "2026-12-24T18:02:01.507642+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.005
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "vegas incorpora robotaxis autonomos aplicaciones viajes",
       "title": "Las Vegas incorpora robotaxis autónomos a las aplicaciones de viajes",
-      "score": 0.002,
+      "score": 0.001,
       "sources_count": 1,
       "first_seen": "2026-12-24T09:01:06+00:00",
       "image": null,
@@ -679,11 +679,11 @@
           "Motional puso en marcha una flota de IONIQ 5 sin conductor que circula en zonas delimitadas de la ciudad. Los usuarios pueden solicitarlos desde la app Uber sin pagar un extra. Una nueva flota de robot‑taxis autónomos comenzó a operar en Las Vegas a través de la plataforma Uber.",
           "Los vehículos, basados en el modelo IONIQ 5 y adaptados por la empresa de tecnología Motional, funcionan sin conductor ni operador de seguridad dentro del automóvil y están disponibles en las categorías UberX, Uber Electric, Uber Comfort y Uber Comfort Electric, sin que el pasajero deba pagar un cargo adicional. El servicio se activa mediante la misma aplicación de Uber; cuando se asigna un robot‑taxi la app avisa al usuario, quien puede aceptarlo o rechazarlo para esperar un automóvil convencional."
         ],
-        "generated": "2026-12-24T17:32:12.960786+00:00"
+        "generated": "2026-12-24T18:02:02.321503+00:00"
       },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
-      "penalizacion": 0.005
+      "apariciones": 12,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
+      "penalizacion": 0.003
     },
     {
       "key": "estan activas postas sanitarias zonas costa",
@@ -708,10 +708,10 @@
           "Locales Política Regionales YA ESTÀN ACTIVAS LAS POSTAS SANITARIAS EN LAS ZONAS DE LA COSTA. Por admin - 23 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Necochea.- Ya está en marcha el operativo sanitario de verano con cuatro postas de atención en la costa. El Estado municipal ya puso en marcha el operativo sanitario para la temporada de verano, con cuatro postas distribuidas estratégicamente en distintos sectores de la costa de Necochea y Quequén .",
           "Desde la Dirección de Atención Primaria de la Salud, se brindó el detalle de los puntos de atención y sus respectivos horarios de funcionamiento. Los puestos sanitarios con atención gratuita al público están ubicados en Villa Zabala, avenida 87 y avenida 2, la playa de Quequén (en la zona comprendida desde Plaza 3 de Agosto hacia la Escollera Norte) y Costa Bonita."
         ],
-        "generated": "2026-12-24T17:33:09.523944+00:00"
+        "generated": "2026-12-24T18:02:48.047272+00:00"
       },
-      "apariciones": 31,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
+      "apariciones": 32,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
       "penalizacion": 0.0
     },
     {
@@ -737,10 +737,10 @@
           "En una cobertura realizada desde el lugar, charlando con Fede Cañadas en NEC Radio 98.3 del Multimedio NQ, se conoció un robo ocurrido durante la mañana de este miércoles en un supermercado ubicado sobre calle 85, entre avenida 2 y calle 4, en la Villa Balnearia. Según relató el propietario del establecimiento, dos personas habrían ingresado al comercio y actuado de manera coordinada. Mientras una de ellas realizaba una compra, la otra habría comenzado a guardar distintos productos entre sus prendas, entre ellos relojes y otros elementos.",
           "Posteriormente se habrían retirado del lugar sin abonar la mercadería sustraída. Rápida intervención policial Una vez advertida la situación, desde el supermercado dieron aviso al 911. A los pocos minutos arribaron varios móviles policiales y los efectivos comenzaron un operativo para intentar localizar a las personas señaladas como responsables del hecho."
         ],
-        "generated": "2026-12-24T17:34:30.343593+00:00"
+        "generated": "2026-12-24T18:03:57.928358+00:00"
       },
-      "apariciones": 47,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
+      "apariciones": 48,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
       "penalizacion": 0.0
     },
     {
@@ -766,10 +766,10 @@
           "Un hombre de 41 años fue aprehendido en Necochea luego de una rápida intervención policial tras un llamado al 911 por un episodio de violencia familiar. De acuerdo con la información conocida, el sospechoso habría agredido físicamente a su pareja dentro de un domicilio de la ciudad. Al arribar al lugar, efectivos del Comando de Patrullas constataron que la mujer se encontraba junto a sus hijos y se había resguardado en la vivienda de un vecino.",
           "Ante la situación, los uniformados procedieron a la inmediata aprehensión del presunto agresor. Posteriormente, la víctima radicó la correspondiente denuncia en la Comisaría de la Mujer y la Familia. La investigación quedó a cargo de la UFI N.º 10 del Departamento Judicial Necochea, en el marco de una causa caratulada como “Lesiones agravadas por el vínculo – Ley 12.569”."
         ],
-        "generated": "2026-12-24T17:34:32.549234+00:00"
+        "generated": "2026-12-24T18:04:00.083938+00:00"
       },
-      "apariciones": 47,
-      "ultima_impresion": "2026-12-24T17:30:00.376087+00:00",
+      "apariciones": 48,
+      "ultima_impresion": "2026-12-24T18:00:00.529945+00:00",
       "penalizacion": 0.0
     }
   ]
