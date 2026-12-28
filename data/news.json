@@ -1,12 +1,108 @@
 {
-  "generated_at": "2026-12-28T03:30:01.265969+00:00",
+  "generated_at": "2026-12-28T04:00:01.025975+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "secuestraron moto necochea falta documentacion circular casco",
+      "title": "Secuestraron una moto en Necochea por falta de documentación y circular sin casco",
+      "score": 1.181,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T03:48:33+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/981467491_1588515996631549_3538327764155283944_n.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Secuestraron una moto en Necochea por falta de documentación y circular sin casco",
+          "url": "https://tsnnecochea.com.ar/locales/secuestraron-una-moto-en-necochea-por-falta-de-documentacion-y-circular-sin-casco-246166/",
+          "published_at": "2026-12-28T03:48:33+00:00",
+          "first_seen": "2026-12-28T04:00:01.025975+00:00",
+          "category": "casco",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/981467491_1588515996631549_3538327764155283944_n.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | casco | Infracciones Secuestraron una moto en Necochea por falta de documentación y circular sin casco El operativo fue realizado por personal de Tránsito en calle 84 entre 57 y 59. El conductor no contaba con seguro obligatorio ni cédula verde, y su acompañante viajaba sin casco. Por Redacción TSN 28/12/2026 · 12:48 AM Agregar TSN Necochea en Durante la jornada de este domingo, personal de Tránsito municipal procedió al secuestro de una motocicleta en el marco de un operativo de control llevado a cabo en calle 84 entre 59 y 57 , en Necochea .",
+          "Al momento de la inspección, los agentes constataron que el conductor circulaba sin el seguro obligatorio y sin la cédula verde del rodado. A estas infracciones se sumó que la persona que viajaba como acompañante no llevaba colocado el casco de seguridad correspondiente."
+        ],
+        "generated": "2026-12-28T04:01:12.373952+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00"
+    },
+    {
+      "key": "javier milei viaja estados unidos cumbre donald trump",
+      "title": "Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump",
+      "score": 1.165,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T03:38:52+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/mieli-y-trump.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump",
+          "url": "https://tsnnecochea.com.ar/nacion/javier-milei-viaja-a-estados-unidos-para-la-cumbre-con-donald-trump-246161/",
+          "published_at": "2026-12-28T03:38:52+00:00",
+          "first_seen": "2026-12-28T04:00:01.025975+00:00",
+          "category": "america",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/mieli-y-trump.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Nación | america | Relaciones bilaterales Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump El Presidente participará el martes 29 de diciembre del encuentro del Escudo de las Américas en Mar-a-Lago, según confirmó la Agencia Noticias Argentinas. Será su viaje número 21 al país norteamericano.",
+          "Por Redacción TSN 28/12/2026 · 12:38 AM Buena sintonía entre Trump y Milei. Agregar TSN Necochea en El presidente Javier Milei viajará a Estados Unidos para participar este martes 29 de diciembre de la cumbre de líderes del Escudo de las Américas convocada por su par norteamericano, Donald Trump , en su residencia de Mar-a-Lago , Palm Beach, según pudo confirmar la Agencia Noticias Argentinas ."
+        ],
+        "generated": "2026-12-28T04:01:13.111436+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00"
+    },
+    {
+      "key": "como estara tiempo lunes necochea quequen",
+      "title": "Cómo estará el tiempo este lunes en Necochea y Quequén",
+      "score": 0.697,
+      "sources_count": 1,
+      "first_seen": "2026-12-27T21:28:58+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/02/02-02-FOTO-Playa-Altas-Temperaturas.jpeg",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Cómo estará el tiempo este lunes en Necochea y Quequén",
+          "url": "https://tsnnecochea.com.ar/locales/como-estara-el-tiempo-este-lunes-en-necochea-y-quequen-21-246163/",
+          "published_at": "2026-12-28T03:46:34+00:00",
+          "first_seen": "2026-12-28T04:00:01.025975+00:00",
+          "category": "humedad",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/02/02-02-FOTO-Playa-Altas-Temperaturas.jpeg"
+        },
+        {
+          "portal": "TSN Necochea",
+          "title": "Clima en Necochea y Quequén: cómo sigue el domingo y el lunes",
+          "url": "https://tsnnecochea.com.ar/locales/clima-en-necochea-y-quequen-como-sigue-el-domingo-y-el-lunes-246140/",
+          "published_at": "2026-12-27T21:28:58+00:00",
+          "first_seen": "2026-12-27T23:30:01.275750+00:00",
+          "category": "Clima",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/FOTO-Escollera-finde-largo.jpg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | humedad | Clima Cómo estará el tiempo este lunes en Necochea y Quequén Se viene una jornada con altas temperaturas. La máxima alcanzará los 29° Por Redacción TSN 28/12/2026 · 12:46 AM Agregar TSN Necochea en Este lunes 28 de diciembre se presenta en Necochea y Quequén con condiciones meteorológicas cambiantes. El Servicio Meteorológico Nacional (SMN) prevé una jornada con un leve descenso de la temperatura y puede llover. La humedad relativa del aire se ubica en un 85 % , mientras que la presión atmosférica se mantiene alta y estable en 1014 hectopascales.",
+          "El comportamiento del tiempo a lo largo del día se estructurará de la siguiente manera: Madrugada: Temperatura de 15°C con el cielo algo nublado y Vientos del sector Norte con velocidades de hasta 41 km/h. Mañana : La temperatura subirá hasta 20 °C. , el cielo continuará algo nublado, con el viento soplando del cuadrante Noroeste a 31 km/h."
+        ],
+        "generated": "2026-12-28T04:01:43.315564+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00"
+    },
+    {
       "key": "estacion piscicultura recibio mil visitantes 2026",
       "title": "La Estación de Piscicultura recibió a más de mil visitantes durante 2026",
-      "score": 1.208,
+      "score": 0.637,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:36:57+00:00",
       "image": "https://cdnartic.ar/_plN2p9RGnAI04I4gijwWFy2YMg=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/estacion_de_piscicultura_una_singular_experiencia_educativa.webp",
@@ -26,16 +122,16 @@
           "La ciudad Añadir como fuente en La Estación de Piscicultura recibió a más de mil visitantes durante 2026 Alumnos de 14 instituciones conocieron el establecimiento 27 de diciembre de 2026 | 23:36 Estación de Piscicultura. Una singular experiencia educativa Ads La Estación de Piscicultura volvió a recibir durante este año a estudiantes y público en gene ral, luego de retomar las visitas guiadas a sus instalaciones.",
           "La propuesta despertó el interés de instituciones educativas y de ve cinos y turistas que aprovecharon las jornadas especiales organizadas durante las vacaciones de invierno. Ads De acuerdo con el balance realizado por la Secretaría de Turismo y Desarrollo Productivo de la Municipalidad de Necochea, entre septiembre y noviembre pasaron por el establecimiento 14 instituciones educativas, con la participación de aproximada mente 400 alumnos."
         ],
-        "generated": "2026-12-28T03:30:56.404592+00:00"
+        "generated": "2026-12-28T04:01:13.767961+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "controles mascotas comercios cara temporada verano",
       "title": "Controles a mascotas y comercios de cara a la temporada de verano",
-      "score": 1.203,
+      "score": 0.635,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:34:29+00:00",
       "image": "https://cdnartic.ar/nav0mx7F6WQI43ODp7_q2p1e-v4=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fundamental_es_la_labor_desarrollada_por_el_area_de_bromatologia.webp",
@@ -55,16 +151,16 @@
           "La ciudad Añadir como fuente en Controles a mascotas y comercios de cara a la temporada de verano Bromatología detalló las actuaciones ante mordeduras y maltrato animal, y los operativos de inspección previstos para los locales de Necochea y Quequén 27 de diciembre de 2026 | 23:34 Fundamental. Es la labor desarrollada por el área de Bromatología Ads JUANA FERNANDEZ CAPPI Ads Para Ecos Diarios De cara a la temporada de verano, el Municipio intensifica los controles sanitarios y de habilitación en los comercios de Necochea y Quequén, especialmente en la zona de la playa, donde se prevé la apertura de unos 300 locales.",
           "Al mismo tiempo, desde el área de Bromatología e Higiene continúan las actuaciones vinculadas con la tenencia responsable de mascotas, los casos de mordeduras y las denuncias por maltrato animal."
         ],
-        "generated": "2026-12-28T03:30:56.895939+00:00"
+        "generated": "2026-12-28T04:01:14.249563+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "analizan tres ofertas ejecutar obras iluminacion distrito",
       "title": "Analizan tres ofertas para ejecutar obras de iluminación en el distrito",
-      "score": 1.197,
+      "score": 0.631,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:30:24+00:00",
       "image": "https://cdnartic.ar/ZZQYT4nW9_Il20sA7WZ2qOXH5wo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apertura_de_los_sobres_de_los_oferentes_en_la_licitacion_publica.webp",
@@ -84,16 +180,16 @@
           "La ciudad Añadir como fuente en Analizan tres ofertas para ejecutar obras de iluminación en el distrito 27 de diciembre de 2026 | 23:30 Apertura. De los sobres de los oferentes en la licitación pública Ads La Municipalidad de Necochea realizó la apertura de sobres de la licitación pública para ejecutar obras de iluminación en distintos sectores del distrito, un procedimiento que cuenta con un presupuesto oficial de 853 millones de pesos. Ads En el acto administrativo, que se llevó a cabo en la oficina central de la Secretaría de Planeamiento, Obras y Servicios Públicos, se presentaron dos empresas intere sadas en realizar los trabajos.",
           "Sin embargo, sólo una de ellas quedó habilitada para continuar en el proceso. Se trata de Fe e Hijos Construcciones SRL, que cumplió con la documentación requerida y presentó tres propuestas económi cas alternativas, correspondientes a distintas marcas de luminarias."
         ],
-        "generated": "2026-12-28T03:30:57.389247+00:00"
+        "generated": "2026-12-28T04:01:14.728552+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "fiestas juventud convocatoria sudamericana",
       "title": "Fiestas de la Juventud con convocatoria sudamericana",
-      "score": 1.19,
+      "score": 0.627,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:26:04+00:00",
       "image": "https://cdnartic.ar/Y1b5AwUwEvvoCO-MFNiwGbJxvWE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/los_vandalos_el_conjunto_musical_llamaba_la_atencion_por_su_apariencia.webp",
@@ -113,16 +209,16 @@
           "La ciudad Añadir como fuente en Fiestas de la Juventud con convocatoria sudamericana A fines de los 60 e inicios de los 70 se realizaron tres encuentros, que durante una semana captaron a cientos de jóvenes. Música y diversión 27 de diciembre de 2026 | 23:26 “Los Vándalos”.",
           "El conjunto musical llamaba la atención por su apariencia Ads RAÚL JÁUREGUI Ads Para Ecos Diarios Hubo en el historial necochense tres Fiestas de la Juventud que, por su extensión, programación y presencias de varios puntos del país y naciones limítrofes, quedaron en el recuerdo de quienes las pudieron disfrutar. En la columna semanal de hechos del pasado necochense que se lleva a cabo en el programa radial “Desde Temprano”, por Ecos Radio, se comentaron detalles y anécdotas de estas particulares celebraciones."
         ],
-        "generated": "2026-12-28T03:30:57.871410+00:00"
+        "generated": "2026-12-28T04:01:15.200553+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "inteligencia artificial descubrio prueba nuclear fotos apolo",
       "title": "Una inteligencia artificial descubrió una prueba nuclear en fotos del Apolo 8",
-      "score": 1.169,
+      "score": 0.617,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:13:38+00:00",
       "image": "https://cdnartic.ar/QBKFeOoybFa-7-BWKDzu8dljCGo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apolo_8.jpeg",
@@ -142,16 +238,16 @@
           "El mundo Añadir como fuente en Una inteligencia artificial descubrió una prueba nuclear en fotos del Apolo 8 Un investigador utilizó tecnología de IA para identificar en archivos fotográficos de 1968 el registro de una explosión atómica realizada por China que pasó inadvertida durante décadas. 27 de diciembre de 2026 | 23:13 Ads Casi 60 años después de la misión que llevó por primera vez a seres humanos a orbitar la Luna, un investigador de inteligencia artificial identificó en archivos fotográficos un destello que coincide con una prueba nuclear realizada por China en 1968 .",
           "El hallazgo, reportado por Nitarshan Rajkumar, de la empresa Anthropic, sugiere que una cámara del Apolo 8 capturó por accidente la detonación mientras la tripulación regresaba a la Tierra."
         ],
-        "generated": "2026-12-28T03:30:58.341233+00:00"
+        "generated": "2026-12-28T04:01:15.677434+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "rio parana supero nivel evacuacion santa fe mantiene alerta region",
       "title": "El río Paraná superó el nivel de evacuación en Santa Fe y mantiene en alerta a la región",
-      "score": 1.168,
+      "score": 0.616,
       "sources_count": 1,
       "first_seen": "2026-12-28T02:12:39+00:00",
       "image": "https://cdnartic.ar/9AVB3IKfD6ovugJJuE7mHPBm_LI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/rio_parana.jpg",
@@ -171,16 +267,16 @@
           "Nacionales Añadir como fuente en El río Paraná superó el nivel de evacuación en Santa Fe y mantiene en alerta a la región El cauce alcanzó los 5,73 metros en el Puerto de Santa Fe, superando el límite crítico. Autoridades municipales trabajan en la asistencia a cientos de evacuados y refuerzan las defensas ante el avance del agua. 27 de diciembre de 2026 | 23:12 Ads A las 9 de este domingo 27 de diciembre , el cauce del río Paraná superó por tres centímetros el límite crítico al alcanzar los 5,73 metros en el Puerto de Santa Fe , según los registros de la Prefectura Naval Argentina.",
           "La tendencia creciente también afecta al río Salado, que superó el nivel de alerta en Santo Tomé y Recreo. Ads Ante este escenario, la Municipalidad de Santa Fe habilitó el Centro de Asistencia Integral Nº 3 en Colastiné Norte ."
         ],
-        "generated": "2026-12-28T03:30:58.824309+00:00"
+        "generated": "2026-12-28T04:01:16.172084+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 1.0
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.55
     },
     {
       "key": "gimnasia jorge newbery revirtieron finales respectivos campeones sexta reserva",
       "title": "Gimnasia y Jorge Newbery revirtieron sus finales y son los respectivos campeones de Sexta y Reserva",
-      "score": 0.023,
+      "score": 0.012,
       "sources_count": 1,
       "first_seen": "2026-12-27T23:19:03+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1940162.webp",
@@ -200,16 +296,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Campeones | Liga Necochea de Fútbol Gimnasia y Jorge Newbery revirtieron sus finales y son los respectivos campeones de Sexta y Reserva El Lobo le ganó un partidazo a Villa Díaz Vélez y el loberense superó a Estación Quequén en los 90 minutos y en los penales. Por Redacción TSN 27/12/2026 · 08:19 PM Agregar TSN Necochea en En un domingo de definiciones en el ámbito de la Liga Necochea de Fútbol, Gimnasia y Esgrima y Jorge Newbery de Lobería se consagraron campeones de las divisionales Sexta y Reserva, respectivamente .",
           "En Sexta, el Lobo había perdido 1-2 en la ida con Villa Díaz Vélez y esta tarde en su cancha, y con el acompañamiento de su gente, ganó un partidazo por 4-2, para completar el global por 5-4 y consagrarse como campeón."
         ],
-        "generated": "2026-12-28T03:31:26.985014+00:00"
+        "generated": "2026-12-28T04:01:39.860971+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "barrio norte nuevo campeon liga social",
       "title": "Barrio Norte es el nuevo campeón de la Liga Social",
-      "score": 0.023,
+      "score": 0.012,
       "sources_count": 1,
       "first_seen": "2026-12-27T23:06:58+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1945452.webp",
@@ -229,45 +325,16 @@
           "TSN Necochea | ‹ VOLVER | Deportes | Barrio Norte | Fútbol amateur Barrio Norte es el nuevo campeón de la Liga Social Derrotó en la final a Luz y Vida. Por Redacción TSN 27/12/2026 · 08:06 PM Agregar TSN Necochea en Barrio Norte inscribió su nombre este domingo como nuevo campeón de la Liga Social de Fútbol, al derrotar en cancha de Ministerio en la final por 2-1 a Luz y Vida . En un partido parejo, Barrio Note pudo inclinar la balanza a su favor y dejar atrás a un duro rival, para adjudicarse el Torneo Clausura .",
           "El Apertura había sido para La Vía de Juan N. Fernández, y juntos son los dos campeones del año. De esta manera, Barrio Norte se consagró campeón invicto, ya que había clasificado primero desde la zona B con tres victorias y dos empates, en cuartos de final goleó 4-1 a El Progreso; en semifinales eliminó a Centenario ganándole por 3-1 y este domingo se adjudicó el título superando a Luz y Vida."
         ],
-        "generated": "2026-12-28T03:31:27.705708+00:00"
+        "generated": "2026-12-28T04:01:40.994568+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.028
-    },
-    {
-      "key": "clima necochea quequen como sigue domingo lunes",
-      "title": "Clima en Necochea y Quequén: cómo sigue el domingo y el lunes",
-      "score": 0.02,
-      "sources_count": 1,
-      "first_seen": "2026-12-27T21:28:58+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/FOTO-Escollera-finde-largo.jpg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Clima en Necochea y Quequén: cómo sigue el domingo y el lunes",
-          "url": "https://tsnnecochea.com.ar/locales/clima-en-necochea-y-quequen-como-sigue-el-domingo-y-el-lunes-246140/",
-          "published_at": "2026-12-27T21:28:58+00:00",
-          "first_seen": "2026-12-27T23:30:01.275750+00:00",
-          "category": "Clima",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/FOTO-Escollera-finde-largo.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | Clima | Pronóstico del SMN Clima en Necochea y Quequén: cómo sigue el domingo y el lunes El último domingo del año cierra con viento en aumento y ráfagas de hasta 59 km/h, mientras que el lunes traerá un marcado ascenso térmico con una máxima de 29 °C y nubosidad variable. Por Redacción TSN 27/12/2026 · 06:28 PM Agregar TSN Necochea en ​De acuerdo con los datos actualizados del Servicio Meteorológico Nacional (SMN) , el cierre del domingo 27 de diciembre en Necochea y Quequén estará marcado por un incremento en la intensidad del viento, dando paso a un lunes más caluroso en el inicio de la última semana de 2026.",
-          "​Lo que queda del domingo ​Para la noche , el organismo oficial anticipa un cielo parcialmente nublado , una temperatura agradable que rondará los 20 °C y una probabilidad de precipitaciones del 0 % ."
-        ],
-        "generated": "2026-12-28T03:31:29.511841+00:00"
-      },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "jorge newbery loberia campeon vencio estacion igualo serie festejo penales cuomo",
       "title": "¡Jorge Newbery de Lobería es campeón! Venció a Estación, igualó la serie y festejó por penales en el Cuomo",
-      "score": 0.019,
+      "score": 0.01,
       "sources_count": 1,
       "first_seen": "2026-12-27T23:02:31+00:00",
       "image": null,
@@ -287,16 +354,16 @@
           "En una final cargada de emociones, Jorge Newbery de Lobería se consagró campeón tras vencer a Estación Quequén por 4 a 2 en la definición por penales , luego de ganar 1 a 0 en el estadio Carlos Cuomo e igualar 2 a 2 el resultado global. El Aurinegro salió decidido a revertir la serie, luego de haber caído por 2 a 1 en el encuentro de ida. Con la obligación de ganar para mantener vivas sus chances de campeonato, encontró el gol que necesitaba a través de Ulises Finamore , quien marcó el 1 a 0 que llevó la definición a los tiros desde el punto penal.",
           "Desde los doce pasos, Newbery fue más efectivo y se impuso por 4 a 2, desatando el festejo de toda la delegación loberense en cancha de Estación. De esta manera, el conjunto aurinegro logró dar vuelta una serie que había comenzado en desventaja, mostró carácter en una final decisiva y terminó celebrando una merecida consagración. Jorge Newbery es campeón."
         ],
-        "generated": "2026-12-28T03:31:32.281765+00:00"
+        "generated": "2026-12-28T04:01:45.695502+00:00"
       },
-      "apariciones": 8,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.028
+      "apariciones": 9,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.015
     },
     {
       "key": "gimnasia consagro campeon sexta partidazo villa diaz velez",
       "title": "¡Gimnasia se consagró campeón en sexta tras un partidazo ante Villa Díaz Vélez!",
-      "score": 0.01,
+      "score": 0.005,
       "sources_count": 1,
       "first_seen": "2026-12-27T22:34:39+00:00",
       "image": null,
@@ -316,16 +383,16 @@
           "En un encuentro cargado de emociones, goles y mucha intensidad, Gimnasia se quedó con el campeonato de sexta división al vencer por 4 a 2 a Villa Díaz Vélez , en una final que tuvo un cierre apasionante. El Lobo comenzó mejor y logró sacar una importante ventaja durante la primera mitad. A los 22 minutos, Alan Tobal abrió el marcador y, a los 38, Ramiro Lamas amplió la diferencia para que Gimnasia se fuera al descanso ganando 2 a 0. Pero la final todavía tenía mucho por contar.",
           "En el complemento, Villa Díaz Vélez reaccionó y fue en busca de la remontada. A los 33 minutos, Canelli descontó desde el punto penal y, apenas un minuto después, Nicolás Pecar marcó el 2 a 2, desatando la emoción y poniendo nuevamente en partido al conjunto naranja. Sin embargo, Gimnasia no se quedó atrás y respondió rápidamente."
         ],
-        "generated": "2026-12-28T03:31:34.610873+00:00"
+        "generated": "2026-12-28T04:01:48.315659+00:00"
       },
-      "apariciones": 9,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.015
+      "apariciones": 10,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
+      "penalizacion": 0.008
     },
     {
       "key": "pami cambia retiro medicamentos enero habra validacion digital dni farmacias",
       "title": "PAMI cambia el retiro de medicamentos desde el 1° de enero: habrá validación digital con DNI en farmacias",
-      "score": 0.003,
+      "score": 0.002,
       "sources_count": 1,
       "first_seen": "2026-12-27T21:38:44+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/05/pami.jpg",
@@ -345,69 +412,11 @@
           "TSN Necochea | ‹ VOLVER | Locales | DNI | Nuevo sistema desde enero PAMI cambia el retiro de medicamentos desde el 1° de enero: habrá validación digital con DNI en farmacias La medida, establecida por el Ministerio de Salud de la Nación, obliga a registrar el documento de quien retire los remedios ya sea el afiliado o un tercero autorizado e inicia la eliminación gradual de los troqueles en papel. Habrá convivencia con el sistema anterior hasta el 30 de junio de 2027 y no cambian los descuentos vigentes.",
           "Por Redacción TSN 27/12/2026 · 06:38 PM Agregar TSN Necochea en A partir del 1° de enero de 2027 , el PAMI pondrá en marcha en todo el país un nuevo sistema de validación digital para el retiro de medicamentos . La medida obligará a las farmacias a registrar el DNI de la persona que retire físicamente los envases sea el titular o un tercero autorizado e iniciará la eliminación gradual de los troqueles y comprobantes en papel ."
         ],
-        "generated": "2026-12-28T03:31:28.419519+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.005
-    },
-    {
-      "key": "identificaron sargento bonaerense murio vuelco patrullero",
-      "title": "Identificaron a la sargento de la Bonaerense que murió tras el vuelco de un patrullero",
-      "score": 0.002,
-      "sources_count": 1,
-      "first_seen": "2026-12-27T21:17:24+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_181339_Chrome.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Identificaron a la sargento de la Bonaerense que murió tras el vuelco de un patrullero",
-          "url": "https://tsnnecochea.com.ar/zona/identificaron-a-la-sargento-de-la-bonaerense-que-murio-tras-el-vuelco-de-un-patrullero-246137/",
-          "published_at": "2026-12-27T21:17:24+00:00",
-          "first_seen": "2026-12-27T21:30:01.362558+00:00",
-          "category": "Accidente fatal",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_181339_Chrome.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Zona | Accidente fatal | Fatalidad Identificaron a la sargento de la Bonaerense que murió tras el vuelco de un patrullero Se trata de Temis Carracedo, una efectiva oriunda de Tres Arroyos que integraba el Comando de Patrullas Norte. El choque ocurrió esta madrugada en La Rioja y Belgrano, mientras acudía a una emergencia. Los test de alcoholemia dieron negativo.",
-          "Por Redacción TSN 27/12/2026 · 06:17 PM Agregar TSN Necochea en ​La muerte de una mujer policía en un violento choque ocurrido durante la madrugada de este domingo conmocionó a la fuerza bonaerense. La víctima fue identificada como Temis Carracedo, sargento trans oriunda de Tres Arroyos que se desempeñaba en el Comando de Patrullas Norte y que perdió la vida mientras cumplía servicio. ​Tras conocerse su fallecimiento, sus compañeros la despidieron con sentidos mensajes e imágenes en las redes sociales, donde recordaron su trayectoria en la institución."
-        ],
-        "generated": "2026-12-28T03:31:30.205776+00:00"
+        "generated": "2026-12-28T04:01:41.816387+00:00"
       },
       "apariciones": 12,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.003
-    },
-    {
-      "key": "murio policia choque movil auto",
-      "title": "Murió una policía tras un choque entre un móvil y un auto",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-27T18:12:01+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261227-WA0009.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Murió una policía tras un choque entre un móvil y un auto",
-          "url": "https://tsnnecochea.com.ar/zona/murio-una-policia-tras-un-choque-entre-un-movil-y-un-auto-246133/",
-          "published_at": "2026-12-27T18:12:01+00:00",
-          "first_seen": "2026-12-27T18:30:01.390538+00:00",
-          "category": "accidente de tránsito",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG-20261227-WA0009.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Zona | accidente de tránsito | Choque fatal Murió una policía tras un choque entre un móvil y un auto La sargento fue trasladada inconsciente al hospital, pero falleció horas después. Una compañera también sufrió lesiones y la causa se investiga como homicidio culposo.",
-          "Por Redacción TSN 27/12/2026 · 03:12 PM Agregar TSN Necochea en ​Un trágico accidente de tránsito ocurrido este domingo 27 de diciembre en Mar del Plata terminó con la vida de una sargento de la Policía Bonaerense y dejó a otra oficial lesionada. ​El siniestro se produjo en la intersección de Belgrano y Diagonal Pueyrredón , cuando un automóvil Ford Fiesta , conducido por una mujer de 33 años, colisionó con un móvil policial Fiat Titano perteneciente al Comando de Patrullas Norte."
-        ],
-        "generated": "2026-12-28T03:32:02.447164+00:00"
-      },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
-      "penalizacion": 0.0
     },
     {
       "key": "rosca politica necochense",
@@ -432,10 +441,10 @@
           "Por Miguel Abálsamo Nicolás Maquiavelo, en su obra El príncipe , escrita hace más de 500 años, dejó desde Florencia al mundo entero una enseñanza sobre la política que ningún dirigente debería dejar de leer. En pocas páginas resumió conceptos que mantienen plena vigencia en el presente. Maquiavelo transmite en su obra la virtud de quienes triunfan en política adaptando sus acciones a los tiempos en que viven, sin vacilaciones ni ambigüedades, comprendiendo la necesidad de convivir con las circunstancias.",
           "Para Maquiavelo, la falta de control de un político suele explicarse a través de la tensión constante entre dos conceptos fundamentales: la virtud política y las circunstancias del lugar que ocupa. Un político suele perder el control cuando no logra anticiparse a los cambios, no entiende dónde está parado o no sabe adaptar su carácter."
         ],
-        "generated": "2026-12-28T03:33:48.975463+00:00"
+        "generated": "2026-12-28T04:03:50.728645+00:00"
       },
-      "apariciones": 50,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 51,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -461,10 +470,10 @@
           "Después de una jornada marcada por las tormentas, Necochea se inundó de amarillo y un arcoíris completó una postal que parecía sacada de una pintura. Desde Multimedio NQ registramos las increíbles imágenes que dejó este fenómeno durante las últimas horas del 25 de diciembre.",
           "Una vez más, nuestra ciudad demuestra que sus atardeceres nunca dejan de sorprender."
         ],
-        "generated": "2026-12-28T03:33:50.789682+00:00"
+        "generated": "2026-12-28T04:03:52.542567+00:00"
       },
-      "apariciones": 69,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 70,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -490,10 +499,10 @@
           "El esfuerzo cotidiano, la pasión por lo que hacen y el compromiso de quienes acompañan cada proceso fueron algunos de los ejes de una charla que reunió a representantes del patín artístico y la equitación en Zoom El Deportivo. Con distintas disciplinas, pero con muchos valores en común, Eliana Otero, Florencia Martín, Sofía Félix y Laura Rodríguez compartieron sus experiencias, hicieron un balance de la temporada y contaron cuáles son los desafíos que se vienen.",
           "La visita tuvo también un motivo especial: Eliana y Sofía fueron protagonistas de una temporada que tuvo su reconocimiento en la Fiesta del Deporte “Juan Alberto Poteca”, al quedarse con los premios Puente Colgante en sus respectivas disciplinas. Para Eliana, el reconocimiento fue una enorme alegría, pero también una satisfacción por todo el camino recorrido durante el año."
         ],
-        "generated": "2026-12-28T03:33:53.088663+00:00"
+        "generated": "2026-12-28T04:03:54.894489+00:00"
       },
-      "apariciones": 70,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 71,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -519,10 +528,10 @@
           "Hay historias deportivas que se construyen con talento, dedicación y resultados, pero también con vínculos que van mucho más allá de una competencia. La de Delfina Ruete y su papá, Ricky, es una de ellas. Padre e hija, entrenador y jugadora, comparten prácticamente cada momento de una carrera que comenzó hace algunos años y que hoy empieza a mostrar sus frutos en el ámbito internacional.",
           "Ambos pasaron por los micrófonos de Zoom El Deportivo, donde compartieron una charla que permitió conocer no solamente el presente deportivo de Delfina, sino también la particular relación que construyeron alrededor del tenis. Con apenas 17 años, Delfina atraviesa un momento muy especial. Recientemente ternada y ganadora de un nuevo reconocimiento deportivo, la joven valoró el premio como una recompensa al esfuerzo que realiza diariamente junto a su papá."
         ],
-        "generated": "2026-12-28T03:33:54.881094+00:00"
+        "generated": "2026-12-28T04:03:57.218938+00:00"
       },
-      "apariciones": 70,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 71,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -548,10 +557,10 @@
           "El cantante, líder de Viejas Locas e Intoxicados, fue internado de urgencia el 25 de diciembre en el Hospital Tornú de la Ciudad Autónoma de Buenos Aires tras una descompensación hipertensiva; recibió medicación intravenosa y permanece bajo seguimiento médico y judicial mientras cumple una condena de 12 años por homicidio. Pity Álvarez, de 53 años, llegó al Hospital Tornú en la madrugada del 25 de diciembre con una crisis hipertensiva que lo dejó inconsciente.",
           "El personal médico le administró tratamiento por vía intravenosa para controlar la presión arterial y, tras estabilizarse, el paciente se encuentra consciente y en condición estable. El músico está cumpliendo una condena de 12 años de prisión por el homicidio de Cristian Maximiliano Díaz, ocurrido en julio de 2018 en el barrio Samoré, Villa Lugano."
         ],
-        "generated": "2026-12-28T03:33:55.798221+00:00"
+        "generated": "2026-12-28T04:03:58.123158+00:00"
       },
-      "apariciones": 54,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 55,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -577,10 +586,10 @@
           "La Encuesta de Satisfacción Política y Opinión Pública (ESPOP) de la Universidad de San Andrés reveló también un fuerte descontento con la gestión de Javier Milei y graves dificultades económicas en los hogares. Según el estudio, el 66 % de los encuestados está insatisfecho con la dirección que toma la nación, mientras que solo el 31 % se muestra conforme. En cuanto a la gestión del presidente, la aprobación se ubicó en el 35 % y la desaprobación en el 61 %, con mayor respaldo entre los hombres (44 %) que entre las mujeres (27 %).",
           "El panorama económico resultó aún más crítico: el 74 % de los participantes llega a fin de mes o no logra cubrir sus gastos. De ese grupo, el 38 % afirma poder cumplir sus obligaciones sin poder ahorrar, el 36 % indica que el dinero no le alcanza, el 21 % ha tenido que contraer deudas y el 15 % recurrió a sus ahorros o a recortar gastos. Solo el 19 % asegura poder ahorrar."
         ],
-        "generated": "2026-12-28T03:33:56.761265+00:00"
+        "generated": "2026-12-28T04:03:59.041993+00:00"
       },
-      "apariciones": 54,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 55,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -606,10 +615,10 @@
           "Con un presupuesto de 853 millones de pesos, la licitación avanza tras la exclusión de una empresa y la presentación de tres propuestas económicas de Fe e Hijos Construcciones. La Municipalidad de Necochea realizó el 23 de diciembre la apertura de sobres correspondiente a la licitación pública destinada a ejecutar obras de iluminación en distintos sectores del distrito. El acto se llevó a cabo en la oficina central de la Secretaría de Planeamiento, Obras y Servicios Públicos y estuvo encabezado por el titular del área, Adrián Furno.",
           "El presupuesto oficial asignado a los trabajos asciende a 853 millones de pesos y se financiará con recursos provenientes de la primera cuota abonada por la venta del Complejo Casino. En la apertura del primer sobre se constató la participación de dos empresas. Construcciones, Infraestructura y Servicios S.A."
         ],
-        "generated": "2026-12-28T03:33:57.670894+00:00"
+        "generated": "2026-12-28T04:03:59.961025+00:00"
       },
-      "apariciones": 54,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 55,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -635,10 +644,10 @@
           "La productora reveló los proyectos que buscarán revivir a Titanes en el Ring y acercar al legendario luchador a nuevas generaciones. Zeppelin Studio Latin America confirmó que en 2027 se estrenarán dos nuevas producciones sobre el creador de Titanes en el Ring. La primera será una serie de ficción titulada “Titán, la historia de Martín Karadagian: La verdadera lucha fue afuera del ring”, que recorrerá la vida personal y profesional del hombre que convirtió la lucha libre en un espectáculo televisivo familiar.",
           "El guion está a cargo de Leonel D’Agostino, ganador de los premios Sur, Cóndor de Plata y Argentores, autor de obras como *Nieve negra* y *El viento que arrasa*. Hasta el momento no se ha anunciado quién interpretará a Karadagian ni la fecha de estreno de la serie. Paralelamente, se producirá una película animada dirigida al público infantil y familiar, con los personajes históricos de Titanes en el Ring como protagonistas."
         ],
-        "generated": "2026-12-28T03:33:58.638105+00:00"
+        "generated": "2026-12-28T04:04:00.612703+00:00"
       },
-      "apariciones": 54,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 55,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -664,10 +673,10 @@
           "El astro portugués anotó de penal en la victoria 3‑1 sobre Al‑Ahli, sumando su 37.º título y quedando a ocho goles de la cifra de mil. Al‑Nassr se impuso por 3 a 1 a Al‑Ahli en la definición de la Supercopa de Arabia Saudita, disputada en el Estadio Internacional Jaber Al‑Ahmad de Kuwait. Rakan Khalid Al‑Ghamdi abrió el marcador para los locales, Ivan Toney empató para Al‑Ahli y, a los 72 minutos, Cristiano Ronaldo convirtió un penal que puso 2‑1 al equipo saudí.",
           "Sadio Mané amplió la ventaja y selló el triunfo. Con el tanto, Ronaldo alcanzó los 992 goles en partidos oficiales, ocho lejos de los 1 000 que persigue. El gol se suma a los 450 anotados con el Real Madrid, 146 con la selección de Portugal, 145 con el Manchester United, 101 con la Juventus y 5 con el Sporting de Lisboa, totalizando 37 títulos en su carrera."
         ],
-        "generated": "2026-12-28T03:33:59.545503+00:00"
+        "generated": "2026-12-28T04:04:01.242439+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     },
     {
@@ -702,10 +711,10 @@
           "El Círculo de Periodistas Deportivos admitió una falla en la comunicación de los resultados y organizará una entrega especial, con cobertura de TyC Sports, para otorgar la estatuilla al ajedrecista de 13 años. El organismo confirmó que, después de la polémica generada en la gala del lunes, Faustino Oro también será galardonado con el Olimpia de Oro, premio que inicialmente quedó solo en manos del futbolista Leandro Paredes.",
           "En un comunicado, el Círculo describió la situación como “un lamentable e involuntario error” y explicó que la votación de los ganadores se realiza el mismo día de la ceremonia mediante un proceso online y confidencial. Al producirse un empate en la votación y considerando la relevancia de los méritos deportivos en distintas disciplinas, la Comisión Directiva había decidido otorgar dos estatuillas, práctica ya utilizada en ediciones anteriores."
         ],
-        "generated": "2026-12-28T03:34:02.105819+00:00"
+        "generated": "2026-12-28T04:04:04.335567+00:00"
       },
-      "apariciones": 120,
-      "ultima_impresion": "2026-12-28T03:30:01.265969+00:00",
+      "apariciones": 121,
+      "ultima_impresion": "2026-12-28T04:00:01.025975+00:00",
       "penalizacion": 0.0
     }
   ]
