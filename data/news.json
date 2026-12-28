@@ -1,369 +1,639 @@
 {
-  "generated_at": "2026-12-28T09:00:00.700881+00:00",
+  "generated_at": "2026-12-28T18:55:41.941886+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
-      "key": "secuestraron moto necochea falta documentacion circular casco",
-      "title": "Secuestraron una moto en Necochea por falta de documentación y circular sin casco",
-      "score": 0.002,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T03:48:33+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/981467491_1588515996631549_3538327764155283944_n.webp",
+      "key": "recuperaron automovil pedido secuestro activo necochea",
+      "title": "Recuperaron un automóvil con pedido de secuestro activo en Necochea",
+      "score": 1.671,
+      "sources_count": 2,
+      "first_seen": "2026-12-28T12:25:03+00:00",
+      "image": "https://cdnartic.ar/Qw9BBBAXH2746FSPLbdyb5jls38=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/auto_recuperado.webp",
       "articles": [
         {
-          "portal": "TSN Necochea",
-          "title": "Secuestraron una moto en Necochea por falta de documentación y circular sin casco",
-          "url": "https://tsnnecochea.com.ar/locales/secuestraron-una-moto-en-necochea-por-falta-de-documentacion-y-circular-sin-casco-246166/",
-          "published_at": "2026-12-28T03:48:33+00:00",
-          "first_seen": "2026-12-28T04:00:01.025975+00:00",
-          "category": "casco",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/981467491_1588515996631549_3538327764155283944_n.webp"
+          "portal": "Ecos Diarios",
+          "title": "Recuperaron un automóvil con pedido de secuestro activo en Necochea",
+          "url": "https://elecos.com.ar/recuperaron-un-automovil-con-pedido-de-secuestro-activo-en-necochea",
+          "published_at": "2026-12-28T12:25:03+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "13",
+          "image": "https://cdnartic.ar/Qw9BBBAXH2746FSPLbdyb5jls38=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/auto_recuperado.webp"
+        },
+        {
+          "portal": "Diario NQ",
+          "title": "Recuperaron un automóvil que tenía pedido de secuestro desde octubre",
+          "url": "https://diarionq.com.ar/recuperaron-un-automovil-que-tenia-pedido-de-secuestro-desde-octubre/",
+          "published_at": "2026-12-28T14:16:06+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Policiales",
+          "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | casco | Infracciones Secuestraron una moto en Necochea por falta de documentación y circular sin casco El operativo fue realizado por personal de Tránsito en calle 84 entre 57 y 59. El conductor no contaba con seguro obligatorio ni cédula verde, y su acompañante viajaba sin casco. Por Redacción TSN 28/12/2026 · 12:48 AM Agregar TSN Necochea en Durante la jornada de este domingo, personal de Tránsito municipal procedió al secuestro de una motocicleta en el marco de un operativo de control llevado a cabo en calle 84 entre 59 y 57 , en Necochea .",
-          "Al momento de la inspección, los agentes constataron que el conductor circulaba sin el seguro obligatorio y sin la cédula verde del rodado. A estas infracciones se sumó que la persona que viajaba como acompañante no llevaba colocado el casco de seguridad correspondiente."
+          "Policiales Añadir como fuente en Recuperaron un automóvil con pedido de secuestro activo en Necochea En el marco de las tareas preventivas del Operativo Sol a Sol, personal policial localizó un vehículo abandonado que presentaba un pedido de secuestro vigente por una causa de hurto iniciada en octubre pasado. 28 de diciembre de 2026 | 09:25 El auto recuperado Ads Durante el desarrollo del Operativo Sol a Sol 2026-2027 , efectivos del Comando de Patrullas lograron el hallazgo de un automóvil que se encontraba en estado de abandono.",
+          "El procedimiento se originó tras recibir una alerta a través del sistema de emergencias 911, lo que motivó el despliegue inmediato de los uniformados hacia el lugar indicado para verificar la situación del rodado. Ads Al llegar al sitio, los agentes identificaron un automóvil Suzuki Fun de color rojo ."
         ],
-        "generated": "2026-12-28T09:00:54.302241+00:00"
+        "generated": "2026-12-28T18:56:32.627549+00:00"
       },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.003
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
     },
     {
       "key": "javier milei viaja estados unidos cumbre donald trump",
-      "title": "Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump",
-      "score": 0.002,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T03:38:52+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/mieli-y-trump.webp",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump",
-          "url": "https://tsnnecochea.com.ar/nacion/javier-milei-viaja-a-estados-unidos-para-la-cumbre-con-donald-trump-246161/",
-          "published_at": "2026-12-28T03:38:52+00:00",
-          "first_seen": "2026-12-28T04:00:01.025975+00:00",
-          "category": "america",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/11/mieli-y-trump.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Nación | america | Relaciones bilaterales Javier Milei viaja a Estados Unidos para la cumbre con Donald Trump El Presidente participará el martes 29 de diciembre del encuentro del Escudo de las Américas en Mar-a-Lago, según confirmó la Agencia Noticias Argentinas. Será su viaje número 21 al país norteamericano.",
-          "Por Redacción TSN 28/12/2026 · 12:38 AM Buena sintonía entre Trump y Milei. Agregar TSN Necochea en El presidente Javier Milei viajará a Estados Unidos para participar este martes 29 de diciembre de la cumbre de líderes del Escudo de las Américas convocada por su par norteamericano, Donald Trump , en su residencia de Mar-a-Lago , Palm Beach, según pudo confirmar la Agencia Noticias Argentinas ."
-        ],
-        "generated": "2026-12-28T09:00:55.268950+00:00"
-      },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.003
-    },
-    {
-      "key": "estacion piscicultura recibio mil visitantes 2026",
-      "title": "La Estación de Piscicultura recibió a más de mil visitantes durante 2026",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:36:57+00:00",
-      "image": "https://cdnartic.ar/_plN2p9RGnAI04I4gijwWFy2YMg=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/estacion_de_piscicultura_una_singular_experiencia_educativa.webp",
+      "title": "Javier Milei viaja a Estados Unidos para participar de la cumbre Escudo de las Américas con Donald Trump",
+      "score": 1.338,
+      "sources_count": 2,
+      "first_seen": "2026-12-28T09:45:10+00:00",
+      "image": "https://cdnartic.ar/9ghkecwFxXaBxVCv_Ze5UQjE5JQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/milei_y_trump_una_alianza_que_se_fortelece_dia_a_dia.webp",
       "articles": [
         {
           "portal": "Ecos Diarios",
-          "title": "La Estación de Piscicultura recibió a más de mil visitantes durante 2026",
-          "url": "https://elecos.com.ar/la-estacion-de-piscicultura-recibio-a-mas-de-mil-visitantes-durante-2026",
-          "published_at": "2026-12-28T02:36:57+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/_plN2p9RGnAI04I4gijwWFy2YMg=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/estacion_de_piscicultura_una_singular_experiencia_educativa.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en La Estación de Piscicultura recibió a más de mil visitantes durante 2026 Alumnos de 14 instituciones conocieron el establecimiento 27 de diciembre de 2026 | 23:36 Estación de Piscicultura. Una singular experiencia educativa Ads La Estación de Piscicultura volvió a recibir durante este año a estudiantes y público en gene ral, luego de retomar las visitas guiadas a sus instalaciones.",
-          "La propuesta despertó el interés de instituciones educativas y de ve cinos y turistas que aprovecharon las jornadas especiales organizadas durante las vacaciones de invierno. Ads De acuerdo con el balance realizado por la Secretaría de Turismo y Desarrollo Productivo de la Municipalidad de Necochea, entre septiembre y noviembre pasaron por el establecimiento 14 instituciones educativas, con la participación de aproximada mente 400 alumnos."
-        ],
-        "generated": "2026-12-28T09:00:55.883850+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "controles mascotas comercios cara temporada verano",
-      "title": "Controles a mascotas y comercios de cara a la temporada de verano",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:34:29+00:00",
-      "image": "https://cdnartic.ar/nav0mx7F6WQI43ODp7_q2p1e-v4=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fundamental_es_la_labor_desarrollada_por_el_area_de_bromatologia.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Controles a mascotas y comercios de cara a la temporada de verano",
-          "url": "https://elecos.com.ar/controles-a-mascotas-y-comercios-de-cara-a-la-temporada-de-verano",
-          "published_at": "2026-12-28T02:34:29+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/nav0mx7F6WQI43ODp7_q2p1e-v4=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/fundamental_es_la_labor_desarrollada_por_el_area_de_bromatologia.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Controles a mascotas y comercios de cara a la temporada de verano Bromatología detalló las actuaciones ante mordeduras y maltrato animal, y los operativos de inspección previstos para los locales de Necochea y Quequén 27 de diciembre de 2026 | 23:34 Fundamental. Es la labor desarrollada por el área de Bromatología Ads JUANA FERNANDEZ CAPPI Ads Para Ecos Diarios De cara a la temporada de verano, el Municipio intensifica los controles sanitarios y de habilitación en los comercios de Necochea y Quequén, especialmente en la zona de la playa, donde se prevé la apertura de unos 300 locales.",
-          "Al mismo tiempo, desde el área de Bromatología e Higiene continúan las actuaciones vinculadas con la tenencia responsable de mascotas, los casos de mordeduras y las denuncias por maltrato animal."
-        ],
-        "generated": "2026-12-28T09:00:56.344405+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "analizan tres ofertas ejecutar obras iluminacion distrito",
-      "title": "Analizan tres ofertas para ejecutar obras de iluminación en el distrito",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:30:24+00:00",
-      "image": "https://cdnartic.ar/ZZQYT4nW9_Il20sA7WZ2qOXH5wo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apertura_de_los_sobres_de_los_oferentes_en_la_licitacion_publica.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Analizan tres ofertas para ejecutar obras de iluminación en el distrito",
-          "url": "https://elecos.com.ar/analizan-tres-ofertas-para-ejecutar-obras-de-iluminacion-en-el-distrito",
-          "published_at": "2026-12-28T02:30:24+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/ZZQYT4nW9_Il20sA7WZ2qOXH5wo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apertura_de_los_sobres_de_los_oferentes_en_la_licitacion_publica.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Analizan tres ofertas para ejecutar obras de iluminación en el distrito 27 de diciembre de 2026 | 23:30 Apertura. De los sobres de los oferentes en la licitación pública Ads La Municipalidad de Necochea realizó la apertura de sobres de la licitación pública para ejecutar obras de iluminación en distintos sectores del distrito, un procedimiento que cuenta con un presupuesto oficial de 853 millones de pesos. Ads En el acto administrativo, que se llevó a cabo en la oficina central de la Secretaría de Planeamiento, Obras y Servicios Públicos, se presentaron dos empresas intere sadas en realizar los trabajos.",
-          "Sin embargo, sólo una de ellas quedó habilitada para continuar en el proceso. Se trata de Fe e Hijos Construcciones SRL, que cumplió con la documentación requerida y presentó tres propuestas económi cas alternativas, correspondientes a distintas marcas de luminarias."
-        ],
-        "generated": "2026-12-28T09:00:56.800862+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "fiestas juventud convocatoria sudamericana",
-      "title": "Fiestas de la Juventud con convocatoria sudamericana",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:26:04+00:00",
-      "image": "https://cdnartic.ar/Y1b5AwUwEvvoCO-MFNiwGbJxvWE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/los_vandalos_el_conjunto_musical_llamaba_la_atencion_por_su_apariencia.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Fiestas de la Juventud con convocatoria sudamericana",
-          "url": "https://elecos.com.ar/fiestas-de-la-juventud-con-convocatoria-sudamericana",
-          "published_at": "2026-12-28T02:26:04+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/Y1b5AwUwEvvoCO-MFNiwGbJxvWE=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/los_vandalos_el_conjunto_musical_llamaba_la_atencion_por_su_apariencia.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Fiestas de la Juventud con convocatoria sudamericana A fines de los 60 e inicios de los 70 se realizaron tres encuentros, que durante una semana captaron a cientos de jóvenes. Música y diversión 27 de diciembre de 2026 | 23:26 “Los Vándalos”.",
-          "El conjunto musical llamaba la atención por su apariencia Ads RAÚL JÁUREGUI Ads Para Ecos Diarios Hubo en el historial necochense tres Fiestas de la Juventud que, por su extensión, programación y presencias de varios puntos del país y naciones limítrofes, quedaron en el recuerdo de quienes las pudieron disfrutar. En la columna semanal de hechos del pasado necochense que se lleva a cabo en el programa radial “Desde Temprano”, por Ecos Radio, se comentaron detalles y anécdotas de estas particulares celebraciones."
-        ],
-        "generated": "2026-12-28T09:00:57.279755+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "inteligencia artificial descubrio prueba nuclear fotos apolo",
-      "title": "Una inteligencia artificial descubrió una prueba nuclear en fotos del Apolo 8",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:13:38+00:00",
-      "image": "https://cdnartic.ar/QBKFeOoybFa-7-BWKDzu8dljCGo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apolo_8.jpeg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Una inteligencia artificial descubrió una prueba nuclear en fotos del Apolo 8",
-          "url": "https://elecos.com.ar/una-inteligencia-artificial-descubrio-una-prueba-nuclear-en-fotos-del-apolo-8",
-          "published_at": "2026-12-28T02:13:38+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
-          "category": "105",
-          "image": "https://cdnartic.ar/QBKFeOoybFa-7-BWKDzu8dljCGo=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/apolo_8.jpeg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El mundo Añadir como fuente en Una inteligencia artificial descubrió una prueba nuclear en fotos del Apolo 8 Un investigador utilizó tecnología de IA para identificar en archivos fotográficos de 1968 el registro de una explosión atómica realizada por China que pasó inadvertida durante décadas. 27 de diciembre de 2026 | 23:13 Ads Casi 60 años después de la misión que llevó por primera vez a seres humanos a orbitar la Luna, un investigador de inteligencia artificial identificó en archivos fotográficos un destello que coincide con una prueba nuclear realizada por China en 1968 .",
-          "El hallazgo, reportado por Nitarshan Rajkumar, de la empresa Anthropic, sugiere que una cámara del Apolo 8 capturó por accidente la detonación mientras la tripulación regresaba a la Tierra."
-        ],
-        "generated": "2026-12-28T09:00:57.743846+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "rio parana supero nivel evacuacion santa fe mantiene alerta region",
-      "title": "El río Paraná superó el nivel de evacuación en Santa Fe y mantiene en alerta a la región",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-28T02:12:39+00:00",
-      "image": "https://cdnartic.ar/9AVB3IKfD6ovugJJuE7mHPBm_LI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/rio_parana.jpg",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "El río Paraná superó el nivel de evacuación en Santa Fe y mantiene en alerta a la región",
-          "url": "https://elecos.com.ar/el-rio-parana-supero-el-nivel-de-evacuacion-en-santa-fe-y-mantiene-en-alerta-a-la-region",
-          "published_at": "2026-12-28T02:12:39+00:00",
-          "first_seen": "2026-12-28T03:00:00.934907+00:00",
+          "title": "Javier Milei viaja a Estados Unidos para participar de la cumbre Escudo de las Américas con Donald Trump",
+          "url": "https://elecos.com.ar/javier-milei-viaja-a-estados-unidos-para-participar-de-la-cumbre-escudo-de-las-americas-con-donald-trump",
+          "published_at": "2026-12-28T13:27:37+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
           "category": "nacionales",
-          "image": "https://cdnartic.ar/9AVB3IKfD6ovugJJuE7mHPBm_LI=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/rio_parana.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Nacionales Añadir como fuente en El río Paraná superó el nivel de evacuación en Santa Fe y mantiene en alerta a la región El cauce alcanzó los 5,73 metros en el Puerto de Santa Fe, superando el límite crítico. Autoridades municipales trabajan en la asistencia a cientos de evacuados y refuerzan las defensas ante el avance del agua. 27 de diciembre de 2026 | 23:12 Ads A las 9 de este domingo 27 de diciembre , el cauce del río Paraná superó por tres centímetros el límite crítico al alcanzar los 5,73 metros en el Puerto de Santa Fe , según los registros de la Prefectura Naval Argentina.",
-          "La tendencia creciente también afecta al río Salado, que superó el nivel de alerta en Santo Tomé y Recreo. Ads Ante este escenario, la Municipalidad de Santa Fe habilitó el Centro de Asistencia Integral Nº 3 en Colastiné Norte ."
-        ],
-        "generated": "2026-12-28T09:00:58.220600+00:00"
-      },
-      "apariciones": 14,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.001
-    },
-    {
-      "key": "como estara tiempo lunes necochea quequen",
-      "title": "Cómo estará el tiempo este lunes en Necochea y Quequén",
-      "score": 0.001,
-      "sources_count": 1,
-      "first_seen": "2026-12-27T21:28:58+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/02/02-02-FOTO-Playa-Altas-Temperaturas.jpeg",
-      "articles": [
-        {
-          "portal": "TSN Necochea",
-          "title": "Cómo estará el tiempo este lunes en Necochea y Quequén",
-          "url": "https://tsnnecochea.com.ar/locales/como-estara-el-tiempo-este-lunes-en-necochea-y-quequen-21-246163/",
-          "published_at": "2026-12-28T03:46:34+00:00",
-          "first_seen": "2026-12-28T04:00:01.025975+00:00",
-          "category": "humedad",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/02/02-02-FOTO-Playa-Altas-Temperaturas.jpeg"
+          "image": "https://cdnartic.ar/9ghkecwFxXaBxVCv_Ze5UQjE5JQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/milei_y_trump_una_alianza_que_se_fortelece_dia_a_dia.webp"
         },
         {
-          "portal": "TSN Necochea",
-          "title": "Clima en Necochea y Quequén: cómo sigue el domingo y el lunes",
-          "url": "https://tsnnecochea.com.ar/locales/clima-en-necochea-y-quequen-como-sigue-el-domingo-y-el-lunes-246140/",
-          "published_at": "2026-12-27T21:28:58+00:00",
-          "first_seen": "2026-12-27T23:30:01.275750+00:00",
-          "category": "Clima",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/04/FOTO-Escollera-finde-largo.jpg"
+          "portal": "Necochea News",
+          "title": "Javier Milei viajará a EE.UU. para la cumbre del Escudo de las Américas",
+          "url": "https://necocheanews.com.ar/javier-milei-viajara-a-ee-uu-para-la-cumbre-del-escudo-de-las-americas/",
+          "published_at": "2026-12-28T09:45:10+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "NACIONALES",
+          "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | humedad | Clima Cómo estará el tiempo este lunes en Necochea y Quequén Se viene una jornada con altas temperaturas. La máxima alcanzará los 29° Por Redacción TSN 28/12/2026 · 12:46 AM Agregar TSN Necochea en Este lunes 28 de diciembre se presenta en Necochea y Quequén con condiciones meteorológicas cambiantes. El Servicio Meteorológico Nacional (SMN) prevé una jornada con un leve descenso de la temperatura y puede llover. La humedad relativa del aire se ubica en un 85 % , mientras que la presión atmosférica se mantiene alta y estable en 1014 hectopascales.",
-          "El comportamiento del tiempo a lo largo del día se estructurará de la siguiente manera: Madrugada: Temperatura de 15°C con el cielo algo nublado y Vientos del sector Norte con velocidades de hasta 41 km/h. Mañana : La temperatura subirá hasta 20 °C. , el cielo continuará algo nublado, con el viento soplando del cuadrante Noroeste a 31 km/h."
+          "Nacionales Añadir como fuente en Javier Milei viaja a Estados Unidos para participar de la cumbre Escudo de las Américas con Donald Trump El presidente argentino se dirige a Florida para integrar la coalición regional tras el ataque estadounidense a una base militar en Cuba. 28 de diciembre de 2026 | 10:27 Milei y Trump, una alianza que se fortelece día a día. Ads El presidente Javier Milei viaja a Estados Unidos este lunes por la noche para participar de la cumbre de líderes del Escudo de las Américas , convocada por Donald Trump en su residencia de Mar-a-Lago, Florida.",
+          "El encuentro, que reafirma el alineamiento argentino con Washington, se llevará a cabo este martes a las 20, hora argentina. Ads La reunión ocurre tras el ataque de Estados Unidos a una base militar en La Habana , donde aviones caza arrojaron 32 bombas con el objetivo de eliminar el programa de armamento ofensivo de la isla."
         ],
-        "generated": "2026-12-28T09:01:30.866789+00:00"
+        "generated": "2026-12-28T18:56:34.684350+00:00"
       },
-      "apariciones": 12,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.003
+      "apariciones": 13,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00",
+      "penalizacion": 1.0
     },
     {
-      "key": "gimnasia jorge newbery revirtieron finales respectivos campeones sexta reserva",
-      "title": "Gimnasia y Jorge Newbery revirtieron sus finales y son los respectivos campeones de Sexta y Reserva",
-      "score": 0.0,
+      "key": "juana viale anuncio alejamiento television concluir ciclo almorzando juana",
+      "title": "Juana Viale anunció su alejamiento de la televisión tras concluir el ciclo Almorzando con Juana",
+      "score": 1.273,
       "sources_count": 1,
-      "first_seen": "2026-12-27T23:19:03+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1940162.webp",
+      "first_seen": "2026-12-28T18:40:23+00:00",
+      "image": "https://cdnartic.ar/YQ0NCSiEILbx5p8e1BNp9sVhkNk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/juana_viale.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Juana Viale anunció su alejamiento de la televisión tras concluir el ciclo Almorzando con Juana",
+          "url": "https://elecos.com.ar/juana-viale-anuncio-su-alejamiento-de-la-television-tras-concluir-el-ciclo-almorzando-con-juana",
+          "published_at": "2026-12-28T18:40:23+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/YQ0NCSiEILbx5p8e1BNp9sVhkNk=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/juana_viale.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Espectáculos y arte Añadir como fuente en Juana Viale anunció su alejamiento de la televisión tras concluir el ciclo Almorzando con Juana La conductora confirmó el fin de su programa tras seis años al frente del histórico formato y adelantó que se tomará un tiempo para definir su futuro profesional 28 de diciembre de 2026 | 15:40 Ads La conductora Juana Viale se despidió de la conducción de Almorzando con Juana tras finalizar el ciclo televisivo este domingo. Durante la emisión, la presentadora se mostró emocionada al agradecer a su familia, a su abuela Mirtha Legrand y a su productor, Nacho Viale, por la oportunidad brindada durante los seis años que estuvo al frente del formato.",
+          "Ads Al ingresar al estudio, la conductora comunicó la decisión de cerrar esta etapa. “Estamos terminando el año y hoy les quiero decir que es nuestro último programa de Almorzando con Juana."
+        ],
+        "generated": "2026-12-28T18:56:35.453042+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "pampita confirmo separacion definitiva martin pepa dos anos relacion",
+      "title": "Pampita confirmó su separación definitiva de Martín Pepa tras dos años de relación",
+      "score": 1.246,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T18:25:21+00:00",
+      "image": "https://cdnartic.ar/KL2bPKWBZTjESLQnXN3G80SL5nY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/pampita.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Pampita confirmó su separación definitiva de Martín Pepa tras dos años de relación",
+          "url": "https://elecos.com.ar/pampita-confirmo-su-separacion-definitiva-de-martin-pepa-tras-dos-anos-de-relacion",
+          "published_at": "2026-12-28T18:25:21+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/KL2bPKWBZTjESLQnXN3G80SL5nY=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/pampita.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Espectáculos y arte Añadir como fuente en Pampita confirmó su separación definitiva de Martín Pepa tras dos años de relación La modelo Carolina Ardohain puso fin a su vínculo con Martín Pepa, según confirmó su amiga Angie Balbiani, tras meses de intentos por sostener el noviazgo a distancia 28 de diciembre de 2026 | 15:25 Ads A pocos días de finalizar el 2026, se conoció la noticia de que Carolina Ardohain y Martín Pepa decidieron separarse . La confirmación llegó a través de la panelista Angie Balbiani , quien comunicó la ruptura en el programa Puro Show, emitido por El Trece. Ads Según detalló la amiga de la modelo, la separación se produjo el 6 de diciembre .",
+          "Balbiani explicó que manejaba la información desde hace semanas, pero esperó la autorización de Pampita para hacerla pública. Sobre el estado actual de la modelo, la panelista señaló: Vi la mejor versión de Carolina, hacía tiempo que no la veía de esa manera."
+        ],
+        "generated": "2026-12-28T18:56:36.644601+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "china suarez mauro icardi viajaron estados unidos recibir 2027",
+      "title": "La China Suárez y Mauro Icardi viajaron a Estados Unidos para recibir el 2027",
+      "score": 1.224,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T18:12:14+00:00",
+      "image": "https://cdnartic.ar/FFHyV7_V2R8avx8rHGxQ_p_D7-I=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/china_suarez_y_mauro_icardi.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "La China Suárez y Mauro Icardi viajaron a Estados Unidos para recibir el 2027",
+          "url": "https://elecos.com.ar/la-china-suarez-y-mauro-icardi-viajaron-a-estados-unidos-para-recibir-el-2027",
+          "published_at": "2026-12-28T18:12:14+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/FFHyV7_V2R8avx8rHGxQ_p_D7-I=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/china_suarez_y_mauro_icardi.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Espectáculos y arte Añadir como fuente en La China Suárez y Mauro Icardi viajaron a Estados Unidos para recibir el 2027 La pareja fue vista en el aeropuerto de Ezeiza antes de partir hacia el exterior para pasar Año Nuevo, en medio de la expectativa por el embarazo de la actriz 28 de diciembre de 2026 | 15:12 Ads Mauro Icardi y la China Suárez emprendieron un viaje hacia Estados Unidos para celebrar la llegada del año 2027. La pareja, que recientemente confirmó que esperan su primer hijo juntos, fue vista en el aeropuerto internacional de Ezeiza antes de abordar su vuelo.",
+          "Ads La actriz transitaría el cuarto mes de embarazo , una noticia que fue comunicada públicamente el pasado 16 de diciembre. En redes sociales, el futbolista compartió una imagen junto a su pareja con el mensaje “Mi reina, mi príncipe” , lo cual fue interpretado por sus seguidores como una referencia al sexo del bebé."
+        ],
+        "generated": "2026-12-28T18:56:37.853128+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "marcelo tinelli confirmo separacion agata lescano aseguro tema terminado",
+      "title": "Marcelo Tinelli confirmó su separación de Ágata Lescano y aseguró que es un tema terminado",
+      "score": 1.208,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T18:03:06+00:00",
+      "image": "https://cdnartic.ar/sZDhdsSJWW8sc6jdcUWSEaJsWVc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/tinelli.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Marcelo Tinelli confirmó su separación de Ágata Lescano y aseguró que es un tema terminado",
+          "url": "https://elecos.com.ar/marcelo-tinelli-confirmo-su-separacion-de-agata-lescano-y-aseguro-que-es-un-tema-terminado",
+          "published_at": "2026-12-28T18:03:06+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "104",
+          "image": "https://cdnartic.ar/sZDhdsSJWW8sc6jdcUWSEaJsWVc=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/tinelli.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Espectáculos y arte Añadir como fuente en Marcelo Tinelli confirmó su separación de Ágata Lescano y aseguró que es un tema terminado El conductor se refirió por primera vez al fin de su vínculo sentimental con la entrenadora, coincidiendo en que ambos poseen personalidades incompatibles 28 de diciembre de 2026 | 15:03 Ads Tras las declaraciones de Ágata Lescano sobre el final del vínculo sentimental, el conductor Marcelo Tinelli aseguró que para él la relación es un tema terminado. El presentador admitió que los dichos de su expareja le llamaron la atención y coincidió en que eran incompatibles.",
+          "Ads Al ser consultado sobre los motivos de la ruptura, Tinelli evitó profundizar y afirmó: Para mí es un tema terminado y siento lo mismo que ella, que somos incompatibles Por su parte, Lescano confirmó que fue ella quien decidió terminar la relación ."
+        ],
+        "generated": "2026-12-28T18:56:39.054977+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "recuperen moto robada operativo policial",
+      "title": "Recuperen una moto robada durante un operativo policial",
+      "score": 1.138,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T18:17:34+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG_20261228_151429.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "Gimnasia y Jorge Newbery revirtieron sus finales y son los respectivos campeones de Sexta y Reserva",
-          "url": "https://tsnnecochea.com.ar/deportes/gimnasia-y-jorge-newbery-revirtieron-sus-finales-y-son-los-respectivos-campeones-de-sexta-y-reserva-246152/",
-          "published_at": "2026-12-27T23:19:03+00:00",
-          "first_seen": "2026-12-27T23:30:01.275750+00:00",
-          "category": "Campeones",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1940162.webp"
+          "title": "Recuperen una moto robada durante un operativo policial",
+          "url": "https://tsnnecochea.com.ar/locales/recuperen-una-moto-robada-durante-un-operativo-policial-246236/",
+          "published_at": "2026-12-28T18:17:34+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Moto robada",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/IMG_20261228_151429.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Deportes | Campeones | Liga Necochea de Fútbol Gimnasia y Jorge Newbery revirtieron sus finales y son los respectivos campeones de Sexta y Reserva El Lobo le ganó un partidazo a Villa Díaz Vélez y el loberense superó a Estación Quequén en los 90 minutos y en los penales. Por Redacción TSN 27/12/2026 · 08:19 PM Agregar TSN Necochea en En un domingo de definiciones en el ámbito de la Liga Necochea de Fútbol, Gimnasia y Esgrima y Jorge Newbery de Lobería se consagraron campeones de las divisionales Sexta y Reserva, respectivamente .",
-          "En Sexta, el Lobo había perdido 1-2 en la ida con Villa Díaz Vélez y esta tarde en su cancha, y con el acompañamiento de su gente, ganó un partidazo por 4-2, para completar el global por 5-4 y consagrarse como campeón."
+          "TSN Necochea | ‹ VOLVER | Locales | Moto robada | Operativo Sol a Sol Recuperen una moto robada durante un operativo policial Mediante el sistema informático policial, se constató que registraba un pedido de secuestro activo Por Redacción TSN 28/12/2026 · 03:17 PM Agregar TSN Necochea en En el marco del Operativo Sol a Sol 2026-2027, personal policial del Destacamento La Dulce interceptó una motocicleta Honda XR 150 cc, de color blanco, que circulaba sin dominio colocado. Al verificar sus datos mediante el sistema informático policial, se constató que registraba un pedido de secuestro activo desde el 11 de junio del corriente año, en el marco de una causa por robo. Se procedió al secuestro del rodado, iniciándose actuaciones por encubrimiento.",
+          "Intervino la UFI N.º 4 del Fuero de Responsabilidad Penal Juvenil. MOTO ROBADA POLICIA RECUPERACIÓN Seguinos en redes"
         ],
-        "generated": "2026-12-28T09:01:27.520951+00:00"
+        "generated": "2026-12-28T18:56:40.198239+00:00"
       },
-      "apariciones": 20,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
     },
     {
-      "key": "barrio norte nuevo campeon liga social",
-      "title": "Barrio Norte es el nuevo campeón de la Liga Social",
-      "score": 0.0,
+      "key": "como funcionara recoleccion residuos festejos ano nuevo",
+      "title": "Cómo funcionará la recolección de residuos durante los festejos de Año Nuevo",
+      "score": 1.126,
       "sources_count": 1,
-      "first_seen": "2026-12-27T23:06:58+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1945452.webp",
+      "first_seen": "2026-12-28T18:09:54+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/basura-recoleccion.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "Barrio Norte es el nuevo campeón de la Liga Social",
-          "url": "https://tsnnecochea.com.ar/deportes/barrio-norte-es-el-nuevo-campeon-de-la-liga-social-246150/",
-          "published_at": "2026-12-27T23:06:58+00:00",
-          "first_seen": "2026-12-27T23:30:01.275750+00:00",
-          "category": "Barrio Norte",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261227_1945452.webp"
+          "title": "Cómo funcionará la recolección de residuos durante los festejos de Año Nuevo",
+          "url": "https://tsnnecochea.com.ar/generales/como-funcionara-la-recoleccion-de-residuos-durante-los-festejos-de-ano-nuevo-246232/",
+          "published_at": "2026-12-28T18:09:54+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "31 de diciembre",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/basura-recoleccion.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Deportes | Barrio Norte | Fútbol amateur Barrio Norte es el nuevo campeón de la Liga Social Derrotó en la final a Luz y Vida. Por Redacción TSN 27/12/2026 · 08:06 PM Agregar TSN Necochea en Barrio Norte inscribió su nombre este domingo como nuevo campeón de la Liga Social de Fútbol, al derrotar en cancha de Ministerio en la final por 2-1 a Luz y Vida . En un partido parejo, Barrio Note pudo inclinar la balanza a su favor y dejar atrás a un duro rival, para adjudicarse el Torneo Clausura .",
-          "El Apertura había sido para La Vía de Juan N. Fernández, y juntos son los dos campeones del año. De esta manera, Barrio Norte se consagró campeón invicto, ya que había clasificado primero desde la zona B con tres victorias y dos empates, en cuartos de final goleó 4-1 a El Progreso; en semifinales eliminó a Centenario ganándole por 3-1 y este domingo se adjudicó el título superando a Luz y Vida."
+          "TSN Necochea | ‹ VOLVER | Generales | 31 de diciembre | Servicios Cómo funcionará la recolección de residuos durante los festejos de Año Nuevo La Municipalidad dio a conocer el cronograma del servicio diurno y nocturno para el último día del año y el primero del próximo Por Redacción TSN 28/12/2026 · 03:09 PM Agregar TSN Necochea en La Municipalidad de Necochea informó cómo funcionará la recolección de residuos durante los festejos de Año Nuevo A través del área de Higiene Urbana, dependiente de la Secretaría de Planeamiento, Obras y Servicios Públicos, informa las modificaciones que tendrá el servicio de recolección domiciliaria de residuos con motivo de los festejos por la despedida del año y la llegada de 2027 .",
+          "De acuerdo con el cronograma establecido, el servicio nocturno no funcionará durante la noche del jueves 31 de diciembre , y retomará su funcionamiento habitual a partir del viernes 1 de enero."
         ],
-        "generated": "2026-12-28T09:01:28.512806+00:00"
+        "generated": "2026-12-28T18:56:41.340451+00:00"
       },
-      "apariciones": 20,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
     },
     {
-      "key": "pami cambia retiro medicamentos enero habra validacion digital dni farmacias",
-      "title": "PAMI cambia el retiro de medicamentos desde el 1° de enero: habrá validación digital con DNI en farmacias",
-      "score": 0.0,
+      "key": "balance centro operativo monitoreo resulto clave esclarecer delitos 2026",
+      "title": "Balance: el Centro Operativo de Monitoreo resultó clave para esclarecer delitos en 2026",
+      "score": 1.102,
       "sources_count": 1,
-      "first_seen": "2026-12-27T21:38:44+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/05/pami.jpg",
+      "first_seen": "2026-12-28T17:54:20+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FOTO-Angel-Vazquez-COM.webp",
       "articles": [
         {
           "portal": "TSN Necochea",
-          "title": "PAMI cambia el retiro de medicamentos desde el 1° de enero: habrá validación digital con DNI en farmacias",
-          "url": "https://tsnnecochea.com.ar/locales/pami-cambia-el-retiro-de-medicamentos-desde-el-1-de-enero-habra-validacion-digital-con-dni-en-farmacias-246142/",
-          "published_at": "2026-12-27T21:38:44+00:00",
-          "first_seen": "2026-12-27T22:00:00.697208+00:00",
-          "category": "DNI",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/05/pami.jpg"
+          "title": "Balance: el Centro Operativo de Monitoreo resultó clave para esclarecer delitos en 2026",
+          "url": "https://tsnnecochea.com.ar/locales/balance-el-centro-operativo-de-monitoreo-resulto-clave-para-esclarecer-delitos-en-2026-246227/",
+          "published_at": "2026-12-28T17:54:20+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "coordinación",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FOTO-Angel-Vazquez-COM.webp"
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Locales | DNI | Nuevo sistema desde enero PAMI cambia el retiro de medicamentos desde el 1° de enero: habrá validación digital con DNI en farmacias La medida, establecida por el Ministerio de Salud de la Nación, obliga a registrar el documento de quien retire los remedios ya sea el afiliado o un tercero autorizado e inicia la eliminación gradual de los troqueles en papel. Habrá convivencia con el sistema anterior hasta el 30 de junio de 2027 y no cambian los descuentos vigentes.",
-          "Por Redacción TSN 27/12/2026 · 06:38 PM Agregar TSN Necochea en A partir del 1° de enero de 2027 , el PAMI pondrá en marcha en todo el país un nuevo sistema de validación digital para el retiro de medicamentos . La medida obligará a las farmacias a registrar el DNI de la persona que retire físicamente los envases sea el titular o un tercero autorizado e iniciará la eliminación gradual de los troqueles y comprobantes en papel ."
+          "TSN Necochea | ‹ VOLVER | Locales | coordinación | Seguridad Balance: el Centro Operativo de Monitoreo resultó clave para esclarecer delitos en 2026 El subsecretario de Prevención y Monitoreo, Ángel Vázquez, destacó la articulación con la Policía, la Justicia y distintas áreas municipales. Además, subrayó el rol de las cámaras y las lectoras de patentes en investigaciones que derivaron en allanamientos en la región.",
+          "Por Redacción TSN 28/12/2026 · 02:54 PM Agregar TSN Necochea en El Centro Operativo de Monitoreo (COM) de Necochea cerró el 2026 consolidándose como una pieza fundamental dentro del esquema local de seguridad y prevención."
         ],
-        "generated": "2026-12-28T09:01:29.528225+00:00"
+        "generated": "2026-12-28T18:56:42.070910+00:00"
       },
-      "apariciones": 23,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "dia santos inocentes tragico origen biblico ritual bromas cada 28 diciembre",
+      "title": "Día de los Santos Inocentes: del trágico origen bíblico al ritual de las bromas cada 28 de diciembre",
+      "score": 1.038,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T17:11:14+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261228_141050_Gallery.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Día de los Santos Inocentes: del trágico origen bíblico al ritual de las bromas cada 28 de diciembre",
+          "url": "https://tsnnecochea.com.ar/generales/dia-de-los-santos-inocentes-del-tragico-origen-biblico-al-ritual-de-las-bromas-cada-28-de-diciembre-246221/",
+          "published_at": "2026-12-28T17:11:14+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "28 de diciembre",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Screenshot_20261228_141050_Gallery.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | 28 de diciembre | Tradición y memoria Día de los Santos Inocentes: del trágico origen bíblico al ritual de las bromas cada 28 de diciembre Aunque hoy la jornada se vive entre engaños inofensivos, noticias falsas en redes y el clásico “que la inocencia te valga”, la fecha nació como una conmemoración solemne por la matanza de niños ordenada por el rey Herodes en Belén.",
+          "Recién en la Edad Media, al cruzarse con antiguas celebraciones paganas como las Saturnales y la Fiesta de los Locos, adoptó el tono burlesco que persiste hasta hoy."
+        ],
+        "generated": "2026-12-28T18:56:43.214051+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "alerta 911 aprehendieron mujer buscada loberia",
+      "title": "Tras un alerta al 911, aprehendieron a una mujer buscada en Lobería",
+      "score": 0.919,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T15:43:48+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FB_IMG_1798472597898.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Tras un alerta al 911, aprehendieron a una mujer buscada en Lobería",
+          "url": "https://tsnnecochea.com.ar/loberia/tras-un-alerta-al-911-aprehendieron-a-una-mujer-buscada-en-loberia-246216/",
+          "published_at": "2026-12-28T15:43:48+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "captura activa",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FB_IMG_1798472597898.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Lobería | captura activa | Pedido de captura activo Tras un alerta al 911, aprehendieron a una mujer buscada en Lobería El Comando de Patrullas identificó a una pareja en la vía pública en el marco del Operativo Sol a Sol. Al cruzar los datos de la mujer, de 34 años, confirmaron que tenía un pedido de captura activo desde abril de este año. Por Redacción TSN 28/12/2026 · 12:43 PM Agregar TSN Necochea en ​Una mujer de 34 años fue aprehendida por personal policial luego de que se confirmara que registraba un pedido de captura activo desde abril de 2026 , solicitado por la Justicia de Lobería.",
+          "​El procedimiento se llevó a cabo en el marco del Operativo Sol a Sol 2026-2027 . Tras recibir un alerta al 911 , efectivos del Comando de Patrullas acudieron al lugar y procedieron a identificar a una pareja que se encontraba en la vía pública."
+        ],
+        "generated": "2026-12-28T18:56:43.925383+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "necochea hallaron auto pedido secuestro hurto operativo sol sol",
+      "title": "Necochea: hallaron un auto con pedido de secuestro por hurto en el Operativo Sol a Sol",
+      "score": 0.899,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T15:28:03+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FB_IMG_1798471624351.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Necochea: hallaron un auto con pedido de secuestro por hurto en el Operativo Sol a Sol",
+          "url": "https://tsnnecochea.com.ar/locales/necochea-hallaron-un-auto-con-pedido-de-secuestro-por-hurto-en-el-operativo-sol-a-sol-246212/",
+          "published_at": "2026-12-28T15:28:03+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Comando de Patrullas",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/FB_IMG_1798471624351.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Locales | Comando de Patrullas | Operativo Sol a Sol 2026-2027 Necochea: hallaron un auto con pedido de secuestro por hurto en el Operativo Sol a Sol Personal del Comando de Patrullas localizó el vehículo, un Suzuki Fun rojo, tras una alerta al 911. Era buscado desde principios de octubre y fue trasladado a la Comisaría Segunda con intervención de la Justicia.",
+          "Por Redacción TSN 28/12/2026 · 12:28 PM Agregar TSN Necochea en En el marco del Operativo Sol a Sol 2026-2027 , personal del Comando de Patrullas recuperó en las últimas horas un automóvil que registraba un pedido de secuestro activo. El hallazgo se produjo luego de que ingresara una alerta al 911 que permitió localizar un Suzuki Fun de color rojo que se encontraba abandonado."
+        ],
+        "generated": "2026-12-28T18:56:45.057186+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "necochea prepara intensa temporada teatral solo teatro toledo tendra 30 funciones enero",
+      "title": "Necochea se prepara para una intensa temporada teatral: solo el Teatro Toledo tendrá 30 funciones en enero",
+      "score": 0.657,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T13:52:51+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Necochea se prepara para una intensa temporada teatral: solo el Teatro Toledo tendrá 30 funciones en enero",
+          "url": "https://diarionq.com.ar/necochea-se-prepara-para-una-intensa-temporada-teatral-solo-el-teatro-toledo-tendra-30-funciones-en-enero/",
+          "published_at": "2026-12-28T13:52:51+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Cultura",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La productora Norma Pereira adelantó la programación de verano de los teatros Toledo y Nihuil, con reconocidos artistas nacionales, espectáculos infantiles, stand up, música y producciones locales. Además, reflexionó sobre la necesidad de fortalecer el consumo cultural en la ciudad.",
+          "En diálogo con Fede Cañadas, en Esta Mañana por NecRadio 98.3 del Multimedio NQ, Norma Pereira, referente de NP Arte , presentó parte de la cartelera teatral para la temporada de verano 2027, que contará con una importante variedad de espectáculos destinados a diferentes públicos. En lo que será su temporada número 29 como productora, Pereira adelantó que solamente el Teatro Toledo contará con 30 funciones durante enero, a las que se sumarán las propuestas del Teatro Nihuil, con una fuerte presencia de elencos necochenses."
+        ],
+        "generated": "2026-12-28T18:57:09.317824+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "fundacion educacional usina inicia nueva etapa reformas teatro recuperacion cursos gratuitos",
+      "title": "La Fundación Educacional de la Usina inicia una nueva etapa con reformas en el teatro y la recuperación de cursos gratuitos",
+      "score": 0.638,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T13:32:39+00:00",
+      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-10.03.38-1.jpeg",
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "La Fundación Educacional de la Usina inicia una nueva etapa con reformas en el teatro y la recuperación de cursos gratuitos",
+          "url": "https://diarionq.com.ar/la-fundacion-educacional-de-la-usina-inicia-una-nueva-etapa-con-reformas-en-el-teatro-y-la-recuperacion-de-cursos-gratuitos/",
+          "published_at": "2026-12-28T13:32:39+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Cultura",
+          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-10.03.38-1.jpeg"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "La flamante presidenta de la institución, Alejandra Pane, y su directora, Natalia Lerra, adelantaron los principales objetivos de la gestión para 2027. Buscan fortalecer el vínculo con la comunidad, modernizar las instalaciones y ampliar la oferta educativa, artística y cultural.",
+          "Con el propósito de abrir sus puertas a nuevos públicos y consolidarse como un espacio de encuentro entre la educación, la cultura y la comunidad, la Fundación Educacional de la Usina Popular Cooperativa comienza una nueva etapa de gestión. En una entrevista con Multimedio NQ, la flamante presidenta de la institución, Alejandra Pane, y su directora, Natalia Lerra, brindaron detalles sobre los proyectos que pretenden desarrollar durante 2027, entre los que se destacan importantes reformas en el teatro, la recuperación de cursos gratuitos y una mayor articulación con instituciones públicas y privadas."
+        ],
+        "generated": "2026-12-28T18:57:33.754859+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "estados unidos ataco cuba cubanos salieron celebrar calles miami",
+      "title": "Estados Unidos atacó Cuba y cubanos salieron a celebrar en las calles de Miami",
+      "score": 0.539,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T11:31:15+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Estados Unidos atacó Cuba y cubanos salieron a celebrar en las calles de Miami",
+          "url": "https://diarionq.com.ar/estados-unidos-ataco-cuba-y-cubanos-salieron-a-celebrar-en-las-calles-de-miami/",
+          "published_at": "2026-12-28T11:31:15+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Destacadas",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Donald Trump confirmó una ofensiva militar contra instalaciones en La Habana. Tras el anuncio, decenas de cubanos se movilizaron en Miami con banderas, bocinazos y consignas por la libertad de la isla. El presidente de Estados Unidos, Donald Trump, confirmó este lunes una operación militar contra objetivos en Cuba, en medio de una creciente tensión entre Washington y La Habana.",
+          "Mientras la noticia generaba repercusiones internacionales, integrantes de la comunidad cubana residente en Miami salieron a las calles para expresar su apoyo a la decisión del mandatario estadounidense. Las principales concentraciones tuvieron lugar en el barrio de la Pequeña Habana, donde los manifestantes se reunieron con banderas cubanas y estadounidenses, celebrando lo que consideran una oportunidad para un cambio político en su país. Por su parte, el Gobierno cubano ha rechazado las acusaciones de Washington de representar una amenaza para Estados Unidos."
+        ],
+        "generated": "2026-12-28T18:58:43.248665+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "policia fallecio tragico accidente mar plata oriunda tres arroyos",
+      "title": "La policía que falleció en el trágico accidente de Mar del Plata era oriunda de Tres Arroyos",
+      "score": 0.533,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T11:22:12+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "La policía que falleció en el trágico accidente de Mar del Plata era oriunda de Tres Arroyos",
+          "url": "https://diarionq.com.ar/la-policia-que-fallecio-en-el-tragico-accidente-de-mar-del-plata-era-oriunda-de-tres-arroyos/",
+          "published_at": "2026-12-28T11:22:12+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Mar del Plata",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Se trata de Temis Carracedo, una sargento de 32 años de la Policía Bonaerense, que perdió la vida mientras cumplía servicio. La identificación de la víctima generó una profunda conmoción en Tres Arroyos, su ciudad natal, y entre sus compañeros de la fuerza policial. Carracedo integraba el Comando de Patrullas Norte y falleció durante la madrugada del domingo, luego de que el patrullero en el que se dirigía a atender una emergencia chocara contra un automóvil y terminara volcado.",
+          "Tras conocerse su fallecimiento, familiares, amigos y compañeros compartieron emotivos mensajes de despedida en las redes sociales. La Justicia continúa investigando las circunstancias del siniestro, mientras que la pericia mecánica fue programada para el próximo 1 de enero."
+        ],
+        "generated": "2026-12-28T18:59:07.941254+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "tragedia mar plata policia murio choque patrullero auto",
+      "title": "Tragedia en Mar del Plata: una policía murió tras un choque entre un patrullero y un auto",
+      "score": 0.531,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T11:19:23+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Diario NQ",
+          "title": "Tragedia en Mar del Plata: una policía murió tras un choque entre un patrullero y un auto",
+          "url": "https://diarionq.com.ar/tragedia-en-mar-del-plata-una-policia-murio-tras-un-choque-entre-un-patrullero-y-un-auto/",
+          "published_at": "2026-12-28T11:19:23+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "Destacadas",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El accidente involucró a un patrullero y un automóvil. Otra integrante de la Policía Bonaerense resultó herida. La Justicia investiga las circunstancias del siniestro. Un trágico accidente de tránsito ocurrido este domingo en Mar del Plata terminó con la vida de una sargento de la Policía Bonaerense y dejó a otra oficial lesionada.",
+          "La colisión se produjo en la intersección de Belgrano y Diagonal Pueyrredón, entre un Ford Fiesta y una camioneta Fiat Titano perteneciente al Comando de Patrullas Norte. Según la información oficial, las agentes se dirigían a atender un llamado de emergencia por un hombre que presentaba una conducta agresiva en las inmediaciones de un bar. Tras el impacto, la sargento Carracedo Temiz fue trasladada inconsciente al Hospital Privado de Comunidad, donde horas después se confirmó su fallecimiento."
+        ],
+        "generated": "2026-12-28T18:59:10.059604+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "cuba desafia estados unidos no habra rendicion sorpresas",
+      "title": "Cuba desafía a Estados Unidos: “No habrá rendición, ni sorpresas”",
+      "score": 0.465,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T09:43:58+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Cuba desafía a Estados Unidos: “No habrá rendición, ni sorpresas”",
+          "url": "https://necocheanews.com.ar/diaz-canel-asegura-que-cuba-esta-preparada-y-no-rendira-ante-posible-agresion-estadounidense/",
+          "published_at": "2026-12-28T09:43:58+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "INTERNACIONALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El presidente cubano, Miguel Díaz‑Canel, declaró en Villa Clara que el país afrontará con “inteligencia y serenidad” cualquier acción militar de EE. UU., descartando la rendición mientras crecen los rumores de una intervención. Durante un encuentro con delegados municipales en la provincia de Villa Clara, Díaz‑Canel afirmó que Cuba está al tanto de los “retos” y del “peligro latente de agresión” y que “no habrá rendición ni sorpresas”.",
+          "El mandatario también denunció una “guerra psicológica y de especulación” por parte de Washington y reiteró que el gobierno cubano se ha preparado para ese escenario, según informó el diario estatal Granma. En paralelo, el embajador cubano en México, Eugenio Martínez Enríquez, rechazó que La Habana sea presentada como amenaza para EE. y agradeció la solidaridad recibida de distintos países, incluido Estados Unidos, frente a lo que describió como “agresión militar, guerra económica y castigo colectivo”."
+        ],
+        "generated": "2026-12-28T18:59:10.898690+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "messi respondio pedido nena ayudar inundados corrientes",
+      "title": "Messi respondió al pedido de una nena para ayudar a los inundados de Corrientes",
+      "score": 0.463,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T09:42:01+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Messi respondió al pedido de una nena para ayudar a los inundados de Corrientes",
+          "url": "https://necocheanews.com.ar/lionel-messi-envia-ayuda-a-paso-de-la-patria-tras-carta-de-una-nina/",
+          "published_at": "2026-12-28T09:42:01+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "DEPORTES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El futbolista argentino respondió al pedido de Antonella García, de 11 años, y coordinó el envío de alimentos, agua y otros insumos a las familias inundadas en la localidad correntina. Lionel Messi recibió una carta escrita por Antonella García, una niña de 11 años que vive en Paso de la Patria, Corrientes, en la que solicitaba alimentos, agua mineral, pañales y colchones para los vecinos afectados por las inundaciones del río Paraná. La carta, publicada en Facebook por la madre de la menor el 24 de diciembre, describía que el 80 % de la población local había sido impactada, con familias que abandonaron sus hogares y perdieron sus pertenencias.",
+          "El mensaje se viralizó en redes sociales y llegó al entorno del capitán de la Selección argentina. Según informó Radio Sudamericana de Corrientes, personas cercanas a Messi se pusieron en contacto con la familia para coordinar la entrega de donaciones y solicitar los datos de los damnificados."
+        ],
+        "generated": "2026-12-28T18:59:11.732433+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "trump anuncia ee uu realizo operacion objetivos militares cuba",
+      "title": "Trump anuncia que EE.UU. realizó una operación contra objetivos militares de Cuba",
+      "score": 0.463,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T09:41:02+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "Trump anuncia que EE.UU. realizó una operación contra objetivos militares de Cuba",
+          "url": "https://necocheanews.com.ar/ee-uu-lanza-ataque-de-precision-contra-instalaciones-militares-y-astillero-naval-en-la-habana/",
+          "published_at": "2026-12-28T09:41:02+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "INTERNACIONALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El presidente Donald Trump informó que la operación, ejecutada con cazas F‑35, destruyó el programa ofensivo de drones y misiles cubano, según su publicación en Truth Social. Washington anunció el lunes 28 de diciembre que sus Fuerzas Armadas y el Comando Sur de EE.UU. llevaron a cabo un ataque de precisión contra objetivos militares en Cuba. El presidente Donald Trump declaró que se eliminaron “instalaciones militares” y el “astillero naval” del puerto de La Habana, donde, según sus palabras, se estaban construyendo, montando y probando drones de ataque anfibios y aéreos que representarían una amenaza directa para Estados Unidos.",
+          "El secretario de Defensa, Pete Hegseth, confirmó en la red social X que el operativo utilizó aviones de combate F‑35. Trump calificó el ataque de “éxito rotundo” y advirtió que, de producirse cualquier acción ofensiva cubana, EE.UU. respondería con un ataque “mucho más potente y severo”."
+        ],
+        "generated": "2026-12-28T18:59:12.563545+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
+    },
+    {
+      "key": "avance ia preocupa nueva york serie ciberataques organismos publicos",
+      "title": "El avance de la IA preocupa en Nueva York por una serie de ciberataques contra organismos públicos",
+      "score": 0.455,
+      "sources_count": 1,
+      "first_seen": "2026-12-28T09:28:10+00:00",
+      "image": null,
+      "articles": [
+        {
+          "portal": "Necochea News",
+          "title": "El avance de la IA preocupa en Nueva York por una serie de ciberataques contra organismos públicos",
+          "url": "https://necocheanews.com.ar/el-contralor-de-nueva-york-advierte-que-la-ia-alimenta-nuevos-ciberataques-contra-servicios-municipales/",
+          "published_at": "2026-12-28T09:28:10+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "INTERNACIONALES",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "El funcionario señaló al menos cuatro incidentes que expusieron datos de hospitales, una biblioteca y miles de jubilados, y pidió reforzar urgentemente la ciberseguridad de la ciudad. El contralor de la ciudad, Mark Levine, advirtió este miércoles que “lo peor está por venir” tras una serie de ciberataques contra instituciones municipales y sus proveedores durante las últimas semanas.",
+          "Según su publicación en la red social X, los atacantes estarían utilizando herramientas de inteligencia artificial cada vez más potentes, lo que incrementa la amenaza para los sistemas públicos. Los incidentes, que afectaron a hospitales, una biblioteca y a servicios de jubilación, expusieron información personal y médica de miles de neoyorquinos."
+        ],
+        "generated": "2026-12-28T18:59:13.409022+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
     },
     {
       "key": "jorge newbery loberia campeon vencio estacion igualo serie festejo penales cuomo",
       "title": "¡Jorge Newbery de Lobería es campeón! Venció a Estación, igualó la serie y festejó por penales en el Cuomo",
-      "score": 0.0,
+      "score": 0.175,
       "sources_count": 1,
       "first_seen": "2026-12-27T23:02:31+00:00",
       "image": null,
@@ -383,156 +653,40 @@
           "En una final cargada de emociones, Jorge Newbery de Lobería se consagró campeón tras vencer a Estación Quequén por 4 a 2 en la definición por penales , luego de ganar 1 a 0 en el estadio Carlos Cuomo e igualar 2 a 2 el resultado global. El Aurinegro salió decidido a revertir la serie, luego de haber caído por 2 a 1 en el encuentro de ida. Con la obligación de ganar para mantener vivas sus chances de campeonato, encontró el gol que necesitaba a través de Ulises Finamore , quien marcó el 1 a 0 que llevó la definición a los tiros desde el punto penal.",
           "Desde los doce pasos, Newbery fue más efectivo y se impuso por 4 a 2, desatando el festejo de toda la delegación loberense en cancha de Estación. De esta manera, el conjunto aurinegro logró dar vuelta una serie que había comenzado en desventaja, mostró carácter en una final decisiva y terminó celebrando una merecida consagración. Jorge Newbery es campeón."
         ],
-        "generated": "2026-12-28T09:01:32.821694+00:00"
-      },
-      "apariciones": 20,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "gimnasia consagro campeon sexta partidazo villa diaz velez",
-      "title": "¡Gimnasia se consagró campeón en sexta tras un partidazo ante Villa Díaz Vélez!",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-27T22:34:39+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "¡Gimnasia se consagró campeón en sexta tras un partidazo ante Villa Díaz Vélez!",
-          "url": "https://diarionq.com.ar/gimnasia-se-consagro-campeon-en-sexta-tras-un-partidazo-ante-villa-diaz-velez/",
-          "published_at": "2026-12-27T22:34:39+00:00",
-          "first_seen": "2026-12-27T23:00:01.091024+00:00",
-          "category": "Deportes",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "En un encuentro cargado de emociones, goles y mucha intensidad, Gimnasia se quedó con el campeonato de sexta división al vencer por 4 a 2 a Villa Díaz Vélez , en una final que tuvo un cierre apasionante. El Lobo comenzó mejor y logró sacar una importante ventaja durante la primera mitad. A los 22 minutos, Alan Tobal abrió el marcador y, a los 38, Ramiro Lamas amplió la diferencia para que Gimnasia se fuera al descanso ganando 2 a 0. Pero la final todavía tenía mucho por contar.",
-          "En el complemento, Villa Díaz Vélez reaccionó y fue en busca de la remontada. A los 33 minutos, Canelli descontó desde el punto penal y, apenas un minuto después, Nicolás Pecar marcó el 2 a 2, desatando la emoción y poniendo nuevamente en partido al conjunto naranja. Sin embargo, Gimnasia no se quedó atrás y respondió rápidamente."
-        ],
-        "generated": "2026-12-28T09:01:34.931982+00:00"
+        "generated": "2026-12-28T18:59:15.736560+00:00"
       },
       "apariciones": 21,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00",
+      "penalizacion": 0.918
     },
     {
-      "key": "rosca politica necochense",
-      "title": "La “rosca” política necochense",
-      "score": 0.0,
+      "key": "jimena baron recibio trasplante rinon continua internada",
+      "title": "Jimena Barón recibió un trasplante de riñón y continúa internada",
+      "score": 0.098,
       "sources_count": 1,
-      "first_seen": "2026-12-27T00:36:04+00:00",
+      "first_seen": "2026-12-27T15:01:22+00:00",
       "image": null,
       "articles": [
         {
-          "portal": "Diario NQ",
-          "title": "La “rosca” política necochense",
-          "url": "https://diarionq.com.ar/la-rosca-politica-necochense-61/",
-          "published_at": "2026-12-27T00:36:04+00:00",
-          "first_seen": "2026-12-27T01:00:01.194756+00:00",
-          "category": "Política",
+          "portal": "Necochea News",
+          "title": "Jimena Barón recibió un trasplante de riñón y continúa internada",
+          "url": "https://necocheanews.com.ar/jimena-baron-recibio-un-trasplante-de-rinon-y-continua-internada/",
+          "published_at": "2026-12-27T15:01:22+00:00",
+          "first_seen": "2026-12-28T18:55:41.941886+00:00",
+          "category": "ESPECTACULOS",
           "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "Por Miguel Abálsamo Nicolás Maquiavelo, en su obra El príncipe , escrita hace más de 500 años, dejó desde Florencia al mundo entero una enseñanza sobre la política que ningún dirigente debería dejar de leer. En pocas páginas resumió conceptos que mantienen plena vigencia en el presente. Maquiavelo transmite en su obra la virtud de quienes triunfan en política adaptando sus acciones a los tiempos en que viven, sin vacilaciones ni ambigüedades, comprendiendo la necesidad de convivir con las circunstancias.",
-          "Para Maquiavelo, la falta de control de un político suele explicarse a través de la tensión constante entre dos conceptos fundamentales: la virtud política y las circunstancias del lugar que ocupa. Un político suele perder el control cuando no logra anticiparse a los cambios, no entiende dónde está parado o no sabe adaptar su carácter."
+          "La cantante contó que atravesó una enfermedad durante los últimos tres años y agradeció a Mari, quien le donó el órgano. Jimena Barón permanece internada en la Fundación Favaloro luego de recibir un trasplante de riñón. La artista dio a conocer la noticia en sus redes sociales, donde contó que atravesó una enfermedad durante los últimos tres años sin hacerla pública. “Decidí vivirlo solo con el ruido de mi cabeza, tratando de entenderlo, respetarlo y ordenarlo”, escribió.",
+          "También explicó que necesitó el trasplante para seguir adelante: “No fue fácil. Terminé necesitando un trasplante de riñón para seguir estando en este mundo, en el que amo profundamente estar”. En su mensaje, Barón agradeció especialmente a Mari, la persona que le donó el órgano."
         ],
-        "generated": "2026-12-28T09:03:54.498005+00:00"
+        "generated": "2026-12-28T18:59:16.571812+00:00"
       },
-      "apariciones": 62,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "necochea despidio navidad atardecer espectacular",
-      "title": "Necochea despidió la Navidad con un atardecer espectacular",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-26T13:35:45+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/Feed-Clima.png",
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "Necochea despidió la Navidad con un atardecer espectacular",
-          "url": "https://diarionq.com.ar/necochea-despidio-la-navidad-con-un-atardecer-espectacular/",
-          "published_at": "2026-12-26T13:35:45+00:00",
-          "first_seen": "2026-12-26T14:00:00.490194+00:00",
-          "category": "Destacadas",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/Feed-Clima.png"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Después de una jornada marcada por las tormentas, Necochea se inundó de amarillo y un arcoíris completó una postal que parecía sacada de una pintura. Desde Multimedio NQ registramos las increíbles imágenes que dejó este fenómeno durante las últimas horas del 25 de diciembre.",
-          "Una vez más, nuestra ciudad demuestra que sus atardeceres nunca dejan de sorprender."
-        ],
-        "generated": "2026-12-28T09:03:56.516093+00:00"
-      },
-      "apariciones": 81,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "deporte como pasion compromiso crecimiento patin equitacion compartieron historias ano grandes logros",
-      "title": "El deporte como pasión, compromiso y crecimiento: patín y equitación compartieron sus historias y un año de grandes logros",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-26T13:24:26+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/34325eec-8983-4a13-8b90-25e4811f6655.jpg",
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "El deporte como pasión, compromiso y crecimiento: patín y equitación compartieron sus historias y un año de grandes logros",
-          "url": "https://diarionq.com.ar/el-deporte-como-pasion-compromiso-y-crecimiento-patin-y-equitacion-compartieron-sus-historias-y-un-ano-de-grandes-logros/",
-          "published_at": "2026-12-26T13:24:26+00:00",
-          "first_seen": "2026-12-26T13:30:00.861878+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/34325eec-8983-4a13-8b90-25e4811f6655.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El esfuerzo cotidiano, la pasión por lo que hacen y el compromiso de quienes acompañan cada proceso fueron algunos de los ejes de una charla que reunió a representantes del patín artístico y la equitación en Zoom El Deportivo. Con distintas disciplinas, pero con muchos valores en común, Eliana Otero, Florencia Martín, Sofía Félix y Laura Rodríguez compartieron sus experiencias, hicieron un balance de la temporada y contaron cuáles son los desafíos que se vienen.",
-          "La visita tuvo también un motivo especial: Eliana y Sofía fueron protagonistas de una temporada que tuvo su reconocimiento en la Fiesta del Deporte “Juan Alberto Poteca”, al quedarse con los premios Puente Colgante en sus respectivas disciplinas. Para Eliana, el reconocimiento fue una enorme alegría, pero también una satisfacción por todo el camino recorrido durante el año."
-        ],
-        "generated": "2026-12-28T09:03:58.913789+00:00"
-      },
-      "apariciones": 82,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "delfina ricardo ruete historia esfuerzo confianza suenos compartidos dentro cancha tenis",
-      "title": "Delfina y Ricardo Ruete: una historia de esfuerzo, confianza y sueños compartidos dentro de una cancha de tenis",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-26T13:17:10+00:00",
-      "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/63b1efc5-0ba8-4ef4-a6e8-85359f8d5a3d.jpg",
-      "articles": [
-        {
-          "portal": "Diario NQ",
-          "title": "Delfina y Ricardo Ruete: una historia de esfuerzo, confianza y sueños compartidos dentro de una cancha de tenis",
-          "url": "https://diarionq.com.ar/delfina-y-ricardo-ruete-una-historia-de-esfuerzo-confianza-y-suenos-compartidos-dentro-de-una-cancha-de-tenis/",
-          "published_at": "2026-12-26T13:17:10+00:00",
-          "first_seen": "2026-12-26T13:30:00.861878+00:00",
-          "category": "Deportes",
-          "image": "https://diarionq.com.ar/wp-content/uploads/2026/12/63b1efc5-0ba8-4ef4-a6e8-85359f8d5a3d.jpg"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Hay historias deportivas que se construyen con talento, dedicación y resultados, pero también con vínculos que van mucho más allá de una competencia. La de Delfina Ruete y su papá, Ricky, es una de ellas. Padre e hija, entrenador y jugadora, comparten prácticamente cada momento de una carrera que comenzó hace algunos años y que hoy empieza a mostrar sus frutos en el ámbito internacional.",
-          "Ambos pasaron por los micrófonos de Zoom El Deportivo, donde compartieron una charla que permitió conocer no solamente el presente deportivo de Delfina, sino también la particular relación que construyeron alrededor del tenis. Con apenas 17 años, Delfina atraviesa un momento muy especial. Recientemente ternada y ganadora de un nuevo reconocimiento deportivo, la joven valoró el premio como una recompensa al esfuerzo que realiza diariamente junto a su papá."
-        ],
-        "generated": "2026-12-28T09:04:01.033135+00:00"
-      },
-      "apariciones": 82,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00"
     },
     {
       "key": "parte medico pity alvarez sufrio crisis hipertensiva quedo estable hospital tornu",
@@ -557,165 +711,11 @@
           "El cantante, líder de Viejas Locas e Intoxicados, fue internado de urgencia el 25 de diciembre en el Hospital Tornú de la Ciudad Autónoma de Buenos Aires tras una descompensación hipertensiva; recibió medicación intravenosa y permanece bajo seguimiento médico y judicial mientras cumple una condena de 12 años por homicidio. Pity Álvarez, de 53 años, llegó al Hospital Tornú en la madrugada del 25 de diciembre con una crisis hipertensiva que lo dejó inconsciente.",
           "El personal médico le administró tratamiento por vía intravenosa para controlar la presión arterial y, tras estabilizarse, el paciente se encuentra consciente y en condición estable. El músico está cumpliendo una condena de 12 años de prisión por el homicidio de Cristian Maximiliano Díaz, ocurrido en julio de 2018 en el barrio Samoré, Villa Lugano."
         ],
-        "generated": "2026-12-28T09:04:01.782633+00:00"
+        "generated": "2026-12-28T18:59:17.151679+00:00"
       },
-      "apariciones": 66,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
+      "apariciones": 67,
+      "ultima_impresion": "2026-12-28T18:55:41.941886+00:00",
       "penalizacion": 0.0
-    },
-    {
-      "key": "66 argentinos insatisfecho rumbo pais segun encuesta",
-      "title": "El 66% de los argentinos está insatisfecho con el rumbo del país, según una encuesta",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-26T05:48:22+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "El 66% de los argentinos está insatisfecho con el rumbo del país, según una encuesta",
-          "url": "https://necocheanews.com.ar/el-66-de-los-argentinos-rechaza-el-rumbo-del-pais-muestra-encuesta/",
-          "published_at": "2026-12-26T05:48:22+00:00",
-          "first_seen": "2026-12-26T23:00:35.463863+00:00",
-          "category": "ECONOMIA",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La Encuesta de Satisfacción Política y Opinión Pública (ESPOP) de la Universidad de San Andrés reveló también un fuerte descontento con la gestión de Javier Milei y graves dificultades económicas en los hogares. Según el estudio, el 66 % de los encuestados está insatisfecho con la dirección que toma la nación, mientras que solo el 31 % se muestra conforme. En cuanto a la gestión del presidente, la aprobación se ubicó en el 35 % y la desaprobación en el 61 %, con mayor respaldo entre los hombres (44 %) que entre las mujeres (27 %).",
-          "El panorama económico resultó aún más crítico: el 74 % de los participantes llega a fin de mes o no logra cubrir sus gastos. De ese grupo, el 38 % afirma poder cumplir sus obligaciones sin poder ahorrar, el 36 % indica que el dinero no le alcanza, el 21 % ha tenido que contraer deudas y el 15 % recurrió a sus ahorros o a recortar gastos. Solo el 19 % asegura poder ahorrar."
-        ],
-        "generated": "2026-12-28T09:04:02.547744+00:00"
-      },
-      "apariciones": 66,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "faustino oro recibira olimpia oro junto leandro paredes error",
-      "title": "Faustino Oro recibirá el Olimpia de Oro junto a Leandro Paredes tras error",
-      "score": 0.0,
-      "sources_count": 2,
-      "first_seen": "2026-12-24T09:04:03+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Faustino Oro recibirá el Olimpia de Oro junto a Leandro Paredes tras error",
-          "url": "https://necocheanews.com.ar/faustino-oro-recibira-el-olimpia-de-oro-junto-a-leandro-paredes-tras-error/",
-          "published_at": "2026-12-24T09:04:03+00:00",
-          "first_seen": "2026-12-26T23:00:35.463863+00:00",
-          "category": "DEPORTES",
-          "image": null
-        },
-        {
-          "portal": "Diario NQ",
-          "title": "Tras la polémica, Faustino Oro recibirá el Olimpia de Oro y compartirá el premio con Leandro Paredes",
-          "url": "https://diarionq.com.ar/tras-la-polemica-faustino-oro-recibira-el-olimpia-de-oro-y-compartira-el-premio-con-leandro-paredes/",
-          "published_at": "2026-12-24T14:16:01+00:00",
-          "first_seen": "2026-12-24T16:25:07.117061+00:00",
-          "category": "Deportes",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El Círculo de Periodistas Deportivos admitió una falla en la comunicación de los resultados y organizará una entrega especial, con cobertura de TyC Sports, para otorgar la estatuilla al ajedrecista de 13 años. El organismo confirmó que, después de la polémica generada en la gala del lunes, Faustino Oro también será galardonado con el Olimpia de Oro, premio que inicialmente quedó solo en manos del futbolista Leandro Paredes.",
-          "En un comunicado, el Círculo describió la situación como “un lamentable e involuntario error” y explicó que la votación de los ganadores se realiza el mismo día de la ceremonia mediante un proceso online y confidencial. Al producirse un empate en la votación y considerando la relevancia de los méritos deportivos en distintas disciplinas, la Comisión Directiva había decidido otorgar dos estatuillas, práctica ya utilizada en ediciones anteriores."
-        ],
-        "generated": "2026-12-28T09:04:05.550060+00:00"
-      },
-      "apariciones": 132,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "estan activas postas sanitarias zonas costa",
-      "title": "YA ESTÀN ACTIVAS LAS POSTAS SANITARIAS EN LAS ZONAS DE LA COSTA.",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-23T22:12:52+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea Libre",
-          "title": "YA ESTÀN ACTIVAS LAS POSTAS SANITARIAS EN LAS ZONAS DE LA COSTA.",
-          "url": "https://necochealibre.com.ar/ya-estan-activas-las-postas-sanitarias-en-las-zonas-de-la-costa/",
-          "published_at": "2026-12-23T22:12:52+00:00",
-          "first_seen": "2026-12-28T04:30:01.448482+00:00",
-          "category": "Locales",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Locales Política Regionales YA ESTÀN ACTIVAS LAS POSTAS SANITARIAS EN LAS ZONAS DE LA COSTA. Por admin - 23 diciembre, 2026 0 4 Facebook Twitter Pinterest WhatsApp Necochea.- Ya está en marcha el operativo sanitario de verano con cuatro postas de atención en la costa. El Estado municipal ya puso en marcha el operativo sanitario para la temporada de verano, con cuatro postas distribuidas estratégicamente en distintos sectores de la costa de Necochea y Quequén .",
-          "Desde la Dirección de Atención Primaria de la Salud, se brindó el detalle de los puntos de atención y sus respectivos horarios de funcionamiento. Los puestos sanitarios con atención gratuita al público están ubicados en Villa Zabala, avenida 87 y avenida 2, la playa de Quequén (en la zona comprendida desde Plaza 3 de Agosto hacia la Escollera Norte) y Costa Bonita."
-        ],
-        "generated": "2026-12-28T09:04:06.028674+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.005
-    },
-    {
-      "key": "visita necochea kicillof dejo activo operativo sol sol temporada estival",
-      "title": "DE VISITA EN NECOCHEA, KICILLOF DEJÒ ACTIVO EL OPERATIVO «DE SOL A SOL» PARA LA TEMPORADA ESTIVAL.",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-18T22:06:55+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea Libre",
-          "title": "DE VISITA EN NECOCHEA, KICILLOF DEJÒ ACTIVO EL OPERATIVO «DE SOL A SOL» PARA LA TEMPORADA ESTIVAL.",
-          "url": "https://necochealibre.com.ar/de-visita-en-necochea-kicillof-dejo-activo-el-operativo-de-sol-a-sol-para-la-temporada-estival/",
-          "published_at": "2026-12-18T22:06:55+00:00",
-          "first_seen": "2026-12-28T04:30:01.448482+00:00",
-          "category": "Locales",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Locales Política Regionales DE VISITA EN NECOCHEA, KICILLOF DEJÒ ACTIVO EL OPERATIVO «DE SOL A SOL» PARA LA TEMPORADA ESTIVAL. Por admin - 18 diciembre, 2026 0 9 Facebook Twitter Pinterest WhatsApp Necochea.- Acompañado por el Intendente Rojas, Kicillof presentó en Necochea el Operativo de Sol a Sol más grande de la historia.",
-          "La Municipalidad de Necochea acompañó este viernes la presentación del Operativo de Sol a Sol 2026/2027, encabezada por el gobernador Axel Kicillof en el sector costero de avenidas 2 y 75, con la presencia del intendente Arturo Rojas , ministros provinciales, jefes comunales de la región y autoridades policiales. Durante el acto, Kicillof destacó la magnitud del dispositivo y aseguró que, pese al complejo contexto económico, la Provincia pone en marcha “el Operativo de Sol a Sol más grande” ."
-        ],
-        "generated": "2026-12-28T09:04:06.509734+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.005
-    },
-    {
-      "key": "congreso nacional dejo aprobada suspension elecciones paso",
-      "title": "EL CONGRESO NACIONAL DEJÒ APROBADA LA SUSPENSIÒN DE LAS ELECCIONES PASO.",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-17T22:59:38+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea Libre",
-          "title": "EL CONGRESO NACIONAL DEJÒ APROBADA LA SUSPENSIÒN DE LAS ELECCIONES PASO.",
-          "url": "https://necochealibre.com.ar/el-congreso-nacional-dejo-aprobada-la-suspension-de-las-elecciones-paso/",
-          "published_at": "2026-12-17T22:59:38+00:00",
-          "first_seen": "2026-12-28T04:30:01.448482+00:00",
-          "category": "Generales",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "Generales EL CONGRESO NACIONAL DEJÒ APROBADA LA SUSPENSIÒN DE LAS ELECCIONES PASO. Por admin - 17 diciembre, 2026 0 10 Facebook Twitter Pinterest WhatsApp Caba.- El Congreso suspendió las PASO y avanzó con cambios en el sistema electoral. Con 139 votos a favor, 113 en contra y 1 abstención, el gobierno logró suspender las Primarias para las próximas elecciones.",
-          "La iniciativa incluye modificaciones en el financiamiento de las campañas, la publicidad política y los requisitos para constituir y mantener a los partidos políticos. El oficialismo logró su objetivo tras un largo debate y con chicanas por parte de legisladores de todos los espacios. Acompañaron al gobierno los bloques del PRO, la UCR, el MID, Provincias Unidas, Producción y Trabajo, La Neuquinidad y Argentina Federal."
-        ],
-        "generated": "2026-12-28T09:04:06.980379+00:00"
-      },
-      "apariciones": 11,
-      "ultima_impresion": "2026-12-28T09:00:00.700881+00:00",
-      "penalizacion": 0.005
     }
   ]
 }
