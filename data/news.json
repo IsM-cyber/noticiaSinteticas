@@ -1,12 +1,79 @@
 {
-  "generated_at": "2026-12-31T12:30:01.065346+00:00",
+  "generated_at": "2026-12-31T13:00:01.373561+00:00",
   "article_count": 80,
   "fetch_errors": [],
   "stories": [
     {
+      "key": "estacionamiento medido municipio tomo misma medida navidad jueves 31 viernes",
+      "title": "Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1",
+      "score": 1.381,
+      "sources_count": 2,
+      "first_seen": "2026-12-31T11:54:21+00:00",
+      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp",
+      "articles": [
+        {
+          "portal": "TSN Necochea",
+          "title": "Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1",
+          "url": "https://tsnnecochea.com.ar/generales/estacionamiento-medido-el-municipio-tomo-la-misma-medida-que-en-navidad-para-este-jueves-31-y-viernes-1-246454/",
+          "published_at": "2026-12-31T11:54:21+00:00",
+          "first_seen": "2026-12-31T12:00:00.867037+00:00",
+          "category": "año nuevo",
+          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp"
+        },
+        {
+          "portal": "Diario NQ",
+          "title": "No habrá estacionamiento medido este jueves 31 ni el viernes 1 de enero",
+          "url": "https://diarionq.com.ar/no-habra-estacionamiento-medido-este-jueves-31-ni-el-viernes-1-de-enero/",
+          "published_at": "2026-12-31T12:59:02+00:00",
+          "first_seen": "2026-12-31T13:00:01.373561+00:00",
+          "category": "Destacadas",
+          "image": null
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "TSN Necochea | ‹ VOLVER | Generales | año nuevo | Servicio Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1 Las celebraciones de fin de año motivaron esta medida. Por Redacción TSN 31/12/2026 · 08:54 AM Agregar TSN Necochea en La Dirección de Relaciones con la Comunidad informa que, por expresa decisión del Departamento Ejecutivo municipal, este jueves 31 de diciembre no estará activo el Sistema de Estacionamiento Medido (SEM).",
+          "En tanto, este viernes 1 de enero de 2027, feriado por Año Nuevo, tampoco funcionará el sistema , de acuerdo con lo establecido en la Ordenanza Municipal N.º 8951/16 , que contempla la suspensión del cobro del estacionamiento medido durante los días feriados. De esta manera, durante ambas jornadas, los vecinos y visitantes podrán estacionar sus vehículos en las zonas comprendidas por el sistema sin necesidad de activarlo ni abonar la tarifa correspondiente."
+        ],
+        "generated": "2026-12-31T13:01:14.800297+00:00"
+      },
+      "apariciones": 3,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 0.55
+    },
+    {
+      "key": "ricardo fernandez victima asalto comercio dato preciso",
+      "title": "Ricardo Fernández, víctima de un asalto en su comercio: \"Fue con un dato preciso\"",
+      "score": 1.203,
+      "sources_count": 1,
+      "first_seen": "2026-12-31T12:04:06+00:00",
+      "image": "https://cdnartic.ar/EZOqgUthCaj6Ni8kozGPmU3gUH0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/policiales_i.webp",
+      "articles": [
+        {
+          "portal": "Ecos Diarios",
+          "title": "Ricardo Fernández, víctima de un asalto en su comercio: \"Fue con un dato preciso\"",
+          "url": "https://elecos.com.ar/ricardo-fernandez-victima-de-un-asalto-en-su-comercio-fue-con-un-dato-preciso",
+          "published_at": "2026-12-31T12:04:06+00:00",
+          "first_seen": "2026-12-31T13:00:01.373561+00:00",
+          "category": "ecos-radio",
+          "image": "https://cdnartic.ar/EZOqgUthCaj6Ni8kozGPmU3gUH0=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/11/policiales_i.webp"
+        }
+      ],
+      "summary": {
+        "paragraphs": [
+          "Ecos Radio Añadir como fuente en Ricardo Fernández, víctima de un asalto en su comercio: \"Fue con un dato preciso\" 31 de diciembre de 2026 | 09:04 Ads El propietario del comercio Dulcemar , que fue asaltado días atrás, dialogó con Punto de Vista y contó detalles del robo.",
+          "Escuchá la nota completa: Ads Ads Ads Temas inseguridad Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
+        ],
+        "generated": "2026-12-31T13:01:15.391945+00:00"
+      },
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00"
+    },
+    {
       "key": "club leones prepara recorrida reyes enero",
       "title": "El Club de Leones prepara una recorrida de Reyes para el 5 de enero",
-      "score": 1.24,
+      "score": 1.189,
       "sources_count": 1,
       "first_seen": "2026-12-31T11:55:54+00:00",
       "image": "https://cdnartic.ar/FILYgUwdsAU4GvShUB_8e6RHu5k=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/reyes_magos_necochea.webp",
@@ -26,16 +93,16 @@
           "Ecos Radio Añadir como fuente en El Club de Leones prepara una recorrida de Reyes para el 5 de enero 31 de diciembre de 2026 | 08:55 Ads El integrante del Club de Leones dialogó con Punto de Vista y contó detalles de la visita de Reyes que realizará la entidad el próximo 5 de enero, partiendo desde la Plaza Dardo Rocha.",
           "Escuchá la nota completa: Ads Ads Ads Temas sociedad Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
         ],
-        "generated": "2026-12-31T12:30:52.027936+00:00"
+        "generated": "2026-12-31T13:01:15.855514+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "gargaglione destaco cierre ano superavit maxima transparencia fiscal nuevas obras san cayetano",
       "title": "Gargaglione destacó el cierre del año con superávit, máxima transparencia fiscal y nuevas obras para San Cayetano",
-      "score": 1.168,
+      "score": 1.12,
       "sources_count": 1,
       "first_seen": "2026-12-31T12:10:17+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2023/12/Captura-de-pantalla-2023-12-11-110257.jpg",
@@ -55,16 +122,16 @@
           "TSN Necochea | ‹ VOLVER | Política | Miguel Gargaglione | Balance Gargaglione destacó el cierre del año con superávit, máxima transparencia fiscal y nuevas obras para San Cayetano El Intendente valoró que el municipio volvió a encabezar el ranking provincial de transparencia desde 2021. Además, confirmó un convenio con la Provincia para reactivar 12 viviendas, la compra de la primera ambulancia 4x4 del distrito y la inauguración de un espacio nocturno en la Villa Balnearia.",
           "Por Redacción TSN 31/12/2026 · 09:10 AM Gargaglione en recuperación Agregar TSN Necochea en En el cierre de un año marcado por la complejidad económica, el intendente de San Cayetano , Miguel Gargaglione , realizó un balance de gestión en el que destacó que el municipio volverá a terminar el ejercicio con superávit fiscal y que, una vez más, obtuvo la máxima calificación en el índice de transparencia municipal , una medición que lidera de manera sostenida desde 2021."
         ],
-        "generated": "2026-12-31T12:30:52.677891+00:00"
+        "generated": "2026-12-31T13:01:16.865898+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "choque dos vehiculos 72 55 ambos conductores dieron positivo alcoholemia",
       "title": "Choque entre dos vehículos en 72 y 55: ambos conductores dieron positivo en alcoholemia",
-      "score": 1.153,
+      "score": 1.106,
       "sources_count": 1,
       "first_seen": "2026-12-31T12:01:20+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2026/12/Foto-choque-72-y-55.webp",
@@ -84,56 +151,56 @@
           "TSN Necochea | ‹ VOLVER | Generales | accidente | Accidente Choque entre dos vehículos en 72 y 55: ambos conductores dieron positivo en alcoholemia Los dos vehículos fueron secuestrados y trasladados al predio de Tránsito. Por Redacción TSN 31/12/2026 · 09:01 AM Agregar TSN Necochea en Un nuevo accidente de tránsito se registró en la ciudad, en este caso fue en la madrugada de este jueves 31 de diciembre en calles 72 y 55 , en Necochea, donde colisionaron dos automóviles, uno de ellos conducido por un turista. Tras el siniestro, se realizaron los controles correspondientes y ambos conductores dieron positivo en los test de alcoholemi a.",
           "Como consecuencia, los dos vehículos fueron secuestrados y trasladados al predio de Tránsito . En el lugar trabajaron personal de Tránsito municipal y efectivos policiales. ACCIDENTE CHOQUE CIUDAD DICIEMBRE VEHICULOS Seguinos en redes"
         ],
-        "generated": "2026-12-31T12:30:53.633168+00:00"
+        "generated": "2026-12-31T13:01:17.854271+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
-      "key": "estacionamiento medido municipio tomo misma medida navidad jueves 31 viernes",
-      "title": "Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1",
-      "score": 1.142,
+      "key": "estacionamiento medido quedara inactivo 31 diciembre enero necochea",
+      "title": "Estacionamiento Medido quedará inactivo el 31 de diciembre y el 1 de enero en Necochea",
+      "score": 0.969,
       "sources_count": 1,
-      "first_seen": "2026-12-31T11:54:21+00:00",
-      "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp",
+      "first_seen": "2026-12-31T12:37:27+00:00",
+      "image": null,
       "articles": [
         {
-          "portal": "TSN Necochea",
-          "title": "Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1",
-          "url": "https://tsnnecochea.com.ar/generales/estacionamiento-medido-el-municipio-tomo-la-misma-medida-que-en-navidad-para-este-jueves-31-y-viernes-1-246454/",
-          "published_at": "2026-12-31T11:54:21+00:00",
-          "first_seen": "2026-12-31T12:00:00.867037+00:00",
-          "category": "año nuevo",
-          "image": "https://tsnnecochea.com.ar/wp-content/uploads/2025/10/Estacionamiento-Medido-SEM3.webp"
+          "portal": "Necochea News",
+          "title": "Estacionamiento Medido quedará inactivo el 31 de diciembre y el 1 de enero en Necochea",
+          "url": "https://necocheanews.com.ar/estacionamiento-medido-quedara-inactivo-el-31-de-diciembre-y-el-1-de-enero-en-necochea/",
+          "published_at": "2026-12-31T12:37:27+00:00",
+          "first_seen": "2026-12-31T13:00:01.373561+00:00",
+          "category": "LOCALES",
+          "image": null
         }
       ],
       "summary": {
         "paragraphs": [
-          "TSN Necochea | ‹ VOLVER | Generales | año nuevo | Servicio Estacionamiento Medido: el municipio tomó la misma medida que en Navidad para este jueves 31 y viernes 1 Las celebraciones de fin de año motivaron esta medida. Por Redacción TSN 31/12/2026 · 08:54 AM Agregar TSN Necochea en La Dirección de Relaciones con la Comunidad informa que, por expresa decisión del Departamento Ejecutivo municipal, este jueves 31 de diciembre no estará activo el Sistema de Estacionamiento Medido (SEM).",
-          "En tanto, este viernes 1 de enero de 2027, feriado por Año Nuevo, tampoco funcionará el sistema , de acuerdo con lo establecido en la Ordenanza Municipal N.º 8951/16 , que contempla la suspensión del cobro del estacionamiento medido durante los días feriados. De esta manera, durante ambas jornadas, los vecinos y visitantes podrán estacionar sus vehículos en las zonas comprendidas por el sistema sin necesidad de activarlo ni abonar la tarifa correspondiente."
+          "El Sistema de Estacionamiento Medido no funcionará ni el jueves 31 de diciembre ni el viernes 1 de enero, feriado de Año Nuevo, según dispone la Ordenanza Municipal N.º 8951/16. La Dirección de Relaciones con la Comunidad informó que, por decisión del Departamento Ejecutivo municipal, el Sistema de Estacionamiento Medido (SEM) permanecerá cerrado durante ambas jornadas. La normativa municipal establece la suspensión del cobro del estacionamiento medido en los días feriados, por lo que los conductores podrán dejar sus vehículos en las áreas comprendidas por el sistema sin necesidad de activar la tarifa.",
+          "Los vecinos y visitantes que tengan dudas o necesiten mayor información pueden comunicarse con el Centro de Atención al Vecino llamando al 147 o mediante el WhatsApp Vecinal 376 450 0055. Esta medida busca facilitar el tránsito y el estacionamiento en la ciudad durante los últimos días del año y el inicio del nuevo."
         ],
-        "generated": "2026-12-31T12:30:54.603750+00:00"
+        "generated": "2026-12-31T13:01:46.297983+00:00"
       },
-      "apariciones": 2,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 1.0
+      "penalizacion": 1.0,
+      "apariciones": 1,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00"
     },
     {
       "key": "fallece 46 anos actor espanol carlos robles caer diez metros set toledo",
-      "title": "Fallece a los 46 años el actor español Carlos Robles tras caer desde diez metros en un set de Toledo",
-      "score": 1.0,
+      "title": "Murió a los 46 años el actor español Carlos Robles tras caer desde diez metros",
+      "score": 0.959,
       "sources_count": 1,
       "first_seen": "2026-12-31T12:30:30+00:00",
       "image": null,
       "articles": [
         {
           "portal": "Necochea News",
-          "title": "Fallece a los 46 años el actor español Carlos Robles tras caer desde diez metros en un set de Toledo",
+          "title": "Murió a los 46 años el actor español Carlos Robles tras caer desde diez metros",
           "url": "https://necocheanews.com.ar/fallece-a-los-46-anos-el-actor-espanol-carlos-robles-tras-caer-desde-diez-metros-en-un-set-de-toledo/",
           "published_at": "2026-12-31T12:30:30+00:00",
           "first_seen": "2026-12-31T12:30:01.065346+00:00",
-          "category": "LOCALES",
+          "category": "ESPECTACULOS",
           "image": null
         }
       ],
@@ -142,16 +209,16 @@
           "El intérprete de series como Águila Roja y Entrevías perdió la vida en un accidente laboral mientras filmaba una escena de acción en una nave industrial de Pepino, provincia de Toledo. El lunes, Carlos Robles sufrió una caída de diez metros dentro del recinto donde se rodaba una secuencia de acción. Los equipos de emergencia acudieron de inmediato, pero solo pudieron constatar el fallecimiento del actor.",
           "La noticia se mantuvo en reserva hasta que Teatros del Canal de la Comunidad de Madrid la confirmó y expresó sus condolencias a la familia y al Teatre Lliure. Nacido en Talavera de la Reina el 24 de mayo de 1980, Robles se especializó en papeles que requerían realizar sus propias acrobacias. Desde 2012 formó parte de Nyumad, una compañía dedicada a las escenas de riesgo, y describía su labor como “ser un actor que puede hacer sus propias escenas de acción”."
         ],
-        "generated": "2026-12-31T12:30:57.091767+00:00"
+        "generated": "2026-12-31T13:02:13.841352+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "milei publico foto junto trump bukele lanzo provocacion oposicion",
       "title": "Milei publicó una foto junto a Trump y Bukele y lanzó una provocación a la oposición",
-      "score": 1.0,
+      "score": 0.959,
       "sources_count": 1,
       "first_seen": "2026-12-31T12:29:48+00:00",
       "image": null,
@@ -171,16 +238,16 @@
           "El presidente argentino compartió en la red social X una imagen tomada en Mar‑a‑Lago, donde aparece junto a Donald Trump y Nayib Bukele, y aprovechó la publicación para criticar a dirigentes de izquierda y al peronismo. Javier Milei difundió la fotografía el miércoles 30 de diciembre de 2026, durante su visita a Palm Beach, Florida, en el marco del encuentro “Escudo de las Américas”. La foto muestra a los tres mandatarios sentados uno al lado del otro en el club de Trump.",
           "En el mensaje que acompañó la imagen, el presidente argentino escribió: “Dado que los zurdos y kukas aún no creo que hayan llorado lo suficiente, les comparto una foto que satisfará las necesidades de lágrimas de zurdos. La publicación coincidió con la reciente declaración de Milei ante Donald Trump, en la que expresó su respaldo a la ofensiva militar de Washington contra Cuba."
         ],
-        "generated": "2026-12-31T12:30:58.694091+00:00"
+        "generated": "2026-12-31T13:02:14.595366+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "hotesur sauces juicio cristina maximo kirchner reanudara febrero",
       "title": "Hotesur-Los Sauces: el juicio contra Cristina y Máximo Kirchner se reanudará en febrero",
-      "score": 0.997,
+      "score": 0.957,
       "sources_count": 1,
       "first_seen": "2026-12-31T12:28:01+00:00",
       "image": null,
@@ -200,16 +267,16 @@
           "El Tribunal Oral Federal N.º 5 confirmó la fecha de inicio de la nueva fase del proceso y rechazó el recurso extraordinario presentado por la defensa de la expresidenta. Decisión del tribunal El miércoles, la Sala del Tribunal Oral Federal N.º 5 realizó la última audiencia del año y declaró formalmente abierto el debate. Tras la lectura de las acusaciones formuladas por la Unidad de Información Financiera (UIF) y la Oficina Anticorrupción, el magistrado dispuso un cuarto período intermedio que se extenderá hasta el 1 de febrero.",
           "Con esa medida, la actividad judicial quedará suspendida durante el mes de enero y se reanudará con la continuidad de las audiencias preliminares. Próximos pasos Antes de pasar a la fase de producción de pruebas testimoniales y a las declaraciones indagatorias de Cristina Fernández de Kirchner, Máximo Kirchner y los demás imputados, el tribunal deberá resolver los planteos presentados por sus defensas."
         ],
-        "generated": "2026-12-31T12:30:59.494958+00:00"
+        "generated": "2026-12-31T13:02:15.364782+00:00"
       },
-      "penalizacion": 1.0,
-      "apariciones": 1,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00"
+      "apariciones": 2,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 1.0
     },
     {
       "key": "importante incendio campo inmediaciones energia",
       "title": "Importante incendio en un campo en inmediaciones de Energía",
-      "score": 0.497,
+      "score": 0.262,
       "sources_count": 1,
       "first_seen": "2026-12-31T11:17:15+00:00",
       "image": null,
@@ -229,16 +296,16 @@
           "Durante la jornada del miércoles, se registró un incendio de importantes dimensiones en un sector rural cercano a la localidad de Energía, en el distrito de Necochea. El fuego generó una extensa columna de humo, mientras que el olor a quemado llegó a percibirse en distintos sectores de la ciudad.",
           "Por el momento, se desconocen las causas que originaron el incendio y la superficie afectada. Ver esta publicación en Instagram Una publicación compartida por Diario Necochea Quequén (@diario.nq)"
         ],
-        "generated": "2026-12-31T12:31:28.405027+00:00"
+        "generated": "2026-12-31T13:03:06.970118+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 0.55
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "centro cultural necochea celebrara 120 anos llegada grandes figuras literatura argentina",
       "title": "El Centro Cultural de Necochea celebrará sus 120 años con la llegada de grandes figuras de la literatura argentina",
-      "score": 0.492,
+      "score": 0.26,
       "sources_count": 1,
       "first_seen": "2026-12-31T11:09:47+00:00",
       "image": null,
@@ -258,16 +325,16 @@
           "La institución transitará un año muy especial durante 2027 y contará con una destacada programación literaria durante enero y febrero, con la presencia de Carlos Ríos, Dolores Reyes y Selva Almada. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ, Alberto Franco, director del Centro Cultural de Necochea y Biblioteca Popular , realizó un balance de las actividades desarrolladas durante 2026 y adelantó las propuestas para este verano, en el marco de un año en el que la institución celebrará sus 120 años de historia.",
           "Tras una intensa programación cultural, la biblioteca finalizó el pasado 30 de diciembre su atención habitual al público e inició un breve receso, aunque durante enero y febrero contará con importantes actividades vinculadas a la literatura."
         ],
-        "generated": "2026-12-31T12:31:30.416083+00:00"
+        "generated": "2026-12-31T13:03:09.147708+00:00"
       },
-      "apariciones": 3,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 0.55
+      "apariciones": 4,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 0.303
     },
     {
       "key": "operativos ano nuevo necochea controles avenida pinolandia alcoholemia 140 efectivos operativo sol",
       "title": "Operativos para Año Nuevo en Necochea: controles en avenida 2 y Pinolandia, alcoholemia y 140 efectivos del Operativo Sol",
-      "score": 0.32,
+      "score": 0.169,
       "sources_count": 1,
       "first_seen": "2026-12-31T11:00:01+00:00",
       "image": "https://tsnnecochea.com.ar/wp-content/uploads/2024/12/transito.jpg",
@@ -287,11 +354,11 @@
           "TSN Necochea | ‹ VOLVER | Generales | alcoholemia | Prevención Operativos para Año Nuevo en Necochea: controles en avenida 2 y Pinolandia, alcoholemia y 140 efectivos del Operativo Sol El funcionario Vázquez confirmó que se repetirá el despliegue conjunto de áreas municipales en los puntos de mayor concentración juvenil. Además, pidió responsabilidad al volante durante los festejos de fin de año.",
           "Por Redacción TSN 31/12/2026 · 08:00 AM Agregar TSN Necochea en De cara a los festejos de Año Nuevo , las autoridades locales confirmaron un amplio dispositivo de seguridad y prevención en los principales puntos de concentración de jóvenes de Necochea , con especial foco en la zona de avenida 2 y Pinolandia . El funcionario Vázquez adelantó que se repetirá el despliegue coordinado entre las distintas áreas municipales que ya viene funcionando en la ciudad."
         ],
-        "generated": "2026-12-31T12:30:55.606997+00:00"
+        "generated": "2026-12-31T13:01:18.523207+00:00"
       },
-      "apariciones": 4,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 0.303
+      "apariciones": 5,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
+      "penalizacion": 0.166
     },
     {
       "key": "misas fin ano ano nuevo necochea quequen",
@@ -325,10 +392,10 @@
           "La ciudad Añadir como fuente en Misas de fin de año y Año Nuevo en Necochea y Quequén Las parroquias y capillas dieron a conocer los horarios de las celebraciones del jueves 31 y el viernes 1º de enero 30 de diciembre de 2026 | 18:13 Parroquias y capillas dieron a conocer los horarios de las celebraciones Ads Las comunidades católicas de Necochea y Quequén dieron a conocer los horarios de las misas previstas para despedir el año 2026 y recibir el 2027, en el marco de las celebraciones de fin de año y de la solemnidad de Santa María, Madre de Dios . Ads En Necochea, el jueves 31, a las 19, se celebrará una misa presidida por el padre Gonzalo Domench en la parroquia Nuestra Señora del Rosario de Nueva Pompeya , ubicada en avenida 58 Nº 3935.",
           "También habrá una celebración a las 20 en la parroquia Medalla Milagrosa , ubicada en calles 22 y 61, y otra a la misma hora en la parroquia Nuestra Señora de Lourdes , situada en calle 6 Nº 4150."
         ],
-        "generated": "2026-12-31T12:31:32.533781+00:00"
+        "generated": "2026-12-31T13:03:10.633719+00:00"
       },
-      "apariciones": 27,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 28,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -363,10 +430,10 @@
           "TSN Necochea | ‹ VOLVER | Locales | humedad | Clima Cómo estará el tiempo este jueves en Necochea y Quequén Se viene una jornada con un aumento de las temperaturas. La máxima alcanzará los 27° Por Redacción TSN 31/12/2026 · 01:32 AM Agregar TSN Necochea en Este jueves 31 de diciembre se presenta en Necochea y Quequén con condiciones meteorológicas cambiantes. El Servicio Meteorológico Nacional (SMN) prevé una jornada con un aumento pronunciado de la temperatura . La humedad relativa del aire se ubica en un 83% , mientras que la presión atmosférica se mantiene alta y estable en 1014 hectopascales.",
           "El comportamiento del tiempo a lo largo del día se estructurará de la siguiente manera: Madrugada: Temperatura de 10°C con el cielo parcialmente nublado y Vientos del sector Oeste con velocidades de hasta 12 km/h. Mañana : La temperatura subirá hasta 21 °C. , el cielo continuará algo nublado, con el viento soplando del cuadrante Oeste a 22 km/h."
         ],
-        "generated": "2026-12-31T12:31:55.929537+00:00"
+        "generated": "2026-12-31T13:03:38.635276+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -392,10 +459,10 @@
           "TSN Necochea | ‹ VOLVER | Locales | fiscalía | Proceso judicial Parricidio en Quequén: el 1º de marzo de 2027 se definirá si el acusado va a juicio abreviado El expediente investiga el crimen de Delia Mercedes Romero (86), atacada a golpes por su hijo en junio pasado Por Redacción TSN 31/12/2026 · 01:26 AM Agregar TSN Necochea en La causa judicial por el brutal parricidio registrado meses atrás en Quequén fue radicada esta semana en la sede del Tribunal Oral en lo Criminal Nº 1 de Necochea . Se trata del crimen acontecido el pasado 19 de junio en una vivienda ubicada en la esquina de calles 548 y 521 bis , donde Delia Mercedes Romero , de 86 años, fue atacada a golpes por su hijo, Jorge Daniel Sánchez (56), alias “El Garda” .",
           "Audiencia fijada para marzo de 2027 Junto con la radicación del expediente, la Justicia dispuso la fecha del 1º de marzo de 2027 para la realización de una audiencia virtual ."
         ],
-        "generated": "2026-12-31T12:31:56.914185+00:00"
+        "generated": "2026-12-31T13:03:39.627639+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -421,10 +488,10 @@
           "La ciudad Añadir como fuente en “Lo que está queriendo armar Kicillof es lo mismo que armamos nosotros” 30 de diciembre de 2026 | 23:39 PH: Ecos Diarios Ads En la continuidad de la entrevista con Ecos Diarios, el intendente Arturo Rojas analizó el escenario político de cara a 2027, trazó un paralelismo entre Nueva Necochea y el Movimiento Derecho al Futuro (MDF) , habló de su vínculo con Axel Kicillof, cuestionó a la oposición y se refirió a la conducción del peronismo local. Ads – ¿Te sentís identificado con el Movimiento Derecho al Futuro (MDF) que está construyendo Kicillof? “Yo soy el fundador de Nueva Necochea.",
           "Conformamos el espacio, que tenía dirigentes del peronismo, más del kirchnerismo, del radicalismo que hoy son militantes y funcionarios míos, otros que venían del sector del PRO y de sectores independientes. Esa conformación yo entiendo que es la que está pensando el MDF para construir algo más plural a nivel nacional."
         ],
-        "generated": "2026-12-31T12:31:57.380635+00:00"
+        "generated": "2026-12-31T13:03:40.098418+00:00"
       },
-      "apariciones": 15,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 16,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -450,10 +517,10 @@
           "La ciudad Añadir como fuente en Quirófano móvil en el Parque Por el verano 30 de diciembre de 2026 | 23:16 De lunes a viernes. Atenderá el quirófano móvil en Delegación Ads El Quirófano Móvil de castraciones de perros y gatos funcionará durante enero y febrero en las inmediaciones de la Dirección de Defensa Civil, ubicada en avenida 10, entre 97 y Pinolandia. Ads La iniciativa, coordinada por la Dirección de Bromatología e Higiene, permitirá sostener las intervenciones gratuitas durante los meses de mayor movimiento de la temporada de verano, acercando esta prestación municipal a los vecinos.",
           "Para solicitar turnos, los interesados deberán comunicarse al teléfono 2262-245868, de lunes a viernes, en el horario de 8 a 12. Desde el área se recuerda que los animales deben concurrir a la cirugía con un ayuno previo de seis horas."
         ],
-        "generated": "2026-12-31T12:31:58.446774+00:00"
+        "generated": "2026-12-31T13:03:40.555344+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -479,39 +546,10 @@
           "La ciudad Añadir como fuente en Cumplir años el último día del año, entre recuerdos y alegrías Pilcha Peralta, Rubén Retamozo y Juan Alberto Preiti celebran por partida doble. 30 de diciembre de 2026 | 23:05 Cumpleañeros del 31. Luis \"Pilcha\" Peralta, Juan Alberto Preiti y Rubén Retamozo. | PH: Ecos Diarios Ads Cuando las familias preparan la mesa para despedir el año, hay quienes tienen un motivo más para brindar.",
           "Mientras otros cuentan las horas que faltan para la llegada del 1º de enero, ellos celebran también un nuevo año de vida. Para Luis “Pilcha” Peralta, Rubén Retamozo y Juan Alberto Preiti , el 31 de diciembre tiene un significado especial, aunque cada uno lo vive de una manera diferente. Ads Cumplir años en medio de las Fiestas no siempre resultó sencillo para Pilcha Peralta."
         ],
-        "generated": "2026-12-31T12:31:58.896915+00:00"
+        "generated": "2026-12-31T13:03:41.011837+00:00"
       },
-      "apariciones": 17,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "ecos diarios despidio ano",
-      "title": "Ecos Diarios despidió el año",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-30T23:20:00+00:00",
-      "image": "https://cdnartic.ar/OKa6lytMoPDtbCfua1hYzUhghiQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/ecos_diarios.webp",
-      "articles": [
-        {
-          "portal": "Ecos Diarios",
-          "title": "Ecos Diarios despidió el año",
-          "url": "https://elecos.com.ar/ecos-diarios-despidio-el-ano",
-          "published_at": "2026-12-30T23:20:00+00:00",
-          "first_seen": "2026-12-31T00:02:49.407852+00:00",
-          "category": "14",
-          "image": "https://cdnartic.ar/OKa6lytMoPDtbCfua1hYzUhghiQ=/800x0/filters:no_upscale():format(webp):quality(40)/https://elecos.cdnartic.ar/media/2026/12/ecos_diarios.webp"
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "La ciudad Añadir como fuente en Ecos Diarios despidió el año Se realizó un encuentro de directivos y parte del personal del multimedio 30 de diciembre de 2026 | 20:20 Ads El director Gonzalo Julián Irazoqui y el gerente Sebastián Ignacio, junto a parte del personal del multimedio Ecos Diarios, compartieron un encuentro para despedir el año.",
-          "Ads Ads Ads Temas necochea ecos diarios AUTOR Ecos Diarios Comentarios Para comentar, debés estar registrado Por favor, iniciá sesión INGRESA Ads Ads"
-        ],
-        "generated": "2026-12-31T12:31:59.358407+00:00"
-      },
-      "apariciones": 22,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 18,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -537,10 +575,10 @@
           "El próximo 6 de febrero de 2027, nuestra ciudad será uno de los puntos privilegiados para observar el eclipse anular de Sol. Como antesala, el Club de Astronomía Necochea realizará una charla educativa y solidaria este sábado 2 de enero en el Teatro Municipal. En diálogo con Fede Cañadas, en Esta Mañana por NEC Radio 98.3 del Multimedio NQ, Lucas Avila, creador del Club de Astronomía Necochea , brindó detalles sobre el eclipse anular de Sol que podrá observarse el próximo 6 de febrero de 2027 y que tendrá a nuestra ciudad en una ubicación privilegiada para disfrutar de este acontecimiento.",
           "Según explicó, el fenómeno se producirá alrededor del mediodía y Necochea estará ubicada cerca del centro de la franja de anularidad, lo que permitirá apreciar el denominado “anillo de fuego” durante aproximadamente siete minutos. “Es un evento astronómico del que van a venir de todo el mundo a observarlo, a estudiarlo."
         ],
-        "generated": "2026-12-31T12:32:01.324901+00:00"
+        "generated": "2026-12-31T13:03:43.164005+00:00"
       },
-      "apariciones": 20,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 21,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -566,10 +604,10 @@
           "El hecho ocurrió en el hipermercado Maxiconsumo de Necochea. La Policía aprehendió a un hombre de 49 años y recuperó la mercadería. Un hombre de 49 años fue aprehendido tras sustraer presuntamente una horma de queso valuada en 100 mil pesos del hipermercado Maxiconsumo.",
           "Luego de un llamado al 911, efectivos del Comando de Patrullas acudieron al establecimiento e interceptaron al sospechoso en el sector de estacionamiento. La mercadería fue recuperada y el hombre fue trasladado a la Comisaría Primera, donde quedó a disposición de la UFI N.º 20, en el marco de una causa por hurto."
         ],
-        "generated": "2026-12-31T12:33:32.735947+00:00"
+        "generated": "2026-12-31T13:04:43.035639+00:00"
       },
-      "apariciones": 42,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 43,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -595,10 +633,10 @@
           "Los principales dirigentes de la AFA continuarán bajo investigación por presuntas irregularidades tributarias y previsionales que involucran más de 19.353 millones de pesos. La Asociación del Fútbol Argentino termina el año con un nuevo revés judicial. La Cámara Federal de Casación Penal rechazó los recursos presentados por las defensas de Claudio Tapia y Pablo Toviggino, ratificando sus procesamientos.",
           "La causa comenzó a partir de una denuncia de ARCA por la presunta retención de impuestos y aportes a la seguridad social que no habrían sido transferidos al Estado en los plazos correspondientes. La investigación comprende 51 hechos registrados entre marzo de 2024 y septiembre de 2025, por un monto superior a los 19.353 millones de pesos. Ambos dirigentes habían sido procesados sin prisión preventiva, con embargos individuales de 350 millones de pesos y restricciones para salir del país."
         ],
-        "generated": "2026-12-31T12:33:57.381410+00:00"
+        "generated": "2026-12-31T13:04:45.032840+00:00"
       },
-      "apariciones": 42,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 43,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -624,10 +662,10 @@
           "El concejal de Avanza Necochea confirmó que el reciente campeón del fútbol local volverá a disputar el certamen regional, destacó el crecimiento institucional del club y planteó la necesidad de fortalecer el deporte necochense. Además, realizó un balance legislativo y habló sobre su futuro político de cara a las elecciones de 2027.",
           "En diálogo con el periodista Miguel Abálsamo, en Cerrando la Mañana por NEC Radio 98.3 del Multimedio NQ, Guillermo Sánchez, concejal de Avanza Necochea y referente de Villa Díaz Vélez , abordó diferentes cuestiones vinculadas al deporte, la actualidad legislativa y el escenario político que se aproxima con el comienzo de un nuevo año electoral. Tras la reciente consagración de Villa Díaz Vélez en el campeonato local, Sánchez confirmó que la institución volverá a participar del torneo Federal en 2027, uno de los grandes desafíos deportivos que tiene por delante el club."
         ],
-        "generated": "2026-12-31T12:33:59.377050+00:00"
+        "generated": "2026-12-31T13:04:47.236186+00:00"
       },
-      "apariciones": 43,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 44,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -653,10 +691,10 @@
           "El programa gratuito, impulsado por la Provincia de Buenos Aires, arrancará el lunes 4 de enero y se extenderá hasta el 28 del mismo mes, ofreciendo actividades pedagógicas, deportivas y recreativas a niños y adolescentes del distrito. Coordinación entre áreas municipales y educativas El martes pasado se reunió la Secretaría de Turismo y Desarrollo Productivo con la presencia de la titular Silvia Jensen, la secretaria de Desarrollo Humano y Políticas Sociales Sandra Antenucci y los directores de Educación (Mariela Maceiro), Deportes (Juan Ignacio Coria), Discapacidad y Tercera Edad (Gastón Boldrini) y Juventud (Agustina Di Russo).",
           "También participaron autoridades del Consejo Escolar y el coordinador local del programa, Ángel Vallejos. La mesa de trabajo permitió articular los recursos municipales y definir la intervención de cada sector en actividades deportivas, recreativas, educativas, de inclusión y esparcimiento."
         ],
-        "generated": "2026-12-31T12:34:00.143116+00:00"
+        "generated": "2026-12-31T13:04:48.008039+00:00"
       },
-      "apariciones": 33,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 34,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     },
     {
@@ -682,39 +720,10 @@
           "Recolección de residuos en Necochea se suspende la noche del 31/12 y la mañana del 1/01 La Municipalidad, a través del área de Higiene Urbana, anunció los cambios en el servicio de basura durante la transición de año, con el turno nocturno detenido el 31 de diciembre y la recolección diurna ausente el 1 de enero. La Municipalidad de Necochea comunicó, mediante la Secretaría de Planeamiento, Obras y Servicios Públicos, que el horario habitual de recolección domiciliaria de residuos sufrirá modificaciones por los festejos de fin de año. – Turno nocturno: no operará la noche del jueves 31 de diciembre.",
           "El servicio se restablecerá con normalidad a partir del viernes 1 de enero. – Turno diurno: la mañana del viernes 1 de enero no habrá recolección. En cambio, el jueves 31 de diciembre el turno matutino funcionará con total normalidad."
         ],
-        "generated": "2026-12-31T12:34:00.929700+00:00"
+        "generated": "2026-12-31T13:04:48.773171+00:00"
       },
-      "apariciones": 33,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
-      "penalizacion": 0.0
-    },
-    {
-      "key": "educacion vial necochea observatorio vial llega 500 estudiantes 2026",
-      "title": "Educación vial en Necochea: el Observatorio Vial llega a más de 2.500 estudiantes en 2026",
-      "score": 0.0,
-      "sources_count": 1,
-      "first_seen": "2026-12-29T11:21:25+00:00",
-      "image": null,
-      "articles": [
-        {
-          "portal": "Necochea News",
-          "title": "Educación vial en Necochea: el Observatorio Vial llega a más de 2.500 estudiantes en 2026",
-          "url": "https://necocheanews.com.ar/educacion-vial-en-necochea-el-observatorio-vial-llega-a-mas-de-2-500-estudiantes-en-2026/",
-          "published_at": "2026-12-29T11:21:25+00:00",
-          "first_seen": "2026-12-30T18:42:05.133718+00:00",
-          "category": "LOCALES",
-          "image": null
-        }
-      ],
-      "summary": {
-        "paragraphs": [
-          "El programa de educación y concientización vial impulsado por la Municipalidad de Necochea se extendió a todos los niveles educativos y a futuros conductores, alcanzando a 2.500 personas durante el último año. El Observatorio Vial de Necochea, bajo la coordinación de los agentes municipales Gustavo Vómero y Andrea Boero, desarrolló en 2026 una agenda de actividades teóricas y prácticas dirigida a niños, adolescentes y a quienes inician el trámite de su primera licencia de conducir. El objetivo es fomentar hábitos responsables en la circulación y consolidar una cultura de respeto a las normas de tránsito.",
-          "Escuelas de Verano y nivel inicial En enero, 271 niños participaron en las Escuelas de Verano. Además, el programa se implementó en 12 jardines de infantes y una institución de nivel maternal, beneficiando a 456 pequeños."
-        ],
-        "generated": "2026-12-31T12:34:01.676308+00:00"
-      },
-      "apariciones": 33,
-      "ultima_impresion": "2026-12-31T12:30:01.065346+00:00",
+      "apariciones": 34,
+      "ultima_impresion": "2026-12-31T13:00:01.373561+00:00",
       "penalizacion": 0.0
     }
   ]
